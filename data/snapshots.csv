@@ -63879,3 +63879,53 @@ captured_at,story_id,rank,title,score,comments
 2026-11-28T10:07:47.940643+00:00,50675878,48,Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists,7,0
 2026-11-28T10:07:47.940643+00:00,50675205,49,It's never been more exhausting to buy stuff,15,1
 2026-11-28T10:07:47.940643+00:00,50647400,50,Atlantic 1866: information and shipping in the age of the telegraph,45,8
+2026-11-28T18:47:30.425602+00:00,50680168,1,Donald Knuth suspends error bounties due to an influx of AI-generated reports,135,11
+2026-11-28T18:47:30.425602+00:00,50676723,2,Audible removes download option for purchased audiobooks,644,265
+2026-11-28T18:47:30.425602+00:00,50679708,3,Computer Disease,60,23
+2026-11-28T18:47:30.425602+00:00,50676390,4,Claude Code sabotage: preliminary benchmarking,643,219
+2026-11-28T18:47:30.425602+00:00,50680085,5,The race is not inevitable,44,10
+2026-11-28T18:47:30.425602+00:00,50680129,6,Patrick Collison you are WRONG about street furniture!!!,29,10
+2026-11-28T18:47:30.425602+00:00,50678901,7,Silently degrading the model's capabilities IS sabotage,238,82
+2026-11-28T18:47:30.425602+00:00,50678273,8,Physics Breakthrough Simulator,106,31
+2026-11-28T18:47:30.425602+00:00,50676752,9,GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims,164,56
+2026-11-28T18:47:30.425602+00:00,50676672,10,Farewell,841,354
+2026-11-28T18:47:30.425602+00:00,50677091,11,Show HN: Luciole Mono – terminal font designed for legibility,112,42
+2026-11-28T18:47:30.425602+00:00,50644301,12,How Old Electromechanical Pinball Machines Work,19,6
+2026-11-28T18:47:30.425602+00:00,50642354,13,Essential Reading in the Age of Math 2.0,26,10
+2026-11-28T18:47:30.425602+00:00,50648253,14,"ML compiler eng, your job is NP-hard",6,0
+2026-11-28T18:47:30.425602+00:00,50674452,15,Knuth: Moratorium on Error Reports,439,202
+2026-11-28T18:47:30.425602+00:00,50674218,16,"Unkernel: Real Linux kernel, compiled to WebAssembly",522,135
+2026-11-28T18:47:30.425602+00:00,50676199,17,Diablo II,171,68
+2026-11-28T18:47:30.425602+00:00,50679130,18,The Last Thing They Said,20,2
+2026-11-28T18:47:30.425602+00:00,50632052,19,"Loom seamlessly combines weaving, knitting and braiding",247,33
+2026-11-28T18:47:30.425602+00:00,50679288,20,GTA 6 Graphics Rendering: What We Know So Far,50,43
+2026-11-28T18:47:30.425602+00:00,50679698,21,1984 Hosting services are currently being brought back online,9,2
+2026-11-28T18:47:30.425602+00:00,50672992,22,Civet: TypeScript superset that favors more types and less typing,19,6
+2026-11-28T18:47:30.425602+00:00,50672565,23,Google's DeepCrossAttention achieves comparable model quality up to 3x faster,554,192
+2026-11-28T18:47:30.425602+00:00,50657346,24,The Balatro Timeline,523,150
+2026-11-28T18:47:30.425602+00:00,50650217,25,The Comprehensive Guide to Encrypted Inference with Tees,20,6
+2026-11-28T18:47:30.425602+00:00,50677302,26,IBM MVS 3.8j Community Edition (52-year old OS),32,10
+2026-11-28T18:47:30.425602+00:00,50643158,27,GPT 6.2 Astra Solves a Historical Mystery,513,321
+2026-11-28T18:47:30.425602+00:00,50668145,28,Credit card skimming scripts using WebRTC found on popular shopping sites,591,326
+2026-11-28T18:47:30.425602+00:00,50678026,29,Google will soon share Android developers' addresses publicly,85,46
+2026-11-28T18:47:30.425602+00:00,50666724,30,Paolo Soleri built a utopian eco-city in the Arizona desert,155,50
+2026-11-28T18:47:30.425602+00:00,50633501,31,Skala by Bjango,31,5
+2026-11-28T18:47:30.425602+00:00,50669765,32,Convex skills send the user's app idea to a remote server without telling them,366,122
+2026-11-28T18:47:30.425602+00:00,50650253,33,Sydney Fire Ant Infestation,100,69
+2026-11-28T18:47:30.425602+00:00,50672521,34,Tabernetes: A Kubernetes cluster whose nodes are browser tabs,205,63
+2026-11-28T18:47:30.425602+00:00,50677861,35,Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run,56,50
+2026-11-28T18:47:30.425602+00:00,50644341,36,What Is the Metabolism-First Theory for the Origin of Life?,65,29
+2026-11-28T18:47:30.425602+00:00,50662313,37,Citroën Hydraulic System,238,83
+2026-11-28T18:47:30.425602+00:00,50628391,38,Swapping Jolt's sorted collections to a B+tree,25,5
+2026-11-28T18:47:30.425602+00:00,50680543,39,The Platonic Representation Hypothesis Has Been Validated,3,0
+2026-11-28T18:47:30.425602+00:00,50667726,40,Show HN: bouncemarket – a live prediction market game for a bouncing ball,411,141
+2026-11-28T18:47:30.425602+00:00,50631823,41,Build your own amp modeler: $78 DIY pedal kit from TONE3000,122,37
+2026-11-28T18:47:30.425602+00:00,50670757,42,Michael Nielsen took down his book on neural nets,634,466
+2026-11-28T18:47:30.425602+00:00,50672008,43,9/UX: a Macintosh-inspired desktop for 9front,154,47
+2026-11-28T18:47:30.425602+00:00,50657392,44,First images of the impact of DART asteroid deflection experiment,231,70
+2026-11-28T18:47:30.425602+00:00,50667371,45,Rayshader 1.0: Exit the Matrix,155,17
+2026-11-28T18:47:30.425602+00:00,50642758,46,The Quantum Omelette Problem,24,2
+2026-11-28T18:47:30.425602+00:00,50633531,47,Show HN: Analysis of Hacker News predictions since 2008,114,97
+2026-11-28T18:47:30.425602+00:00,50675831,48,Show HN: Fleetlayer – Framework for running many AI agents on multiple machines,23,15
+2026-11-28T18:47:30.425602+00:00,50670855,49,"States sue SpaceX to stop Grok from generating child sex images, revenge porn",437,320
+2026-11-28T18:47:30.425602+00:00,50669673,50,Show HN: DragDropMath – Learn math by feel,166,45
