@@ -64029,3 +64029,53 @@ captured_at,story_id,rank,title,score,comments
 2026-11-29T08:33:59.832394+00:00,50657937,48,Nightmare mode: simulating disk failures,43,7
 2026-11-29T08:33:59.832394+00:00,50679698,49,1984 Hosting services are currently being brought back online,42,7
 2026-11-29T08:33:59.832394+00:00,50674218,50,"Unkernel: Real Linux kernel, compiled to WebAssembly",589,163
+2026-11-29T17:38:02.090697+00:00,50689903,1,Claude can directly insert backdoors in VLMs using weight-space programming,39,1
+2026-11-29T17:38:02.090697+00:00,50686688,2,"Google Antigravity ACP using ""custom-agent"" consumes 4x quota per token",457,222
+2026-11-29T17:38:02.090697+00:00,50687538,3,Your family should have a shared two-factor authentication code,172,60
+2026-11-29T17:38:02.090697+00:00,50689816,4,"If you want failover to work well, use it often",11,0
+2026-11-29T17:38:02.090697+00:00,50688934,5,Perplexity and Cloudflare Decision Models Carry China Bias,61,43
+2026-11-29T17:38:02.090697+00:00,50687448,6,"Borland's DOS compilers, rebuilt from their own binaries",117,38
+2026-11-29T17:38:02.090697+00:00,50687973,7,Google account banned due to Gemini usage,486,286
+2026-11-29T17:38:02.090697+00:00,50689469,8,Salesforce: Turning a Freescale Dev Board into a Macintosh,14,10
+2026-11-29T17:38:02.090697+00:00,50678242,9,An exhaustive review of design tool hover areas,84,11
+2026-11-29T17:38:02.090697+00:00,50665337,10,The Math Behind Counter-Strike Surfing,102,17
+2026-11-29T17:38:02.090697+00:00,50689389,11,"Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",41,6
+2026-11-29T17:38:02.090697+00:00,50678153,12,Disk Utility needs loving care and attention,117,71
+2026-11-29T17:38:02.090697+00:00,50689083,13,A portable SCTP userland stack,11,6
+2026-11-29T17:38:02.090697+00:00,50685643,14,"FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",181,54
+2026-11-29T17:38:02.090697+00:00,50686078,15,Get a Cable Modem Go to Jail (1999),135,69
+2026-11-29T17:38:02.090697+00:00,50684400,16,Attention Kmart shoppers – music played over the store PA,433,127
+2026-11-29T17:38:02.090697+00:00,50687017,17,So You Want to Build a Mainstream Formally Verifiable Language,55,20
+2026-11-29T17:38:02.090697+00:00,50652028,18,Vernor Vinge: The curse of the mummy's tomb (1992),93,50
+2026-11-29T17:38:02.090697+00:00,50689523,19,Spectral imaging through time – Elad Orbach,5,0
+2026-11-29T17:38:02.090697+00:00,50683972,20,Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan,219,104
+2026-11-29T17:38:02.090697+00:00,50651729,21,Study explains why radiation-triggered failures occur in electronics,9,2
+2026-11-29T17:38:02.090697+00:00,50667154,22,Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0),28,9
+2026-11-29T17:38:02.090697+00:00,50681616,23,Show HN: I made a tiny live replica of SFO,538,161
+2026-11-29T17:38:02.090697+00:00,50681509,24,"Gmail ""Send as"" ends January 2027",545,292
+2026-11-29T17:38:02.090697+00:00,50641990,25,Optimizing Rustc's next trait solver,193,28
+2026-11-29T17:38:02.090697+00:00,50686603,26,Domes,36,11
+2026-11-29T17:38:02.090697+00:00,50629853,27,The M-Vave FM-1 FM Synthesizer and the Success of Open Source,134,87
+2026-11-29T17:38:02.090697+00:00,50682659,28,PocketBase has moved off GitHub,382,204
+2026-11-29T17:38:02.090697+00:00,50685334,29,Beating Floating Point at Its Own Game: Posit Arithmetic [pdf],81,28
+2026-11-29T17:38:02.090697+00:00,50678901,30,Silently degrading the model's capabilities is sabotage,981,381
+2026-11-29T17:38:02.090697+00:00,50676723,31,Audible removes download option for purchased audiobooks,1445,545
+2026-11-29T17:38:02.090697+00:00,50684792,32,Hacker Laws,105,18
+2026-11-29T17:38:02.090697+00:00,50679708,33,Computer Disease (2020),257,106
+2026-11-29T17:38:02.090697+00:00,50686093,34,'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail,404,361
+2026-11-29T17:38:02.090697+00:00,50646798,35,"Guitar Hero, but for Hand Bells",72,15
+2026-11-29T17:38:02.090697+00:00,50687817,36,Crowdsourcing AI Agents to Solve P Equals NP,85,78
+2026-11-29T17:38:02.090697+00:00,50688360,37,I Like Working on Hard Problems,3,0
+2026-11-29T17:38:02.090697+00:00,50685105,38,Show HN: RK3588 QEMU emulator running unmodified Armbian images,51,26
+2026-11-29T17:38:02.090697+00:00,50683565,39,Lua as a Query Language,100,20
+2026-11-29T17:38:02.090697+00:00,50636799,40,The Rise of Low Precision Floating Point,66,22
+2026-11-29T17:38:02.090697+00:00,50644839,41,The Engineering of Smartphone Cameras,72,33
+2026-11-29T17:38:02.090697+00:00,50688015,42,Show HN: A free online PDF editor that runs in the browser,25,21
+2026-11-29T17:38:02.090697+00:00,50687944,43,Heavy-lift drones deliver 55 tonnes of solar panels to live site,3,0
+2026-11-29T17:38:02.090697+00:00,50658063,44,What Changes When You Upgrade from PostgreSQL 18 to 19,128,53
+2026-11-29T17:38:02.090697+00:00,50686027,45,AI wiki clones are hurting your favourite wiki,14,5
+2026-11-29T17:38:02.090697+00:00,50642567,46,Tilapia are multi-jawed monsters,107,42
+2026-11-29T17:38:02.090697+00:00,50682381,47,The importance of understanding what the fuck is going on,511,379
+2026-11-29T17:38:02.090697+00:00,50637487,48,"Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",126,43
+2026-11-29T17:38:02.090697+00:00,50655792,49,How the Graphs Get Made,13,0
+2026-11-29T17:38:02.090697+00:00,50651289,50,Doug Lea's Malloc,49,27
