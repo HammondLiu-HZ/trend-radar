@@ -64079,3 +64079,53 @@ captured_at,story_id,rank,title,score,comments
 2026-11-29T17:38:02.090697+00:00,50637487,48,"Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",126,43
 2026-11-29T17:38:02.090697+00:00,50655792,49,How the Graphs Get Made,13,0
 2026-11-29T17:38:02.090697+00:00,50651289,50,Doug Lea's Malloc,49,27
+2026-11-29T23:55:57.670365+00:00,50692564,1,"MIT cryptography workshop had a panel on ""Understanding the Anthropic results""",220,123
+2026-11-29T23:55:57.670365+00:00,50690685,2,Why I can't sell you a €1 email inbox,601,294
+2026-11-29T23:55:57.670365+00:00,50693315,3,Banned from Google?,86,37
+2026-11-29T23:55:57.670365+00:00,50689816,4,"If you want failover to work well, use it often",264,67
+2026-11-29T23:55:57.670365+00:00,50693623,5,Cyanobacterium can adapt to simulated Martian conditions,9,0
+2026-11-29T23:55:57.670365+00:00,50693326,6,Are atmospheric CO2 levels lowering our intelligence and making us anxious?,18,3
+2026-11-29T23:55:57.670365+00:00,50689903,7,TrojanMaxxing: One-shotting VLM backdoors with weight-space programming,182,67
+2026-11-29T23:55:57.670365+00:00,50690043,8,Nearly 2B credentials exposed in a publicly accessible database,175,85
+2026-11-29T23:55:57.670365+00:00,50693574,9,Increased Capacity Amplifies Direction,7,0
+2026-11-29T23:55:57.670365+00:00,50693649,10,Claude and I Found a Dwarf Planet Candidate,5,1
+2026-11-29T23:55:57.670365+00:00,50686688,11,"Google Antigravity ACP using ""custom-agent"" consumes 4x quota per token",581,291
+2026-11-29T23:55:57.670365+00:00,50692592,12,The End of Robot Learning and the Last Research Agenda,26,11
+2026-11-29T23:55:57.670365+00:00,50690267,13,Microplastics in household dust,122,136
+2026-11-29T23:55:57.670365+00:00,50690404,14,Underrated reasons to be thankful VI,110,38
+2026-11-29T23:55:57.670365+00:00,50693617,15,Self-hosted software development factory,4,0
+2026-11-29T23:55:57.670365+00:00,50687448,16,"Borland's DOS compilers, rebuilt from their own binaries",189,75
+2026-11-29T23:55:57.670365+00:00,50690625,17,Four federal cases trace $974M in Nvidia chips and servers to China,188,81
+2026-11-29T23:55:57.670365+00:00,50670180,18,A Completely Useless Instruction?,31,0
+2026-11-29T23:55:57.670365+00:00,50680841,19,"""This message has been on the screen for almost two hours now.""",205,130
+2026-11-29T23:55:57.670365+00:00,50671342,20,"So, I rewrote my game in C3",4,0
+2026-11-29T23:55:57.670365+00:00,50665337,21,The Math Behind Counter-Strike Surfing,270,43
+2026-11-29T23:55:57.670365+00:00,50693352,22,The BBC and the Myth of Impartiality,5,0
+2026-11-29T23:55:57.670365+00:00,50678242,23,An exhaustive review of design tool hover areas,168,22
+2026-11-29T23:55:57.670365+00:00,50667361,24,"Menutr: My favorite network condition diagnostic tool, now in your menu bar",9,0
+2026-11-29T23:55:57.670365+00:00,50692780,25,ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants,94,54
+2026-11-29T23:55:57.670365+00:00,50687538,26,Your family should have a shared two-factor authentication code,334,115
+2026-11-29T23:55:57.670365+00:00,50689389,27,"Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",285,76
+2026-11-29T23:55:57.670365+00:00,50666051,28,"Marmot, an Alternative Go Compiler",84,22
+2026-11-29T23:55:57.670365+00:00,50651729,29,Study explains why radiation-triggered failures occur in electronics,48,5
+2026-11-29T23:55:57.670365+00:00,50687017,30,So you want to build a mainstream formally verifiable language,92,61
+2026-11-29T23:55:57.670365+00:00,50686078,31,Get a Cable Modem Go to Jail (1999),193,85
+2026-11-29T23:55:57.670365+00:00,50652028,32,Vernor Vinge: The curse of the mummy's tomb (1992),134,90
+2026-11-29T23:55:57.670365+00:00,50689469,33,Salesforce: Turning a Freescale Dev Board into a Macintosh,65,25
+2026-11-29T23:55:57.670365+00:00,50689083,34,A portable SCTP userland stack,36,27
+2026-11-29T23:55:57.670365+00:00,50691676,35,How the US Economy Works – an interactive map,112,41
+2026-11-29T23:55:57.670365+00:00,50629853,36,The M-Vave FM-1 FM Synthesizer and the Success of Open Source,176,112
+2026-11-29T23:55:57.670365+00:00,50692386,37,9tab: 9front in a Browser Tab,5,1
+2026-11-29T23:55:57.670365+00:00,50690417,38,Have You Tried Using Your Agent?,30,24
+2026-11-29T23:55:57.670365+00:00,50687944,39,Heavy-lift drones deliver 55 tonnes of solar panels to live site,45,14
+2026-11-29T23:55:57.670365+00:00,50693448,40,"SpaceX denies report Iran used Starlink against U.S. forces, demands retraction",5,3
+2026-11-29T23:55:57.670365+00:00,50690694,41,A curated selection of Arc-inspired browsers,32,35
+2026-11-29T23:55:57.670365+00:00,50667154,42,Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0),46,19
+2026-11-29T23:55:57.670365+00:00,50688360,43,I Like Working on Hard Problems,76,48
+2026-11-29T23:55:57.670365+00:00,50678153,44,Disk Utility needs loving care and attention,160,108
+2026-11-29T23:55:57.670365+00:00,50656350,45,People who refuse to let their gadgets die,118,127
+2026-11-29T23:55:57.670365+00:00,50676723,46,Audible removes download option for purchased audiobooks,1465,554
+2026-11-29T23:55:57.670365+00:00,50691933,47,"Nimony 0.6.4 release, a new compiler for the next Nim",4,0
+2026-11-29T23:55:57.670365+00:00,50684400,48,Attention Kmart shoppers – music played over the store PA,496,152
+2026-11-29T23:55:57.670365+00:00,50689523,49,Spectral imaging through time – Elad Orbach,24,3
+2026-11-29T23:55:57.670365+00:00,50681616,50,Show HN: I made a tiny live replica of SFO,583,174
