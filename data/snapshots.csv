@@ -63979,3 +63979,53 @@ captured_at,story_id,rank,title,score,comments
 2026-11-29T00:23:58.855565+00:00,50672565,48,Google's DeepCrossAttention achieves comparable model quality up to 3x faster,595,205
 2026-11-29T00:23:58.855565+00:00,50672521,49,Tabernetes: A Kubernetes cluster whose nodes are browser tabs,215,70
 2026-11-29T00:23:58.855565+00:00,50681524,50,"At YC Startup School, No One Cares About Anything",57,8
+2026-11-29T08:33:59.832394+00:00,50684400,1,Attention Kmart shoppers – music played over the store PA,245,67
+2026-11-29T08:33:59.832394+00:00,50685643,2,"FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",27,3
+2026-11-29T08:33:59.832394+00:00,50685334,3,Beating Floating Point at Its Own Game: Posit Arithmetic [pdf],42,8
+2026-11-29T08:33:59.832394+00:00,50656350,4,People who refuse to let their gadgets die,46,31
+2026-11-29T08:33:59.832394+00:00,50682381,5,The importance of understanding what the fuck is going on,358,206
+2026-11-29T08:33:59.832394+00:00,50641990,6,Optimizing Rustc's next trait solver,99,7
+2026-11-29T08:33:59.832394+00:00,50681616,7,Show HN: I made a tiny live replica of SFO,456,132
+2026-11-29T08:33:59.832394+00:00,50683972,8,Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan,89,36
+2026-11-29T08:33:59.832394+00:00,50682659,9,PocketBase has moved off GitHub,301,134
+2026-11-29T08:33:59.832394+00:00,50646798,10,"Guitar Hero, but for Hand Bells",29,5
+2026-11-29T08:33:59.832394+00:00,50681509,11,"Gmail ""Send as"" ends January 2027",408,224
+2026-11-29T08:33:59.832394+00:00,50636799,12,The Rise of Low Precision Floating Point,35,5
+2026-11-29T08:33:59.832394+00:00,50685105,13,Show HN: RK3588 QEMU emulator running unmodified Armbian images,24,6
+2026-11-29T08:33:59.832394+00:00,50678901,14,Silently degrading the model's capabilities is sabotage,812,329
+2026-11-29T08:33:59.832394+00:00,50679708,15,Computer Disease (2020),238,91
+2026-11-29T08:33:59.832394+00:00,50629853,16,The M-Vave FM-1 FM Synthesizer and the Success of Open Source,17,3
+2026-11-29T08:33:59.832394+00:00,50676723,17,Audible removes download option for purchased audiobooks,1317,485
+2026-11-29T08:33:59.832394+00:00,50684792,18,Hacker Laws,30,3
+2026-11-29T08:33:59.832394+00:00,50683565,19,Lua as a Query Language,67,17
+2026-11-29T08:33:59.832394+00:00,50651289,20,Doug Lea's Malloc,32,13
+2026-11-29T08:33:59.832394+00:00,50682132,21,"Show HN: Archive95, an independent archive of the early web",104,14
+2026-11-29T08:33:59.832394+00:00,50659844,22,Conductive Dyes Could Turn Hair into EEG Electrodes,51,13
+2026-11-29T08:33:59.832394+00:00,50658063,23,What Changes When You Upgrade from PostgreSQL 18 to 19,103,27
+2026-11-29T08:33:59.832394+00:00,50683945,24,Cryptography Incident Review Group,63,29
+2026-11-29T08:33:59.832394+00:00,50642567,25,Tilapia are multi-jawed monsters,81,25
+2026-11-29T08:33:59.832394+00:00,50680175,26,"M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",193,122
+2026-11-29T08:33:59.832394+00:00,50685172,27,An Update from Lapham's Quarterly,37,1
+2026-11-29T08:33:59.832394+00:00,50637487,28,"Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",108,40
+2026-11-29T08:33:59.832394+00:00,50682897,29,"Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",76,13
+2026-11-29T08:33:59.832394+00:00,50676390,30,Does Task Framing Change How Claude Code Works? A Preliminary Study,964,378
+2026-11-29T08:33:59.832394+00:00,50681878,31,Werner Vogels' Tech predictions for 2027 and beyond,85,31
+2026-11-29T08:33:59.832394+00:00,50678273,32,Physics Breakthrough Simulator,176,67
+2026-11-29T08:33:59.832394+00:00,50681474,33,Language Modeling Is Compression [pdf],103,18
+2026-11-29T08:33:59.832394+00:00,50677861,34,Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run,126,90
+2026-11-29T08:33:59.832394+00:00,50682432,35,"Show HN: Venndetta, daily Venn diagram puzzles about real-world data",49,20
+2026-11-29T08:33:59.832394+00:00,50680411,36,Show HN: Pippin – Message your agents from any device,40,23
+2026-11-29T08:33:59.832394+00:00,50684270,37,Not your typical DNS hosting,9,0
+2026-11-29T08:33:59.832394+00:00,50685061,38,Tell HN: Don't use AI to write your comments or they'll get automatically killed,30,32
+2026-11-29T08:33:59.832394+00:00,50684898,39,Learning Smalltalk with AI after reading a 1981 paper,8,2
+2026-11-29T08:33:59.832394+00:00,50677091,40,Show HN: Luciole Mono – terminal font designed for legibility,170,67
+2026-11-29T08:33:59.832394+00:00,50685303,41,Schneier: Recent outages have economic causes,25,2
+2026-11-29T08:33:59.832394+00:00,50684808,42,Show HN: Wwwet – web based webauthn and SSH and et client,6,0
+2026-11-29T08:33:59.832394+00:00,50666724,43,Paolo Soleri built a utopian eco-city in the Arizona desert,181,69
+2026-11-29T08:33:59.832394+00:00,50676752,44,GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims,305,93
+2026-11-29T08:33:59.832394+00:00,50647801,45,Rødhals Man: a life at the end of the Mesolithic world,33,5
+2026-11-29T08:33:59.832394+00:00,50644301,46,How Old Electromechanical Pinball Machines Work,69,24
+2026-11-29T08:33:59.832394+00:00,50674452,47,Moratorium,580,384
+2026-11-29T08:33:59.832394+00:00,50657937,48,Nightmare mode: simulating disk failures,43,7
+2026-11-29T08:33:59.832394+00:00,50679698,49,1984 Hosting services are currently being brought back online,42,7
+2026-11-29T08:33:59.832394+00:00,50674218,50,"Unkernel: Real Linux kernel, compiled to WebAssembly",589,163
