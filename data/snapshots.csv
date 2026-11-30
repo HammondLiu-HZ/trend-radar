@@ -64129,3 +64129,53 @@ captured_at,story_id,rank,title,score,comments
 2026-11-29T23:55:57.670365+00:00,50684400,48,Attention Kmart shoppers – music played over the store PA,496,152
 2026-11-29T23:55:57.670365+00:00,50689523,49,Spectral imaging through time – Elad Orbach,24,3
 2026-11-29T23:55:57.670365+00:00,50681616,50,Show HN: I made a tiny live replica of SFO,583,174
+2026-11-30T07:53:34.982318+00:00,50695539,1,Sudoku's Hidden Rule,145,63
+2026-11-30T07:53:34.982318+00:00,50676130,2,The state of Rust allocators in 2026: stabilised,47,7
+2026-11-30T07:53:34.982318+00:00,50693649,3,Claude and I found a dwarf planet candidate,318,132
+2026-11-30T07:53:34.982318+00:00,50693569,4,Post-quantum encryption adoption,227,104
+2026-11-30T07:53:34.982318+00:00,50693701,5,"Ozempic indirectly boosts fertility, causing surprise pregnancies",157,115
+2026-11-30T07:53:34.982318+00:00,50689816,6,"If you want failover to work well, use it often",385,89
+2026-11-30T07:53:34.982318+00:00,50693617,7,Self-hosted software development factory,148,60
+2026-11-30T07:53:34.982318+00:00,50694650,8,Lessons from Charlie Munger's Harvard School Commencement Speech,66,12
+2026-11-30T07:53:34.982318+00:00,50673375,9,Historic Great Lakes Bulker Departs for Boneyard,16,5
+2026-11-30T07:53:34.982318+00:00,50693623,10,Cyanobacterium can adapt to simulated Martian conditions,84,24
+2026-11-30T07:53:34.982318+00:00,50635246,11,New York Ban AI Chatbot Toys for 5 Years,119,57
+2026-11-30T07:53:34.982318+00:00,50690043,12,Nearly 2B credentials exposed in a publicly accessible database,235,116
+2026-11-30T07:53:34.982318+00:00,50689903,13,TrojanMaxxing: One-shotting VLM backdoors with weight-space programming,225,72
+2026-11-30T07:53:34.982318+00:00,50673082,14,"Happy 60th Birthday to PDP-10, running ITS and Zork",36,3
+2026-11-30T07:53:34.982318+00:00,50693315,15,Banned from Google?,482,246
+2026-11-30T07:53:34.982318+00:00,50671342,16,"So, I rewrote my game in C3",106,18
+2026-11-30T07:53:34.982318+00:00,50695689,17,Emulator for Symbolics XL-1200 Lisp machine,21,3
+2026-11-30T07:53:34.982318+00:00,50676907,18,Why MySQL OR is slower than IN,13,4
+2026-11-30T07:53:34.982318+00:00,50669096,19,How to Brew Solar Powered Coffee,58,31
+2026-11-30T07:53:34.982318+00:00,50691466,20,Anthropic has made a major breakthrough in theoretical cryptanalysis,398,354
+2026-11-30T07:53:34.982318+00:00,50690685,21,Why I can't sell you a €1 email inbox,792,345
+2026-11-30T07:53:34.982318+00:00,50617489,22,Mass Destruction of Weapons,66,28
+2026-11-30T07:53:34.982318+00:00,50690404,23,Underrated reasons to be thankful VI,177,55
+2026-11-30T07:53:34.982318+00:00,50690267,24,Microplastics in household dust,181,189
+2026-11-30T07:53:34.982318+00:00,50694304,25,Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4,159,79
+2026-11-30T07:53:34.982318+00:00,50680841,26,"""This message has been on the screen for almost two hours now.""",265,160
+2026-11-30T07:53:34.982318+00:00,50665337,27,The Math Behind Counter-Strike Surfing,361,61
+2026-11-30T07:53:34.982318+00:00,50687448,28,"Borland's DOS compilers, rebuilt from their own binaries",229,84
+2026-11-30T07:53:34.982318+00:00,50693631,29,Porting Old Llamasoft Games to iOS,32,7
+2026-11-30T07:53:34.982318+00:00,50694426,30,Looped Models are Fast Multi-Token Predictors,92,15
+2026-11-30T07:53:34.982318+00:00,50692592,31,The End of Robot Learning and the Last Research Agenda,67,34
+2026-11-30T07:53:34.982318+00:00,50690625,32,Four federal cases trace $974M in Nvidia chips and servers to China,292,130
+2026-11-30T07:53:34.982318+00:00,50678242,33,An exhaustive review of design tool hover areas,203,26
+2026-11-30T07:53:34.982318+00:00,50666051,34,"Marmot, an Alternative Go Compiler",116,28
+2026-11-30T07:53:34.982318+00:00,50686688,35,"Google Antigravity ACP using ""custom-agent"" consumes 4x quota per token",626,304
+2026-11-30T07:53:34.982318+00:00,50686078,36,Get a Cable Modem Go to Jail (1999),209,94
+2026-11-30T07:53:34.982318+00:00,50687538,37,Your family should have a shared two-factor authentication code,371,132
+2026-11-30T07:53:34.982318+00:00,50651729,38,Study explains why radiation-triggered failures occur in electronics,61,6
+2026-11-30T07:53:34.982318+00:00,50687017,39,So you want to build a mainstream formally verifiable language,108,74
+2026-11-30T07:53:34.982318+00:00,50670180,40,A Completely Useless Instruction?,58,2
+2026-11-30T07:53:34.982318+00:00,50695375,41,Update on Google Account Suspensions,30,7
+2026-11-30T07:53:34.982318+00:00,50689389,42,"Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",333,91
+2026-11-30T07:53:34.982318+00:00,50693825,43,The Shortest IPv6 Addresses,13,0
+2026-11-30T07:53:34.982318+00:00,50695970,44,Google CEO promises to review Gemini-related Google account bans,17,5
+2026-11-30T07:53:34.982318+00:00,50652028,45,Vernor Vinge: The curse of the mummy's tomb (1992),144,95
+2026-11-30T07:53:34.982318+00:00,50695664,46,Ask HN: What software and hardware are you sing for self hosted LLM rigs?,17,3
+2026-11-30T07:53:34.982318+00:00,50693725,47,If It Floats,14,2
+2026-11-30T07:53:34.982318+00:00,50629853,48,The M-Vave FM-1 FM Synthesizer and the Success of Open Source,192,123
+2026-11-30T07:53:34.982318+00:00,50676723,49,Audible removes download option for purchased audiobooks,1487,555
+2026-11-30T07:53:34.982318+00:00,50689469,50,Salesforce: Turning a Freescale Dev Board into a Macintosh,73,30
