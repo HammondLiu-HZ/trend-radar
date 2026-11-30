@@ -64179,3 +64179,53 @@ captured_at,story_id,rank,title,score,comments
 2026-11-30T07:53:34.982318+00:00,50629853,48,The M-Vave FM-1 FM Synthesizer and the Success of Open Source,192,123
 2026-11-30T07:53:34.982318+00:00,50676723,49,Audible removes download option for purchased audiobooks,1487,555
 2026-11-30T07:53:34.982318+00:00,50689469,50,Salesforce: Turning a Freescale Dev Board into a Macintosh,73,30
+2026-11-30T21:09:18.927805+00:00,50704996,1,"Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",101,18
+2026-11-30T21:09:18.927805+00:00,50701252,2,Cryptanalytic result from Anthropic: paper title leaked,328,457
+2026-11-30T21:09:18.927805+00:00,50705876,3,Behringer shuts down its German development center after 37 Years,26,7
+2026-11-30T21:09:18.927805+00:00,50698903,4,"Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",683,367
+2026-11-30T21:09:18.927805+00:00,50704184,5,Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet,70,28
+2026-11-30T21:09:18.927805+00:00,50704958,6,Quantum Quasi-polynomial algorithms for lattice problems,45,7
+2026-11-30T21:09:18.927805+00:00,50705136,7,CrowdGPT – A Collaboratively Trained AI,36,15
+2026-11-30T21:09:18.927805+00:00,50703563,8,DoorDash reduced LLM search costs by 98% without losing accuracy,124,95
+2026-11-30T21:09:18.927805+00:00,50699217,9,I built an LLM where Gemini 4 wrote the initial weights as code,429,143
+2026-11-30T21:09:18.927805+00:00,50703799,10,A 5090 has more transistors than existed on the planet in 1972,215,87
+2026-11-30T21:09:18.927805+00:00,50699609,11,"We Must Pace the Frontier, Part 2",221,391
+2026-11-30T21:09:18.927805+00:00,50678290,12,iOS on iPod Nano,99,30
+2026-11-30T21:09:18.927805+00:00,50701430,13,US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud,110,47
+2026-11-30T21:09:18.927805+00:00,50698834,14,"Roc version 0.1.0, eight years in the making",391,92
+2026-11-30T21:09:18.927805+00:00,50704546,15,"Philip Emanuel Weidmann, developer of Heretic, found dead",178,55
+2026-11-30T21:09:18.927805+00:00,50703504,16,"FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",34,5
+2026-11-30T21:09:18.927805+00:00,50702913,17,How we got RCE in ARTEX,61,10
+2026-11-30T21:09:18.927805+00:00,50704595,18,"Show HN: Device, a free open-source DAW for Mac, Windows and Linux",20,4
+2026-11-30T21:09:18.927805+00:00,50699391,19,Uncovering Hidden TCP Throttling in the Linux Kernel,252,26
+2026-11-30T21:09:18.927805+00:00,50699057,20,AlexNot is a pure-symbolic ARC-AGI-1/2 solver,170,26
+2026-11-30T21:09:18.927805+00:00,50703573,21,No WiFi on British Airways today cause their SSL certificate expired 4 days ago,125,63
+2026-11-30T21:09:18.927805+00:00,50679486,22,How to Crochet Hyperbolic Space,10,0
+2026-11-30T21:09:18.927805+00:00,50702171,23,A Visual Guide to Agent Harnesses,76,10
+2026-11-30T21:09:18.927805+00:00,50703208,24,Compare AI models side by side in a spreadsheet format,32,10
+2026-11-30T21:09:18.927805+00:00,50700773,25,The TV Mahjong Game: Straight and to the Point,51,4
+2026-11-30T21:09:18.927805+00:00,50701050,26,Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system,205,129
+2026-11-30T21:09:18.927805+00:00,50695539,27,Sudoku's Hidden Rule,440,200
+2026-11-30T21:09:18.927805+00:00,50699112,28,Show HN: Web app to practice piano from a MIDI file,24,5
+2026-11-30T21:09:18.927805+00:00,50681071,29,"polykatamari – roll up the world, one vertex at a time",20,8
+2026-11-30T21:09:18.927805+00:00,50698780,30,"Open-source, GPU-first EM simulation and automated meshing for KiCad",78,12
+2026-11-30T21:09:18.927805+00:00,50681949,31,Zen of Palm (2003) [pdf],88,26
+2026-11-30T21:09:18.927805+00:00,50693649,32,Claude and I found a dwarf planet candidate,512,188
+2026-11-30T21:09:18.927805+00:00,50676130,33,The state of Rust allocators in 2026: stabilised,203,82
+2026-11-30T21:09:18.927805+00:00,50693569,34,Post-quantum encryption adoption,417,234
+2026-11-30T21:09:18.927805+00:00,50701582,35,"Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",26,5
+2026-11-30T21:09:18.927805+00:00,50702344,36,A Better UTF-8 Automaton,8,0
+2026-11-30T21:09:18.927805+00:00,50701857,37,"Show HN: ZAR – A new archive format with history, deduplication, encryption",11,3
+2026-11-30T21:09:18.927805+00:00,50670668,38,Cloth Simulation with XBPD,62,19
+2026-11-30T21:09:18.927805+00:00,50699176,39,AI is now smarter than me,160,162
+2026-11-30T21:09:18.927805+00:00,50698797,40,People report Claude sabotages any ML-related projects/tasks,995,331
+2026-11-30T21:09:18.927805+00:00,50701931,41,What Are Agent Swarms?,11,0
+2026-11-30T21:09:18.927805+00:00,50673685,42,Universal 3D nanoscale assembly with DNA polycubes,68,8
+2026-11-30T21:09:18.927805+00:00,50702165,43,Software's Industrial Revolution,8,0
+2026-11-30T21:09:18.927805+00:00,50695689,44,Emulator for Symbolics XL-1200 Lisp machine,102,18
+2026-11-30T21:09:18.927805+00:00,50693623,45,Cyanobacterium can adapt to simulated Martian conditions,148,55
+2026-11-30T21:09:18.927805+00:00,50704827,46,"""Yesterday, OpenRouter users spent more on models from Google than Anthropic""",12,5
+2026-11-30T21:09:18.927805+00:00,50693315,47,Banned from Google?,928,423
+2026-11-30T21:09:18.927805+00:00,50702393,48,Ending the IT Megaproject Curse,6,1
+2026-11-30T21:09:18.927805+00:00,50691466,49,Anthropic has made a major breakthrough in theoretical cryptanalysis,629,572
+2026-11-30T21:09:18.927805+00:00,50703930,50,Grok Build Instead of Cursor,20,2
