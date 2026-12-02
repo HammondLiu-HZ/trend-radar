@@ -64279,3 +64279,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-01T10:37:21.201872+00:00,50710011,48,From one Claude Code session to a team of agents,42,13
 2026-12-01T10:37:21.201872+00:00,50687036,49,Fractal Cluster,13,5
 2026-12-01T10:37:21.201872+00:00,50702913,50,How we got RCE in ARTEX,83,10
+2026-12-02T08:42:19.963610+00:00,50718402,1,"Amazon Ergo: A fast, cost-effective open-weights model",1425,574
+2026-12-02T08:42:19.963610+00:00,50724771,2,TinyGo 0.45.0 Released,134,14
+2026-12-02T08:42:19.963610+00:00,50724017,3,Code-driven AI illustrations are more useful than images from image models,176,104
+2026-12-02T08:42:19.963610+00:00,50724381,4,OpenMono: The open-source mono font,145,47
+2026-12-02T08:42:19.963610+00:00,50690049,5,Paprika Powers This Village in Serbia,31,1
+2026-12-02T08:42:19.963610+00:00,50698717,6,Advent of Code 2026,515,569
+2026-12-02T08:42:19.963610+00:00,50720734,7,Bacteria linked to inflammatory bowel disease identified with help from gamers,249,83
+2026-12-02T08:42:19.963610+00:00,50717444,8,Ty 1.0: Fast Python type checker and language server,579,133
+2026-12-02T08:42:19.963610+00:00,50718594,9,"Michael Levin's ""Platonic Space Hypothesis"" aims to explain emergent behavior",178,120
+2026-12-02T08:42:19.963610+00:00,50719485,10,ATProto's private data protocol is now in beta,315,136
+2026-12-02T08:42:19.963610+00:00,50721509,11,Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers,55,14
+2026-12-02T08:42:19.963610+00:00,50716305,12,Cryptopocalypse,588,313
+2026-12-02T08:42:19.963610+00:00,50724245,13,Repository Is Maintained by the New Official Heretic Community,143,13
+2026-12-02T08:42:19.963610+00:00,50721160,14,Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini),122,16
+2026-12-02T08:42:19.963610+00:00,50717614,15,CellGemma: Predicting cell responses to help accelerate cancer research,233,70
+2026-12-02T08:42:19.963610+00:00,50723105,16,Finding your ISP router's credentials,101,39
+2026-12-02T08:42:19.963610+00:00,50723511,17,"Can we stop with the vulnerability fear, uncertainty and doubt, please",244,172
+2026-12-02T08:42:19.963610+00:00,50715275,18,Micromorts – visualizing your chances of dying doing everyday activities,360,183
+2026-12-02T08:42:19.963610+00:00,50722317,19,Warren Buffett has died,1754,655
+2026-12-02T08:42:19.963610+00:00,50717029,20,Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses,389,171
+2026-12-02T08:42:19.963610+00:00,50693207,21,Show HN: Gully Cricket,82,21
+2026-12-02T08:42:19.963610+00:00,50721097,22,"The cost of a story, and how it’s gone since we removed the paywall",113,39
+2026-12-02T08:42:19.963610+00:00,50687515,23,TCP/IP over the air with LinHT,156,24
+2026-12-02T08:42:19.963610+00:00,50695740,24,Amazon S3 now supports reading parts of multipart uploads in progress,201,45
+2026-12-02T08:42:19.963610+00:00,50690132,25,Show HN: Learn Japanese kanji by understanding their parts,73,33
+2026-12-02T08:42:19.963610+00:00,50698860,26,Cyclospora Forever?,18,2
+2026-12-02T08:42:19.963610+00:00,50726147,27,Minimal dark mode styles for Hacker News,7,0
+2026-12-02T08:42:19.963610+00:00,50724820,28,Cognitive Surrender – Addyosmani.com,91,66
+2026-12-02T08:42:19.963610+00:00,50699347,29,Swarm Scaling,5,0
+2026-12-02T08:42:19.963610+00:00,50720969,30,Unnatural Maths,118,53
+2026-12-02T08:42:19.963610+00:00,50720630,31,Z2RAM Claims SRAM Memory Speeds at Much Greater Density,110,35
+2026-12-02T08:42:19.963610+00:00,50713342,32,Goals don't work. Rely on your values,476,185
+2026-12-02T08:42:19.963610+00:00,50710127,33,"Cause of FAA systems failure that grounded flights identified, L3Harris says",214,200
+2026-12-02T08:42:19.963610+00:00,50694060,34,So you just bought a $450M Leonardo da Vinci painting. Now what? (2017),76,45
+2026-12-02T08:42:19.963610+00:00,50717648,35,Michael Caine has died,678,172
+2026-12-02T08:42:19.963610+00:00,50720975,36,GTA 6 and the weaponization of copyright,295,230
+2026-12-02T08:42:19.963610+00:00,50712143,37,C++ needs to catch up,329,351
+2026-12-02T08:42:19.963610+00:00,50713737,38,Baggins End,107,43
+2026-12-02T08:42:19.963610+00:00,50681678,39,Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt,166,48
+2026-12-02T08:42:19.963610+00:00,50724857,40,Show HN: Open-Source Tour of Python,10,0
+2026-12-02T08:42:19.963610+00:00,50611496,41,How Neo4j built a graph database in 20 years and 10 weeks,119,32
+2026-12-02T08:42:19.963610+00:00,50688611,42,Native regions: a borrow-checked sublanguage inside Clojure,7,0
+2026-12-02T08:42:19.963610+00:00,50724166,43,Easl – Enhanced Abstraction Shader Language,10,2
+2026-12-02T08:42:19.963610+00:00,50715208,44,The invention of the supermarket,77,56
+2026-12-02T08:42:19.963610+00:00,50713581,45,Show HN: A GUI for polishing the text your coding agent writes,206,96
+2026-12-02T08:42:19.963610+00:00,50725832,46,German company sets its sights on super heavy rocket after historic launch,11,0
+2026-12-02T08:42:19.963610+00:00,50723588,47,Stripe payment links that charge a buyer and deliver nothing,15,1
+2026-12-02T08:42:19.963610+00:00,50721114,48,Jovial J73 Compiler,38,12
+2026-12-02T08:42:19.963610+00:00,50725676,49,Baidu's Unlimited SVG generates SVGs from images stroke by stroke,16,1
+2026-12-02T08:42:19.963610+00:00,50690211,50,The cost of misdiagnosing a performance problem,29,3
