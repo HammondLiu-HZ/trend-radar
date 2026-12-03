@@ -64329,3 +64329,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-02T08:42:19.963610+00:00,50721114,48,Jovial J73 Compiler,38,12
 2026-12-02T08:42:19.963610+00:00,50725676,49,Baidu's Unlimited SVG generates SVGs from images stroke by stroke,16,1
 2026-12-02T08:42:19.963610+00:00,50690211,50,The cost of misdiagnosing a performance problem,29,3
+2026-12-03T11:14:07.381790+00:00,50742477,1,Anatomy of an AI Kill Chain,162,91
+2026-12-03T11:14:07.381790+00:00,50730738,2,NSA advises immediate transition to post-quantum cryptography,2325,1138
+2026-12-03T11:14:07.381790+00:00,50742379,3,"Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",52,12
+2026-12-03T11:14:07.381790+00:00,50736464,4,"Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",833,181
+2026-12-03T11:14:07.381790+00:00,50734452,5,What to Make of the NSA Advisory,940,274
+2026-12-03T11:14:07.381790+00:00,50743564,6,Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV),10,2
+2026-12-03T11:14:07.381790+00:00,50740535,7,Agent harnesses need their eBPF,174,39
+2026-12-03T11:14:07.381790+00:00,50705804,8,The E-ink Computing Challenge,188,89
+2026-12-03T11:14:07.381790+00:00,50732864,9,The end of freelance web development,523,443
+2026-12-03T11:14:07.381790+00:00,50711763,10,HTML esoterica – en-GB vs. en_GB,76,18
+2026-12-03T11:14:07.381790+00:00,50730556,11,Nvidia partners with SpaceX to launch datacenters into space,478,1316
+2026-12-03T11:14:07.381790+00:00,50740554,12,Joint statement on transition to post-quantum cryptography,360,328
+2026-12-03T11:14:07.381790+00:00,50701357,13,Memory Safety for Skeptics – Queue,20,3
+2026-12-03T11:14:07.381790+00:00,50736864,15,"After a year of tinkering, my factory is finally running smoothly",228,300
+2026-12-03T11:14:07.381790+00:00,50719276,16,The Michigan Left is a clever highway fix for cutting left-turn crashes,232,271
+2026-12-03T11:14:07.381790+00:00,50739205,17,Why the NSA Wants You to Hurry,91,47
+2026-12-03T11:14:07.381790+00:00,50705436,18,Magical tales have a longer history than previously suspected: research (2016),27,25
+2026-12-03T11:14:07.381790+00:00,50716882,19,Optimizing Decision Models by Asking Side Questions,12,2
+2026-12-03T11:14:07.381790+00:00,50733624,20,Zig gets improved float parser/formatter,248,57
+2026-12-03T11:14:07.381790+00:00,50733083,21,Laravel Go,244,183
+2026-12-03T11:14:07.381790+00:00,50735572,22,Anthropic and OpenAI should release their secret internal models,755,487
+2026-12-03T11:14:07.381790+00:00,50733552,23,Amber Eye: a Slay the Spire engine approaching top-level play,236,101
+2026-12-03T11:14:07.381790+00:00,50740889,24,"Show HN: Self-hosted Docker image registry. One container, two simple accounts",37,18
+2026-12-03T11:14:07.381790+00:00,50715922,25,Dfdu: Fast disk usage browser for the terminal and desktop,68,20
+2026-12-03T11:14:07.381790+00:00,50726740,26,Navigating Stanisław Lem,89,33
+2026-12-03T11:14:07.381790+00:00,50731512,27,B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP,208,200
+2026-12-03T11:14:07.381790+00:00,50716606,28,Ask HN: Who is hiring? (December 2026),208,220
+2026-12-03T11:14:07.381790+00:00,50735795,29,Show HN: Open-source guitar practice studio with stem extraction and NAM rigs,146,44
+2026-12-03T11:14:07.381790+00:00,50733215,30,AI adoption is an org design problem,169,148
+2026-12-03T11:14:07.381790+00:00,50732953,31,Meta Announces IRL App,162,190
+2026-12-03T11:14:07.381790+00:00,50727922,32,The bitter lesson ate your AI factory,386,286
+2026-12-03T11:14:07.381790+00:00,50740863,33,Building z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA,18,1
+2026-12-03T11:14:07.381790+00:00,50712085,34,Open source theater: How to fake a multinational on a hobby budget,62,10
+2026-12-03T11:14:07.381790+00:00,50732761,35,Subminute CI,157,63
+2026-12-03T11:14:07.381790+00:00,50706924,36,Hadwiger's Covering Conjecture in Three Dimensions,5,2
+2026-12-03T11:14:07.381790+00:00,50729675,37,"GameMaker adopts Godot's AI policy, hoping to establish consistency",230,248
+2026-12-03T11:14:07.381790+00:00,50716605,38,Ask HN: Who wants to be hired? (December 2026),105,513
+2026-12-03T11:14:07.381790+00:00,50733838,39,Truss: A programming language optimized for agent-written software,123,88
+2026-12-03T11:14:07.381790+00:00,50743558,40,Leaked: The secret Chat Control 2.0 mandate EU govts are pushing [pdf],8,1
+2026-12-03T11:14:07.381790+00:00,50731215,41,Finding faster quantum algorithms with agents and formal verification,132,24
+2026-12-03T11:14:07.381790+00:00,50733106,42,Kagi Us-East4 Outage,104,38
+2026-12-03T11:14:07.381790+00:00,50730306,43,Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU,152,58
+2026-12-03T11:14:07.381790+00:00,50740755,44,Jeff Dean's startup raises $1.2B,98,51
+2026-12-03T11:14:07.381790+00:00,50734745,45,OpenSSH Post-Quantum Cryptography,250,28
+2026-12-03T11:14:07.381790+00:00,50743028,46,"Nov record heat was so far above normal, hit levels not expected until the 2030s",10,1
+2026-12-03T11:14:07.381790+00:00,50733695,47,NPM crossed 1T monthly downloads in September,81,54
+2026-12-03T11:14:07.381790+00:00,50728302,48,Don't Trust People Who Talk Like This,1013,430
+2026-12-03T11:14:07.381790+00:00,50735630,49,The Uberization of Software,59,49
+2026-12-03T11:14:07.381790+00:00,50700017,50,JOP – Java Optimized Processor,37,12
