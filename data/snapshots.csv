@@ -64478,3 +64478,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-04T16:50:28.427902+00:00,50746009,48,"Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",145,52
 2026-12-04T16:50:28.427902+00:00,50751083,49,NixOS 26.11,481,220
 2026-12-04T16:50:28.427902+00:00,50745806,50,"Mistral Crash Dynamics, aka Crashtral",169,16
+2026-12-04T23:45:27.351817+00:00,50762585,1,Did AI rediscover a cryptographic attack NSA had known since 2015?,700,497
+2026-12-04T23:45:27.351817+00:00,50764475,2,Claude still falls for old jailbreak exploits,255,135
+2026-12-04T23:45:27.351817+00:00,50764235,3,Into which trinitarian heresy hath ye fallen?,303,215
+2026-12-04T23:45:27.351817+00:00,50762368,4,CleanYourTV: Remove Ads and Bloat from Android TV and Google TV,357,137
+2026-12-04T23:45:27.351817+00:00,50764364,5,"Rare books destroyed in truck crash, upending Oakland man's future",184,54
+2026-12-04T23:45:27.351817+00:00,50764602,6,Our next chapter: Thunderbird Technologies Corporation,149,85
+2026-12-04T23:45:27.351817+00:00,50765700,7,Measuring model capabilities for pacing the frontier,107,45
+2026-12-04T23:45:27.351817+00:00,50767789,8,"How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",36,14
+2026-12-04T23:45:27.351817+00:00,50767100,9,I just heard from a reliable source that ECC P-256 was broken,188,68
+2026-12-04T23:45:27.351817+00:00,50764457,10,Open Source Volumetric Capture,101,0
+2026-12-04T23:45:27.351817+00:00,50765708,11,C64 3D first person game written in assembly by an LLM,89,31
+2026-12-04T23:45:27.351817+00:00,50757517,12,Intellectual Debt After Generative AI,448,331
+2026-12-04T23:45:27.351817+00:00,50763084,13,The spectrum between coding and vibe coding,125,81
+2026-12-04T23:45:27.351817+00:00,50758542,14,An OS with no threads: The Actor Model,281,142
+2026-12-04T23:45:27.351817+00:00,50759568,15,Got PQC?,289,155
+2026-12-04T23:45:27.351817+00:00,50762625,16,"Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",203,100
+2026-12-04T23:45:27.351817+00:00,50764816,17,"Darling: Steam, WebKit and the Road to Mac OS 9",107,19
+2026-12-04T23:45:27.351817+00:00,50761885,18,Wax: A User-Friendly Syntax for WebAssembly,162,41
+2026-12-04T23:45:27.351817+00:00,50765213,19,Rust (game) is being rewritten in C#,59,69
+2026-12-04T23:45:27.351817+00:00,50763308,20,I pen plotted secp256k1 (Bitcoin's elliptic curve),167,43
+2026-12-04T23:45:27.351817+00:00,50766453,21,Minimax M4 Benchmarks on Artificial Analysis,25,9
+2026-12-04T23:45:27.351817+00:00,50767154,22,Post-Quantum GitHub SSH,18,8
+2026-12-04T23:45:27.351817+00:00,50758376,23,How I almost found the eMudhra d=4 Private Key,340,68
+2026-12-04T23:45:27.351817+00:00,50763966,24,Acute Effects of Fasting on Cognitive Performance: A Systematic Review,60,38
+2026-12-04T23:45:27.351817+00:00,50757548,25,Avoiding embarrassment is getting expensive,428,249
+2026-12-04T23:45:27.351817+00:00,50762554,26,HN Jobs Trends,283,164
+2026-12-04T23:45:27.351817+00:00,50759957,27,"US banks are sharing Social Security numbers with advertising giants Reddit, X",625,245
+2026-12-04T23:45:27.351817+00:00,50763626,28,Icewind Dale,161,106
+2026-12-04T23:45:27.351817+00:00,50766754,29,Show HN: AI tools that run in browser via WebGPU with no uploads,14,7
+2026-12-04T23:45:27.351817+00:00,50767641,30,Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls,37,9
+2026-12-04T23:45:27.351817+00:00,50765576,31,Hafenbaron – an economic simulation in the style of 'Ports of Call',26,2
+2026-12-04T23:45:27.351817+00:00,50765531,32,Who is accountable for the acts of AI systems?,35,50
+2026-12-04T23:45:27.351817+00:00,50760520,33,Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill),551,315
+2026-12-04T23:45:27.351817+00:00,50746915,34,"Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",92,16
+2026-12-04T23:45:27.351817+00:00,50765469,35,Show HN: Plastic disk force chain simulator,17,7
+2026-12-04T23:45:27.351817+00:00,50762626,36,Where does the Fourier transform come from?,51,34
+2026-12-04T23:45:27.351817+00:00,50760716,37,Fears over OpenAI missing revenue targets prompt tech sell-off,239,145
+2026-12-04T23:45:27.351817+00:00,50751970,38,Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090,397,103
+2026-12-04T23:45:27.351817+00:00,50767861,39,Nvidia finds 'material weakness' in controls over financial reporting,14,0
+2026-12-04T23:45:27.351817+00:00,50745210,40,Transferring human thoughts into Qwen,238,127
+2026-12-04T23:45:27.351817+00:00,50750276,41,Post-quantum key exchange in Tailscale v1.106,500,98
+2026-12-04T23:45:27.351817+00:00,50756452,42,Plain Text Accounting,166,66
+2026-12-04T23:45:27.351817+00:00,50756380,43,Memtest86+ v9.10 adds NUMA support for multi-socket servers,144,9
+2026-12-04T23:45:27.351817+00:00,50756729,44,Keeping HTTPS Connections Safe in Chrome,502,275
+2026-12-04T23:45:27.351817+00:00,50754860,45,I quit big tech to build with AI,832,438
+2026-12-04T23:45:27.351817+00:00,50766634,46,"Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC",3,0
+2026-12-04T23:45:27.351817+00:00,50755448,47,Qwen4-35B-A3B,964,238
+2026-12-04T23:45:27.351817+00:00,50755297,48,Am I a developer or just a good Googler? (2013),177,88
+2026-12-04T23:45:27.351817+00:00,50766296,49,AI may not be a bubble. But the way we're financing it might be,14,2
+2026-12-04T23:45:27.351817+00:00,50749376,50,Prelude 9B open European model,962,265
