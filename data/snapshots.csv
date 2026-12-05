@@ -64628,3 +64628,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-05T16:59:52.745978+00:00,50762368,48,CleanYourTV: Remove Ads and Bloat from Android TV and Google TV,579,196
 2026-12-05T16:59:52.745978+00:00,50748207,49,The Demise of Deno,60,54
 2026-12-05T16:59:52.745978+00:00,50764457,50,Open Source Volumetric Capture,165,2
+2026-12-05T23:08:17.658462+00:00,50778105,1,RSS Still Works,147,54
+2026-12-05T23:08:17.658462+00:00,50775641,2,Joint statement from Anthropic and OpenAI on recent advances in cryptography,751,575
+2026-12-05T23:08:17.658462+00:00,50777949,3,Brazil Sends Google the Bill for YouTube's Fake AI Doctors,94,25
+2026-12-05T23:08:17.658462+00:00,50778049,4,"OpenBridge, a modern standard for industrial UIs",75,8
+2026-12-05T23:08:17.658462+00:00,50776787,5,"DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",129,23
+2026-12-05T23:08:17.658462+00:00,50777899,6,I'm Archiving the GTK Bindings,38,15
+2026-12-05T23:08:17.658462+00:00,50772977,7,"OpenSSH: ""switch default key type generated to ECDSA NISTP384""",499,259
+2026-12-05T23:08:17.658462+00:00,50774578,8,Mistral Vibe: The coding agent for chonky codebases,275,105
+2026-12-05T23:08:17.658462+00:00,50778103,9,Royal Society Publishing Photography Competition Finalists 2026,24,1
+2026-12-05T23:08:17.658462+00:00,50777765,10,Cryptography rumors are getting more specific,37,20
+2026-12-05T23:08:17.658462+00:00,50775795,11,"Yes, P-256 is probably cooked",166,84
+2026-12-05T23:08:17.658462+00:00,50770970,12,Google Play Integrity locks out alternative operating systems,780,403
+2026-12-05T23:08:17.658462+00:00,50776982,13,The need for at least a third mobile OS option,51,33
+2026-12-05T23:08:17.658462+00:00,50777628,14,Anthropic is not living up to its ideals,194,128
+2026-12-05T23:08:17.658462+00:00,50777717,15,All-Attention Transformer,19,5
+2026-12-05T23:08:17.658462+00:00,50773224,16,Why not rewrite ESLint in Rust?,209,199
+2026-12-05T23:08:17.658462+00:00,50743213,17,Proof-oriented programming in Verus vs. Lean,13,0
+2026-12-05T23:08:17.658462+00:00,50773827,18,Reinforcement Learning from Verifiable Rewards (eBook),99,12
+2026-12-05T23:08:17.658462+00:00,50773867,19,"AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",96,41
+2026-12-05T23:08:17.658462+00:00,50772881,20,OpenEMR Electronic Health Record Platform Under Siege,121,41
+2026-12-05T23:08:17.658462+00:00,50773386,21,"Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",80,30
+2026-12-05T23:08:17.658462+00:00,50770612,22,FreeHand,365,168
+2026-12-05T23:08:17.658462+00:00,50773105,23,OpenAI mcpfs: MCP Filesystem Tools,106,54
+2026-12-05T23:08:17.658462+00:00,50735798,24,13 Years' Data Fuels NASA's Prithvi AI Model,16,2
+2026-12-05T23:08:17.658462+00:00,50748389,25,Continuous reinvention: Volumes that fit,17,0
+2026-12-05T23:08:17.658462+00:00,50734761,26,"Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",136,12
+2026-12-05T23:08:17.658462+00:00,50773480,27,A growing number of heists target cargoes of kit for data centres,60,14
+2026-12-05T23:08:17.658462+00:00,50772972,28,Show HN: Post-quantum secure boot for the ESP32 and Pico 2,76,25
+2026-12-05T23:08:17.658462+00:00,50775540,29,Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote,182,38
+2026-12-05T23:08:17.658462+00:00,50778122,30,Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters,6,1
+2026-12-05T23:08:17.658462+00:00,50776401,31,"OpenIDEA – The IDE you know, rebuilt in Rust",21,15
+2026-12-05T23:08:17.658462+00:00,50772169,32,Your Attention Costs $100k,956,421
+2026-12-05T23:08:17.658462+00:00,50771319,33,California to require businesses to provide customers with human support,627,366
+2026-12-05T23:08:17.658462+00:00,50776426,34,Show HN: Ibex a C++ engine for Polars and standalone DSL,20,7
+2026-12-05T23:08:17.658462+00:00,50723145,35,Making cement in seconds just needs a big microwave,114,52
+2026-12-05T23:08:17.658462+00:00,50757517,36,Intellectual Debt After Generative AI,682,464
+2026-12-05T23:08:17.658462+00:00,50734463,37,"For random numbers on the GPU, encrypt a counter",39,24
+2026-12-05T23:08:17.658462+00:00,50773964,38,Exercise may increase muscle size primarily by reducing protein breakdown,152,48
+2026-12-05T23:08:17.658462+00:00,50777858,39,Science Fiction for People Who Hate Science Fiction,36,40
+2026-12-05T23:08:17.658462+00:00,50773634,40,Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic,65,43
+2026-12-05T23:08:17.658462+00:00,50770896,41,"NSA, NIST, and post-quantum cryptography (2022)",193,23
+2026-12-05T23:08:17.658462+00:00,50773516,42,Website where an animated cat generates your password,222,73
+2026-12-05T23:08:17.658462+00:00,50742755,43,Forced Colour Testing,22,0
+2026-12-05T23:08:17.658462+00:00,50768834,44,My OpenAI Dot made a discovery without me asking,790,408
+2026-12-05T23:08:17.658462+00:00,50772938,45,I Have Post-Quantum Depression,41,8
+2026-12-05T23:08:17.658462+00:00,50776835,46,"Don't Write ""None.""",9,4
+2026-12-05T23:08:17.658462+00:00,50774037,47,"Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",22,5
+2026-12-05T23:08:17.658462+00:00,50772813,48,Drop the FFN – A Column Attention Transformer for TinyStories,31,3
+2026-12-05T23:08:17.658462+00:00,50769304,49,Tinybrowser: A browser running directly in the browser,171,60
+2026-12-05T23:08:17.658462+00:00,50775764,50,AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost,10,0
