@@ -64528,3 +64528,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-04T23:45:27.351817+00:00,50755297,48,Am I a developer or just a good Googler? (2013),177,88
 2026-12-04T23:45:27.351817+00:00,50766296,49,AI may not be a bubble. But the way we're financing it might be,14,2
 2026-12-04T23:45:27.351817+00:00,50749376,50,Prelude 9B open European model,962,265
+2026-12-05T07:21:26.283342+00:00,50768834,1,My OpenAI Dot made a discovery without me asking,473,196
+2026-12-05T07:21:26.283342+00:00,50770294,2,What broke when I enabled PQC for Git and SSH,59,15
+2026-12-05T07:21:26.283342+00:00,50770393,3,"BetterSPICE is a free, open-source SPICE circuit simulator",49,16
+2026-12-05T07:21:26.283342+00:00,50769342,4,OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf],162,88
+2026-12-05T07:21:26.283342+00:00,50762585,5,Did AI rediscover a cryptographic attack NSA had known since 2015?,855,596
+2026-12-05T07:21:26.283342+00:00,50767789,6,"How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",223,91
+2026-12-05T07:21:26.283342+00:00,50767519,7,OpenAI's matrix multiplication paper solved a harder problem in computer science,160,25
+2026-12-05T07:21:26.283342+00:00,50769304,8,Tinybrowser: A browser running directly in the browser,93,40
+2026-12-05T07:21:26.283342+00:00,50762368,9,CleanYourTV: Remove Ads and Bloat from Android TV and Google TV,493,169
+2026-12-05T07:21:26.283342+00:00,50764235,10,Into which trinitarian heresy hath ye fallen?,447,339
+2026-12-05T07:21:26.283342+00:00,50729878,11,Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA,24,2
+2026-12-05T07:21:26.283342+00:00,50764475,12,Claude still falls for old jailbreak exploits,344,194
+2026-12-05T07:21:26.283342+00:00,50748207,13,The Demise of Deno,36,19
+2026-12-05T07:21:26.283342+00:00,50764364,14,"Rare books destroyed in truck crash, upending Oakland man's future",241,73
+2026-12-05T07:21:26.283342+00:00,50770684,15,Pipedream Cybersecurity Incident,11,2
+2026-12-05T07:21:26.283342+00:00,50757517,16,Intellectual Debt After Generative AI,551,378
+2026-12-05T07:21:26.283342+00:00,50764602,17,Our next chapter: Thunderbird Technologies Corporation,208,122
+2026-12-05T07:21:26.283342+00:00,50739109,18,Boris and Tibo: Silicon Valley Embraces the Franchise Player,31,13
+2026-12-05T07:21:26.283342+00:00,50765700,19,Measuring model capabilities for pacing the frontier,163,81
+2026-12-05T07:21:26.283342+00:00,50758542,20,An OS with no threads: The Actor Model,324,144
+2026-12-05T07:21:26.283342+00:00,50763084,21,The spectrum between coding and vibe coding,183,110
+2026-12-05T07:21:26.283342+00:00,50764457,22,Open Source Volumetric Capture,152,1
+2026-12-05T07:21:26.283342+00:00,50767100,23,I just heard from a reliable source that ECC P-256 was broken,389,177
+2026-12-05T07:21:26.283342+00:00,50765213,24,Rust (game) is being rewritten in C#,111,126
+2026-12-05T07:21:26.283342+00:00,50769052,25,Make Me a Million-Bench: a benchmark where AIs build companies in the real world,64,47
+2026-12-05T07:21:26.283342+00:00,50769564,26,"Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",16,0
+2026-12-05T07:21:26.283342+00:00,50762625,27,"Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",268,123
+2026-12-05T07:21:26.283342+00:00,50764816,28,"Darling: Steam, WebKit and the Road to Mac OS 9",139,26
+2026-12-05T07:21:26.283342+00:00,50761885,29,Wax: A User-Friendly Syntax for WebAssembly,198,46
+2026-12-05T07:21:26.283342+00:00,50719049,30,Termite Mounds as Colimits,4,0
+2026-12-05T07:21:26.283342+00:00,50763308,31,I pen plotted secp256k1 (Bitcoin's elliptic curve),203,48
+2026-12-05T07:21:26.283342+00:00,50763626,32,Icewind Dale,184,110
+2026-12-05T07:21:26.283342+00:00,50767641,33,Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls,178,133
+2026-12-05T07:21:26.283342+00:00,50766453,34,Minimax M4 Benchmarks on Artificial Analysis,58,29
+2026-12-05T07:21:26.283342+00:00,50759957,35,"Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",679,274
+2026-12-05T07:21:26.283342+00:00,50763966,36,Acute Effects of Fasting on Cognitive Performance: A Systematic Review,88,48
+2026-12-05T07:21:26.283342+00:00,50765708,37,C64 3D first person game written in assembly by an LLM,114,45
+2026-12-05T07:21:26.283342+00:00,50770044,38,Show HN: Rust Commander,6,0
+2026-12-05T07:21:26.283342+00:00,50762554,39,HN Jobs Trends,326,177
+2026-12-05T07:21:26.283342+00:00,50767154,40,Post-Quantum GitHub SSH,50,24
+2026-12-05T07:21:26.283342+00:00,50770216,41,Terraform Industries market expansion strategy,5,1
+2026-12-05T07:21:26.283342+00:00,50769528,42,ASCII Validation from 2.5 to 114 GB/s with SIMD,7,3
+2026-12-05T07:21:26.283342+00:00,50760520,43,Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill),588,328
+2026-12-05T07:21:26.283342+00:00,50745210,44,Transferring human thoughts into Qwen,246,128
+2026-12-05T07:21:26.283342+00:00,50770682,45,OpenAI hasn't proved P=BQP,7,0
+2026-12-05T07:21:26.283342+00:00,50770069,46,"UBS: 3,302 billionaires now hold almost $20T wealth",41,53
+2026-12-05T07:21:26.283342+00:00,50746915,47,"Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",97,20
+2026-12-05T07:21:26.283342+00:00,50756452,48,Plain Text Accounting,184,71
+2026-12-05T07:21:26.283342+00:00,50759568,49,Got PQC?,327,164
+2026-12-05T07:21:26.283342+00:00,50766754,50,Show HN: AI tools that run in browser via WebGPU with no uploads,33,12
