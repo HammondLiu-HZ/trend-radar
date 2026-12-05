@@ -64578,3 +64578,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-05T07:21:26.283342+00:00,50756452,48,Plain Text Accounting,184,71
 2026-12-05T07:21:26.283342+00:00,50759568,49,Got PQC?,327,164
 2026-12-05T07:21:26.283342+00:00,50766754,50,Show HN: AI tools that run in browser via WebGPU with no uploads,33,12
+2026-12-05T16:59:52.745978+00:00,50772977,1,"OpenSSH: ""switch default key type generated to ECDSA NISTP384""",238,112
+2026-12-05T16:59:52.745978+00:00,50774635,2,Cryptography changes in OpenSSH (in OpenBSD -current),38,2
+2026-12-05T16:59:52.745978+00:00,50770970,3,Google Play Integrity locks out alternative operating systems,565,260
+2026-12-05T16:59:52.745978+00:00,50772881,4,OpenEMR Electronic Health Record Platform Under Siege,67,10
+2026-12-05T16:59:52.745978+00:00,50774578,5,Mistral Vibe: The coding agent for chonky codebases,16,0
+2026-12-05T16:59:52.745978+00:00,50773105,6,OpenAI mcpfs: MCP Filesystem Tools,48,25
+2026-12-05T16:59:52.745978+00:00,50773634,7,Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic,25,5
+2026-12-05T16:59:52.745978+00:00,50773827,8,Reinforcement Learning from Verifiable Rewards (eBook),14,1
+2026-12-05T16:59:52.745978+00:00,50772972,9,Show HN: Post-quantum secure boot for the ESP32 and Pico 2,39,12
+2026-12-05T16:59:52.745978+00:00,50772169,10,Your Attention Costs $100k,768,356
+2026-12-05T16:59:52.745978+00:00,50774280,11,Pond – A Linux Operating System,32,13
+2026-12-05T16:59:52.745978+00:00,50773964,12,Exercise may increase muscle size primarily by reducing protein breakdown,66,7
+2026-12-05T16:59:52.745978+00:00,50770612,13,FreeHand,231,107
+2026-12-05T16:59:52.745978+00:00,50770393,14,"BetterSPICE is a free, open-source SPICE circuit simulator",201,71
+2026-12-05T16:59:52.745978+00:00,50730526,15,SSA from Bytecode: Imperative Pearl,9,0
+2026-12-05T16:59:52.745978+00:00,50734761,16,"Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",53,3
+2026-12-05T16:59:52.745978+00:00,50769052,17,Make Me a Million-Bench: a benchmark where AIs build companies in the real world,223,155
+2026-12-05T16:59:52.745978+00:00,50773516,18,Website where an animated cat generates your password,109,39
+2026-12-05T16:59:52.745978+00:00,50773224,19,Why not rewrite ESLint in Rust?,116,108
+2026-12-05T16:59:52.745978+00:00,50771319,20,California to require businesses to provide customers with human support,455,275
+2026-12-05T16:59:52.745978+00:00,50769342,21,OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf],240,149
+2026-12-05T16:59:52.745978+00:00,50774533,22,AI Cyberattack on the Government of Canada has left defence vulnerable,31,5
+2026-12-05T16:59:52.745978+00:00,50770294,23,What broke when I enabled PQC for Git and SSH,180,71
+2026-12-05T16:59:52.745978+00:00,50723145,24,Making cement in seconds just needs a big microwave,81,40
+2026-12-05T16:59:52.745978+00:00,50770896,25,"NSA, NIST, and post-quantum cryptography (2022)",175,19
+2026-12-05T16:59:52.745978+00:00,50773386,26,"Just know stuff. (Or, how to achieve success in a machine learning PhD)",12,5
+2026-12-05T16:59:52.745978+00:00,50772813,27,Drop the FFN – A Column Attention Transformer for TinyStories,18,1
+2026-12-05T16:59:52.745978+00:00,50773867,28,"AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",10,0
+2026-12-05T16:59:52.745978+00:00,50768834,29,My OpenAI Dot made a discovery without me asking,753,382
+2026-12-05T16:59:52.745978+00:00,50757517,30,Intellectual Debt After Generative AI,649,437
+2026-12-05T16:59:52.745978+00:00,50773113,31,EmuStudio 0.50 – write and debug code on vintage computers,12,4
+2026-12-05T16:59:52.745978+00:00,50773291,32,Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years,8,1
+2026-12-05T16:59:52.745978+00:00,50769304,33,Tinybrowser: A browser running directly in the browser,162,60
+2026-12-05T16:59:52.745978+00:00,50773527,34,Binary Lifting,7,2
+2026-12-05T16:59:52.745978+00:00,50774430,35,AI data centers are paying up to 20x more than homebuilders for land,14,0
+2026-12-05T16:59:52.745978+00:00,50772938,36,I Have Post-Quantum Depression,13,1
+2026-12-05T16:59:52.745978+00:00,50762585,37,Did AI rediscover a cryptographic attack NSA had known since 2015?,965,648
+2026-12-05T16:59:52.745978+00:00,50773852,38,Ask HN: How do I reach a human being at Microsoft to fix a problem?,16,10
+2026-12-05T16:59:52.745978+00:00,50729878,39,Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA,66,3
+2026-12-05T16:59:52.745978+00:00,50756246,40,Soldiers of Misfortune: The Drawings of Urs Graf the Elder,9,1
+2026-12-05T16:59:52.745978+00:00,50717996,41,Dufuna canoe: world's second-oldest known boat,16,3
+2026-12-05T16:59:52.745978+00:00,50772060,42,"Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",35,11
+2026-12-05T16:59:52.745978+00:00,50773686,43,Claude refuses to share information on Dario Amodei's wife,131,63
+2026-12-05T16:59:52.745978+00:00,50772179,44,My second-hand 5G router came with a Tailscale backdoor named after me,170,90
+2026-12-05T16:59:52.745978+00:00,50773480,45,A growing number of heists target cargoes of kit for data centres,4,0
+2026-12-05T16:59:52.745978+00:00,50773419,46,InstaXIV – doomscroll arxiv papers,4,0
+2026-12-05T16:59:52.745978+00:00,50772431,47,Power of Nix but it's YAML (macOS and Linux),19,10
+2026-12-05T16:59:52.745978+00:00,50762368,48,CleanYourTV: Remove Ads and Bloat from Android TV and Google TV,579,196
+2026-12-05T16:59:52.745978+00:00,50748207,49,The Demise of Deno,60,54
+2026-12-05T16:59:52.745978+00:00,50764457,50,Open Source Volumetric Capture,165,2
