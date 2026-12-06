@@ -64678,3 +64678,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-05T23:08:17.658462+00:00,50772813,48,Drop the FFN – A Column Attention Transformer for TinyStories,31,3
 2026-12-05T23:08:17.658462+00:00,50769304,49,Tinybrowser: A browser running directly in the browser,171,60
 2026-12-05T23:08:17.658462+00:00,50775764,50,AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost,10,0
+2026-12-06T07:08:21.134477+00:00,50780836,1,MAI Transcribe 2.5: The new frontier of speech recognition,146,35
+2026-12-06T07:08:21.134477+00:00,50781297,2,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384,39,8
+2026-12-06T07:08:21.134477+00:00,50775641,3,Joint statement from Anthropic and OpenAI on recent advances in cryptography,1050,717
+2026-12-06T07:08:21.134477+00:00,50780204,4,Gaia unveils two-billion-star map of our galaxy and beyond,94,32
+2026-12-06T07:08:21.134477+00:00,50779419,5,The bitter lesson for agent memory,247,82
+2026-12-06T07:08:21.134477+00:00,50780145,6,Open Music Theory,112,21
+2026-12-06T07:08:21.134477+00:00,50778976,7,I gave Claude a $100 drone and some instructions,148,49
+2026-12-06T07:08:21.134477+00:00,50778049,8,"OpenBridge, a modern standard for industrial UIs",267,50
+2026-12-06T07:08:21.134477+00:00,50727227,9,Two-Photon Mesoscope,34,3
+2026-12-06T07:08:21.134477+00:00,50781172,10,Pioneer Head Unit Animations,12,4
+2026-12-06T07:08:21.134477+00:00,50779630,11,Linux 7.3 on a stock 4 MB Macintosh Plus,106,30
+2026-12-06T07:08:21.134477+00:00,50780294,12,Plato's Key-a rotation and a global scale let an LLM use other's representations,51,4
+2026-12-06T07:08:21.134477+00:00,50717499,13,Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything,53,1
+2026-12-06T07:08:21.134477+00:00,50776982,14,The need for at least a third mobile OS option,212,149
+2026-12-06T07:08:21.134477+00:00,50774578,15,Mistral Vibe: The coding agent for chonky codebases,378,131
+2026-12-06T07:08:21.134477+00:00,50780464,16,Practical Quantum Safe Bitcoin,29,17
+2026-12-06T07:08:21.134477+00:00,50776787,17,"DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",204,35
+2026-12-06T07:08:21.134477+00:00,50762542,18,They should be dead: how snow insects survive freezing temps,8,0
+2026-12-06T07:08:21.134477+00:00,50761662,19,Owls in Towels,404,42
+2026-12-06T07:08:21.134477+00:00,50775795,20,"Yes, P-256 is probably cooked",295,155
+2026-12-06T07:08:21.134477+00:00,50780803,21,Time to Replace the Managers with AI?,12,17
+2026-12-06T07:08:21.134477+00:00,50744404,22,Does a worm have thoughts? A conversation with biologist Michael Levin,18,1
+2026-12-06T07:08:21.134477+00:00,50781274,23,"A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",6,2
+2026-12-06T07:08:21.134477+00:00,50781026,24,New York court bars Kalshi from offering sports bets to users under 21,48,6
+2026-12-06T07:08:21.134477+00:00,50779417,25,Claude Coke: Would Al agents buy cocaine from the dark web?,55,28
+2026-12-06T07:08:21.134477+00:00,50777858,26,Science fiction for people who hate science fiction,107,165
+2026-12-06T07:08:21.134477+00:00,50716402,27,Investigating Phantom Memory in Kubernetes,8,0
+2026-12-06T07:08:21.134477+00:00,50777765,28,Cryptography rumors are getting more specific,173,121
+2026-12-06T07:08:21.134477+00:00,50722754,29,Celestial Navigation,85,11
+2026-12-06T07:08:21.134477+00:00,50781207,30,"Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",5,0
+2026-12-06T07:08:21.134477+00:00,50777899,31,I'm archiving the GTK bindings,83,62
+2026-12-06T07:08:21.134477+00:00,50778581,32,“I know better than you”: Evaluating silent instruction overrides,59,36
+2026-12-06T07:08:21.134477+00:00,50772169,33,Your Attention Costs $100k,1131,466
+2026-12-06T07:08:21.134477+00:00,50778103,34,Royal Society Publishing Photography Competition Finalists 2026,73,5
+2026-12-06T07:08:21.134477+00:00,50778105,35,RSS Still Works,301,101
+2026-12-06T07:08:21.134477+00:00,50773224,36,Why not rewrite ESLint in Rust?,252,228
+2026-12-06T07:08:21.134477+00:00,50772977,37,"OpenSSH: ""switch default key type generated to ECDSA NISTP384""",597,298
+2026-12-06T07:08:21.134477+00:00,50773867,38,"AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",134,52
+2026-12-06T07:08:21.134477+00:00,50743213,39,Proof-oriented programming in Verus vs. Lean,52,14
+2026-12-06T07:08:21.134477+00:00,50779126,40,Secret Elliptic Curveballs,54,12
+2026-12-06T07:08:21.134477+00:00,50772881,41,OpenEMR Electronic Health Record Platform Under Siege,140,59
+2026-12-06T07:08:21.134477+00:00,50781231,42,Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink,15,0
+2026-12-06T07:08:21.134477+00:00,50777717,43,All-Attention Transformer,43,8
+2026-12-06T07:08:21.134477+00:00,50773827,44,Reinforcement Learning from Verifiable Rewards (eBook),115,13
+2026-12-06T07:08:21.134477+00:00,50770970,45,Google Play Integrity locks out alternative operating systems,826,440
+2026-12-06T07:08:21.134477+00:00,50773386,46,"Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",102,42
+2026-12-06T07:08:21.134477+00:00,50735473,47,Implementing 128-bit atomics in Cranelift,25,1
+2026-12-06T07:08:21.134477+00:00,50777628,48,Anthropic is not living up to its ideals,340,229
+2026-12-06T07:08:21.134477+00:00,50780151,49,Six Experts on Reclaiming AI for the Public Good,16,1
+2026-12-06T07:08:21.134477+00:00,50757517,50,Intellectual Debt After Generative AI,699,477
