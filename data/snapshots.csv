@@ -64728,3 +64728,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-06T07:08:21.134477+00:00,50777628,48,Anthropic is not living up to its ideals,340,229
 2026-12-06T07:08:21.134477+00:00,50780151,49,Six Experts on Reclaiming AI for the Public Good,16,1
 2026-12-06T07:08:21.134477+00:00,50757517,50,Intellectual Debt After Generative AI,699,477
+2026-12-06T16:57:28.694827+00:00,50784883,1,Tencent solves 65 unsolved math problems with open-weight models and traces,176,23
+2026-12-06T16:57:28.694827+00:00,50785014,2,Cracking the cryptogram in a Zürich law firm's window,27,0
+2026-12-06T16:57:28.694827+00:00,50716565,3,How Hot Are Mitochondria?,181,48
+2026-12-06T16:57:28.694827+00:00,50784058,4,"Mt. Gox still hasn't finished paying creditors, 12 years on",40,13
+2026-12-06T16:57:28.694827+00:00,50783316,5,Local models are good enough now,294,228
+2026-12-06T16:57:28.694827+00:00,50781297,6,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384,332,103
+2026-12-06T16:57:28.694827+00:00,50783703,7,LLM UI Smells and How to Avoid Them,240,114
+2026-12-06T16:57:28.694827+00:00,50722008,8,"Snakes can cartwheel, hilarious new slow-motion footage shows",332,60
+2026-12-06T16:57:28.694827+00:00,50784182,9,"OpenAI's CFO reveals ""$3B ad run rate"" was annualized off ONE DAY",114,47
+2026-12-06T16:57:28.694827+00:00,50780836,10,MAI Transcribe 2.5: The new frontier of speech recognition,345,109
+2026-12-06T16:57:28.694827+00:00,50737051,11,Making It Easier to Build and Ship Games on Xbox,33,11
+2026-12-06T16:57:28.694827+00:00,50783448,12,An Antikythera Field Trip,36,7
+2026-12-06T16:57:28.694827+00:00,50781892,13,Intel confirms Hyper-Threading flaw in several CPUs,224,109
+2026-12-06T16:57:28.694827+00:00,50781605,14,Minisign 2 Is Here,155,20
+2026-12-06T16:57:28.694827+00:00,50780204,15,Gaia unveils two-billion-star map of our galaxy and beyond,275,102
+2026-12-06T16:57:28.694827+00:00,50778191,16,Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism,12,4
+2026-12-06T16:57:28.694827+00:00,50728683,17,Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens,108,13
+2026-12-06T16:57:28.694827+00:00,50779419,18,The bitter lesson for agent memory,456,144
+2026-12-06T16:57:28.694827+00:00,50776982,19,The need for at least a third mobile OS option,379,322
+2026-12-06T16:57:28.694827+00:00,50778049,20,"OpenBridge, a modern standard for industrial UIs",415,97
+2026-12-06T16:57:28.694827+00:00,50755200,21,Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming,178,61
+2026-12-06T16:57:28.694827+00:00,50778976,22,I gave Claude a $100 drone and some instructions,291,110
+2026-12-06T16:57:28.694827+00:00,50736888,23,Killed Any Mutants Lately?,4,2
+2026-12-06T16:57:28.694827+00:00,50743840,24,Handling dates and times in SQL queries with PostgreSQL,34,23
+2026-12-06T16:57:28.694827+00:00,50780145,25,Open Music Theory,229,78
+2026-12-06T16:57:28.694827+00:00,50774578,26,Mistral Vibe: The coding agent for chonky codebases,465,156
+2026-12-06T16:57:28.694827+00:00,50765632,27,The Busy Beaver Frontier (2020) [pdf],26,4
+2026-12-06T16:57:28.694827+00:00,50775641,28,Joint statement from Anthropic and OpenAI on recent advances in cryptography,1197,791
+2026-12-06T16:57:28.694827+00:00,50779630,29,Linux 7.3 on a stock 4 MB Macintosh Plus,175,46
+2026-12-06T16:57:28.694827+00:00,50784033,30,Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project,13,6
+2026-12-06T16:57:28.694827+00:00,50726214,31,Variable-Length Integers in Go,12,1
+2026-12-06T16:57:28.694827+00:00,50775795,32,"Yes, P-256 is probably cooked",388,208
+2026-12-06T16:57:28.694827+00:00,50717499,33,Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything,120,11
+2026-12-06T16:57:28.694827+00:00,50776787,34,"DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",230,37
+2026-12-06T16:57:28.694827+00:00,50780294,35,Plato's Key-a rotation and a global scale let an LLM use other's representations,101,34
+2026-12-06T16:57:28.694827+00:00,50727227,36,Two-Photon Mesoscope,86,9
+2026-12-06T16:57:28.694827+00:00,50781441,37,"WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",44,29
+2026-12-06T16:57:28.694827+00:00,50772169,38,Your Attention Costs $100k,1201,487
+2026-12-06T16:57:28.694827+00:00,50762542,39,They should be dead: how snow insects survive freezing temps,41,5
+2026-12-06T16:57:28.694827+00:00,50777765,40,Cryptography rumors are getting more specific,243,151
+2026-12-06T16:57:28.694827+00:00,50779417,41,Claude Coke: Would Al agents buy cocaine from the dark web?,115,76
+2026-12-06T16:57:28.694827+00:00,50761662,42,Owls in Towels,574,54
+2026-12-06T16:57:28.694827+00:00,50784540,43,Japanese artist baits hackers with 600M fake identities,11,1
+2026-12-06T16:57:28.694827+00:00,50777858,44,Science fiction for people who hate science fiction,135,234
+2026-12-06T16:57:28.694827+00:00,50783069,45,P-256 and the Cost of Compatibility,11,1
+2026-12-06T16:57:28.694827+00:00,50773224,46,Why not rewrite ESLint in Rust?,262,251
+2026-12-06T16:57:28.694827+00:00,50783963,47,"You can now trade stocks around the clock, 5 days a week. Not many are happy",13,0
+2026-12-06T16:57:28.694827+00:00,50722754,48,Celestial Navigation,110,14
+2026-12-06T16:57:28.694827+00:00,50772977,49,"OpenSSH: ""switch default key type generated to ECDSA NISTP384""",615,326
+2026-12-06T16:57:28.694827+00:00,50773867,50,"AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",147,54
