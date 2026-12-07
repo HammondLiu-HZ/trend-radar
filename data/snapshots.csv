@@ -64827,3 +64827,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-06T23:13:52.675289+00:00,50781605,48,Minisign 2 Is Here,200,21
 2026-12-06T23:13:52.675289+00:00,50788570,49,Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts,3,0
 2026-12-06T23:13:52.675289+00:00,50780294,50,Plato's Key-a rotation and a global scale let an LLM use other's representations,109,35
+2026-12-07T07:44:33.567207+00:00,50790089,1,Anonymous Lean proof of resolution of singularities,333,188
+2026-12-07T07:44:33.567207+00:00,50750056,2,The software industry was built on a capability gap that no longer exists,39,27
+2026-12-07T07:44:33.567207+00:00,50784883,3,Making open-source models reliable research assistants for mathematicians,868,307
+2026-12-07T07:44:33.567207+00:00,50753954,4,Hardware design rules you should never break,117,35
+2026-12-07T07:44:33.567207+00:00,50790598,5,I spent $715 trying to claim the Pangram bounty using the LessWrong corpus,119,80
+2026-12-07T07:44:33.567207+00:00,50790743,6,"Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",373,81
+2026-12-07T07:44:33.567207+00:00,50790663,7,"FreeCAD 26.3 released, moving to three releases a year",80,38
+2026-12-07T07:44:33.567207+00:00,50787397,8,NSA weighing restrictions on AI-powered cryptography work,277,277
+2026-12-07T07:44:33.567207+00:00,50785014,9,Cracking the cryptogram in a Zürich law firm's window,500,79
+2026-12-07T07:44:33.567207+00:00,50788025,10,Open source firmware for MediaTek MT7601U USB WiFi cards,162,47
+2026-12-07T07:44:33.567207+00:00,50787943,11,Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2,130,31
+2026-12-07T07:44:33.567207+00:00,50716851,12,I randomly started caring about coconut water,416,285
+2026-12-07T07:44:33.567207+00:00,50760568,13,Visited Links Are Purple,40,21
+2026-12-07T07:44:33.567207+00:00,50790538,14,Sovereign Agents: The Pathway to Irreversible Loss of Control,75,61
+2026-12-07T07:44:33.567207+00:00,50788058,15,Show HN: German Enigma Machine Walkthrough,119,10
+2026-12-07T07:44:33.567207+00:00,50784058,16,"Mt. Gox still hasn't finished paying creditors, 12 years on",304,199
+2026-12-07T07:44:33.567207+00:00,50758346,17,The Arraylist That Never Moves,33,13
+2026-12-07T07:44:33.567207+00:00,50785772,18,How fast can you break an elliptic curve?,257,76
+2026-12-07T07:44:33.567207+00:00,50787332,19,Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI,611,350
+2026-12-07T07:44:33.567207+00:00,50790124,20,The Proof in the Code,21,1
+2026-12-07T07:44:33.567207+00:00,50779419,21,The bitter lesson for agent memory,607,182
+2026-12-07T07:44:33.567207+00:00,50788769,22,Claude now burns your own tokens preparing bug reports for Anthropic,339,89
+2026-12-07T07:44:33.567207+00:00,50783703,23,LLM UI smells and how to avoid them,910,299
+2026-12-07T07:44:33.567207+00:00,50790856,24,A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit,103,24
+2026-12-07T07:44:33.567207+00:00,50788834,25,A Wave of Data Leaks in Japan Comes from a Single Marketing Tool,64,14
+2026-12-07T07:44:33.567207+00:00,50717212,26,A Design for a Mechanical Computer,9,0
+2026-12-07T07:44:33.567207+00:00,50785178,27,Using Kindle Paperwhite first gen (5th gen) in 2026,124,81
+2026-12-07T07:44:33.567207+00:00,50789142,28,"""ARR"" Stands for ""Fraud""",150,75
+2026-12-07T07:44:33.567207+00:00,50788570,29,Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts,228,76
+2026-12-07T07:44:33.567207+00:00,50783316,30,Local models are good enough now,581,455
+2026-12-07T07:44:33.567207+00:00,50787125,31,Learnings from running an LLM honeypot network,97,18
+2026-12-07T07:44:33.567207+00:00,50791434,32,"Pqtls: Verify your migration to hybrid post-quantum TLS, from src to live prd",4,0
+2026-12-07T07:44:33.567207+00:00,50786310,34,Robotic dog designed to scare off bears,48,56
+2026-12-07T07:44:33.567207+00:00,50787271,35,John Scalzi – Five Years a Church Owner,58,15
+2026-12-07T07:44:33.567207+00:00,50736518,36,Quantization Everywhere with Rotated Fourier Surrogate,73,5
+2026-12-07T07:44:33.567207+00:00,50787980,37,Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU,37,8
+2026-12-07T07:44:33.567207+00:00,50792257,38,The Nvidia Trainwreck,5,0
+2026-12-07T07:44:33.567207+00:00,50766658,39,Style in body is now valid HTML,64,25
+2026-12-07T07:44:33.567207+00:00,50785139,40,Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB,73,14
+2026-12-07T07:44:33.567207+00:00,50790707,41,There's no reason for software to be slow anymore,5,0
+2026-12-07T07:44:33.567207+00:00,50762109,42,"Chrome's P-256 CA distrust is about the intermediate's key, not your site key",44,9
+2026-12-07T07:44:33.567207+00:00,50791344,43,Hisense smart TVs fingerprint what you watch every 2.7 seconds,20,5
+2026-12-07T07:44:33.567207+00:00,50728683,44,Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens,159,28
+2026-12-07T07:44:33.567207+00:00,50737051,45,Making It Easier to Build and Ship Games on Xbox,159,77
+2026-12-07T07:44:33.567207+00:00,50791796,46,"Rewrite Neovim in Rust with new APIs to build plugins easily, worth it?",3,6
+2026-12-07T07:44:33.567207+00:00,50785466,47,Mid-conversation system instructions in the Gemini API,94,31
+2026-12-07T07:44:33.567207+00:00,50790070,48,What are the filter / map / reduce of error handling? – Rye blog,6,2
+2026-12-07T07:44:33.567207+00:00,50775641,49,Joint statement from Anthropic and OpenAI on recent advances in cryptography,1228,822
+2026-12-07T07:44:33.567207+00:00,50781297,50,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384,416,161
