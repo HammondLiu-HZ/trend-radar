@@ -64876,3 +64876,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-07T07:44:33.567207+00:00,50790070,48,What are the filter / map / reduce of error handling? – Rye blog,6,2
 2026-12-07T07:44:33.567207+00:00,50775641,49,Joint statement from Anthropic and OpenAI on recent advances in cryptography,1228,822
 2026-12-07T07:44:33.567207+00:00,50781297,50,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384,416,161
+2026-12-07T21:40:58.711379+00:00,50800677,1,Unprivileged users can hijack TCP ports on Linux kernels since 4.11,78,2
+2026-12-07T21:40:58.711379+00:00,50798828,2,Thank You HN: Six Years of Mathematics,374,54
+2026-12-07T21:40:58.711379+00:00,50799662,3,Cohere Transcribe 2: Open-Weight Speech Recognition,111,38
+2026-12-07T21:40:58.711379+00:00,50797510,4,They are vibecoding in the field,305,182
+2026-12-07T21:40:58.711379+00:00,50799396,5,Disruption with GitHub Actions,70,32
+2026-12-07T21:40:58.711379+00:00,50744488,6,Xbox CLI,102,41
+2026-12-07T21:40:58.711379+00:00,50797440,7,GitHub needs collective moderation primitives,152,71
+2026-12-07T21:40:58.711379+00:00,50793983,8,Critical Vulnerability Chain in TeamViewer Clients,491,129
+2026-12-07T21:40:58.711379+00:00,50797321,9,Small acts of kindness matter more than you think (2023),177,118
+2026-12-07T21:40:58.711379+00:00,50779738,10,OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o,23,3
+2026-12-07T21:40:58.711379+00:00,50797112,11,Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies,136,73
+2026-12-07T21:40:58.711379+00:00,50794739,12,"P-256, Workhorse Elliptic Curve, Dies at 29",244,91
+2026-12-07T21:40:58.711379+00:00,50783437,13,A Better UTF-8 Automaton,46,8
+2026-12-07T21:40:58.711379+00:00,50796259,14,Lawmakers Probe Data Security at ID Verification Firms,140,53
+2026-12-07T21:40:58.711379+00:00,50800830,16,21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets,8,1
+2026-12-07T21:40:58.711379+00:00,50774390,17,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",28,2
+2026-12-07T21:40:58.711379+00:00,50793627,18,"No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",452,159
+2026-12-07T21:40:58.711379+00:00,50794287,19,Tesla and SpaceX end talks over merger,275,428
+2026-12-07T21:40:58.711379+00:00,50797973,20,Ask HN: Is Learning a Waste of Time?,118,125
+2026-12-07T21:40:58.711379+00:00,50795676,21,Materia-UI: A Final Fantasy VII UI component library,660,133
+2026-12-07T21:40:58.711379+00:00,50762611,22,"If you use Tokio, you should override the default allocator",132,72
+2026-12-07T21:40:58.711379+00:00,50796407,23,Bento: Take Software Apart,136,56
+2026-12-07T21:40:58.711379+00:00,50792816,24,So all software is free as in money now?,403,337
+2026-12-07T21:40:58.711379+00:00,50792971,25,Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel),282,57
+2026-12-07T21:40:58.711379+00:00,50798961,26,Security Incident Follow-Up,21,5
+2026-12-07T21:40:58.711379+00:00,50772399,27,ASCII Validation from 2.5 to 114 GB/s with SIMD,57,4
+2026-12-07T21:40:58.711379+00:00,50780292,28,NSF – Accelerated Bachelor's to PhD (AccelPhD),56,102
+2026-12-07T21:40:58.711379+00:00,50797207,29,Little Snitch 7 is available,199,111
+2026-12-07T21:40:58.711379+00:00,50795092,30,The Flattening of Culture Enters the A.I. Era,146,114
+2026-12-07T21:40:58.711379+00:00,50794140,31,The smooth 4D Poincaré conjecture is false,142,106
+2026-12-07T21:40:58.711379+00:00,50795410,32,Ask HN: Were you notified by DoorDash about its 274M-account data breach?,479,142
+2026-12-07T21:40:58.711379+00:00,50746858,33,Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust,5,0
+2026-12-07T21:40:58.711379+00:00,50753954,34,Electronic hardware design rules,520,159
+2026-12-07T21:40:58.711379+00:00,50798894,35,Show HN: A map of where your savings would last a lifetime,18,8
+2026-12-07T21:40:58.711379+00:00,50724117,36,"When your kids cut snowflakes this December, teach them prime factorization",159,78
+2026-12-07T21:40:58.711379+00:00,50790089,37,Anonymous Lean proof of resolution of singularities,484,334
+2026-12-07T21:40:58.711379+00:00,50766189,38,Optimizing beyond the compiler with kernel‑checked equivalence proofs,62,11
+2026-12-07T21:40:58.711379+00:00,50792109,39,What AI math is like: a look into the sub-n-log-n multiplication algorithm,230,91
+2026-12-07T21:40:58.711379+00:00,50761432,40,Formally verifying Erlang/Elixir programs with embedded Lean proofs,175,36
+2026-12-07T21:40:58.711379+00:00,50790663,41,"FreeCAD 26.3 released, moving to three releases a year",312,208
+2026-12-07T21:40:58.711379+00:00,50744173,42,Chess Openings,176,103
+2026-12-07T21:40:58.711379+00:00,50792969,43,Show HN: Low-Poly Version of Helsinki,126,39
+2026-12-07T21:40:58.711379+00:00,50781892,44,Intel confirms hyper-threading flaw across multiple CPU generations,415,173
+2026-12-07T21:40:58.711379+00:00,50760568,45,Visited Links Are Purple,193,109
+2026-12-07T21:40:58.711379+00:00,50745774,46,Good Product Development Teams Have Messy Boundaries,27,4
+2026-12-07T21:40:58.711379+00:00,50723401,47,Z86_PC – Full PC Platform and FPGA SoC for Z86,58,8
+2026-12-07T21:40:58.711379+00:00,50799346,48,Nasdaq 23/5 Trading,5,2
+2026-12-07T21:40:58.711379+00:00,50798847,49,NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand',105,67
+2026-12-07T21:40:58.711379+00:00,50792703,50,Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s,105,34
