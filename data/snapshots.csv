@@ -64925,3 +64925,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-07T21:40:58.711379+00:00,50799346,48,Nasdaq 23/5 Trading,5,2
 2026-12-07T21:40:58.711379+00:00,50798847,49,NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand',105,67
 2026-12-07T21:40:58.711379+00:00,50792703,50,Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s,105,34
+2026-12-08T07:31:18.220099+00:00,50803268,1,Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally',215,99
+2026-12-08T07:31:18.220099+00:00,50800677,2,Unprivileged users can hijack TCP ports on Linux kernels since 4.11,558,127
+2026-12-08T07:31:18.220099+00:00,50798828,3,Thank You HN: Six Years of Mathematics,884,97
+2026-12-08T07:31:18.220099+00:00,50803168,4,Finding a zero-day RCE in Zoom's custom video codec,152,22
+2026-12-08T07:31:18.220099+00:00,50797973,5,Ask HN: Is learning a waste of time?,589,508
+2026-12-08T07:31:18.220099+00:00,50803387,6,Neural Deformable Optimizer: a learned iterative solver for cloth simulation,84,10
+2026-12-08T07:31:18.220099+00:00,50800830,8,21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets,237,76
+2026-12-08T07:31:18.220099+00:00,50797510,9,They are vibecoding in the field,527,293
+2026-12-08T07:31:18.220099+00:00,50796504,10,"Ask HN: Is AI ""Skill"" Irrelevant?",296,269
+2026-12-08T07:31:18.220099+00:00,50799662,11,Cohere Transcribe 2: Open-Weight Speech Recognition,338,102
+2026-12-08T07:31:18.220099+00:00,50776954,12,From a 2000 Motorola T900 pager to an ESP32 Meshtastic node,22,1
+2026-12-08T07:31:18.220099+00:00,50799160,13,Show HN: I found a dead Microsoft URL on a $3 shirt and registered it,299,69
+2026-12-08T07:31:18.220099+00:00,50797321,14,Small acts of kindness matter more than you think (2023),345,204
+2026-12-08T07:31:18.220099+00:00,50771767,15,What kind of facilities does the Internet Archive have and how is it operated?,8,2
+2026-12-08T07:31:18.220099+00:00,50793983,16,Critical Vulnerability Chain in TeamViewer Clients,547,148
+2026-12-08T07:31:18.220099+00:00,50802424,17,Beyond the Theorem Economy,84,24
+2026-12-08T07:31:18.220099+00:00,50780079,18,First footage of an anglerfish sucking prey into its toothed maw,84,21
+2026-12-08T07:31:18.220099+00:00,50802361,19,"The life and times of ""Colorless green ideas sleep furiously""",25,17
+2026-12-08T07:31:18.220099+00:00,50803342,20,"Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",49,12
+2026-12-08T07:31:18.220099+00:00,50802312,21,Let's Make a Theremin,35,9
+2026-12-08T07:31:18.220099+00:00,50802686,22,Building a theorem prover in pure TypeScript Types and proving Riemann with it,69,24
+2026-12-08T07:31:18.220099+00:00,50793627,23,"No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",539,175
+2026-12-08T07:31:18.220099+00:00,50779738,24,OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o,132,63
+2026-12-08T07:31:18.220099+00:00,50802246,25,Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code,27,22
+2026-12-08T07:31:18.220099+00:00,50762214,26,Dehydrated tardigrades may be able to survive a millennium on Mars,84,27
+2026-12-08T07:31:18.220099+00:00,50794287,27,Tesla and SpaceX end talks over merger,342,570
+2026-12-08T07:31:18.220099+00:00,50776206,28,The enduring appeal of the puzzle game,13,2
+2026-12-08T07:31:18.220099+00:00,50797440,29,GitHub needs collective moderation primitives,202,112
+2026-12-08T07:31:18.220099+00:00,50796259,30,Lawmakers Probe Data Security at ID Verification Firms,195,74
+2026-12-08T07:31:18.220099+00:00,50792816,31,So all software is free as in money now?,544,437
+2026-12-08T07:31:18.220099+00:00,50772341,32,The trouble with five (2007),43,4
+2026-12-08T07:31:18.220099+00:00,50744488,33,Xbox partners CLI,184,84
+2026-12-08T07:31:18.220099+00:00,50767286,34,Real Tracks Are Becoming Too Expensive for Racing Games,52,48
+2026-12-08T07:31:18.220099+00:00,50794739,35,"P-256, Workhorse Elliptic Curve, Dies at 29",440,161
+2026-12-08T07:31:18.220099+00:00,50802780,36,Sidewalk Archive: How has ordinary life changed since the earliest films?,30,5
+2026-12-08T07:31:18.220099+00:00,50797112,37,Exit Signs: A deep dive into the backhaul infrastructure of residential proxies,167,111
+2026-12-08T07:31:18.220099+00:00,50783437,38,A Better UTF-8 Automaton,102,11
+2026-12-08T07:31:18.220099+00:00,50792971,39,Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel),313,68
+2026-12-08T07:31:18.220099+00:00,50804375,40,Mutual Consent Email Protocol (MCEP),6,0
+2026-12-08T07:31:18.220099+00:00,50799396,41,Disruption with GitHub Actions,106,73
+2026-12-08T07:31:18.220099+00:00,50774390,42,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",68,15
+2026-12-08T07:31:18.220099+00:00,50798894,43,Show HN: A map of where your savings would last a lifetime,96,71
+2026-12-08T07:31:18.220099+00:00,50728495,44,No New Crops,41,20
+2026-12-08T07:31:18.220099+00:00,50795676,45,Materia-UI: A Final Fantasy VII UI component library,728,147
+2026-12-08T07:31:18.220099+00:00,50795410,46,Ask HN: Were you notified by DoorDash about its 274M-account data breach?,549,163
+2026-12-08T07:31:18.220099+00:00,50790089,47,Anonymous Lean proof of resolution of singularities,494,355
+2026-12-08T07:31:18.220099+00:00,50794140,48,The smooth 4D Poincaré conjecture is false,150,117
+2026-12-08T07:31:18.220099+00:00,50780292,49,NSF – Accelerated Bachelor's to PhD (AccelPhD),84,117
+2026-12-08T07:31:18.220099+00:00,50795092,50,The Flattening of Culture Enters the A.I. Era,161,129
