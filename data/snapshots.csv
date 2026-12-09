@@ -65023,3 +65023,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-08T20:13:20.996430+00:00,50799160,48,Show HN: I found a dead Microsoft URL on a $3 shirt and registered it,509,102
 2026-12-08T20:13:20.996430+00:00,50798828,49,Thank You HN: Six Years of Mathematics,1240,157
 2026-12-08T20:13:20.996430+00:00,50797321,50,Small acts of kindness matter more than you think (2023),437,254
+2026-12-09T05:28:48.600973+00:00,50818064,1,Anneal – Formal verification for Rust programs in Lean 4,128,42
+2026-12-09T05:28:48.600973+00:00,50810966,2,Nano Banana 3,939,472
+2026-12-09T05:28:48.600973+00:00,50771154,3,Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256,61,7
+2026-12-09T05:28:48.600973+00:00,50813672,4,Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad,276,103
+2026-12-09T05:28:48.600973+00:00,50809071,5,On Donald Knuth’s lecture “Claude and The Art of Computer Programming”,769,529
+2026-12-09T05:28:48.600973+00:00,50813095,6,Vega,348,87
+2026-12-09T05:28:48.600973+00:00,50782476,7,Lapis Lazuli Found in Japan for First Time in Niigata,28,0
+2026-12-09T05:28:48.600973+00:00,50810899,8,"State of AI, 2026",384,133
+2026-12-09T05:28:48.600973+00:00,50773150,9,Why did big pharmaceutical companies abandon antibiotics?,135,97
+2026-12-09T05:28:48.600973+00:00,50806994,10,Local LLM development is here?,304,307
+2026-12-09T05:28:48.600973+00:00,50808749,11,Ask HN: I'm burned out,759,417
+2026-12-09T05:28:48.600973+00:00,50804628,12,The New Autodidacts,146,61
+2026-12-09T05:28:48.600973+00:00,50814250,13,Cloudflare CLI (cf) 1.0 is now generally available,125,42
+2026-12-09T05:28:48.600973+00:00,50780499,14,The Impossible Dance: Proving Saari's four-body conjecture after 56 years,37,3
+2026-12-09T05:28:48.600973+00:00,50810573,15,Life has seven secrets but I can only remember one at a time,235,87
+2026-12-09T05:28:48.600973+00:00,50814491,16,After the Lead Detonation in Iowa,319,207
+2026-12-09T05:28:48.600973+00:00,50800730,17,The War Thunder Forum Closure,148,242
+2026-12-09T05:28:48.600973+00:00,50816784,18,GameStop exits its entire Bitcoin position at below purchase price,204,115
+2026-12-09T05:28:48.600973+00:00,50812260,19,I am curious about the anti-AI motivations,65,86
+2026-12-09T05:28:48.600973+00:00,50807594,20,Security Update Regarding HashiCorp CI Systems,770,331
+2026-12-09T05:28:48.600973+00:00,50810882,21,The EU is sneaking Chat Control through the backdoor,737,289
+2026-12-09T05:28:48.600973+00:00,50745221,22,Solving the 1B Concurrent Connections (C1B) Problem on My Laptop,131,20
+2026-12-09T05:28:48.600973+00:00,50818115,23,Apple launches iPhone which can be restricted remotely for missed payments,40,37
+2026-12-09T05:28:48.600973+00:00,50818260,24,Daemonless.io: Over 160 native FreeBSD OCI containers,5,0
+2026-12-09T05:28:48.600973+00:00,50811208,25,Updates to our Usage Policy and cyber safeguards for cryptanalysis,136,91
+2026-12-09T05:28:48.600973+00:00,50765947,26,"The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",43,14
+2026-12-09T05:28:48.600973+00:00,50811152,27,Frank Miller has died,283,131
+2026-12-09T05:28:48.600973+00:00,50811663,28,Copilot Fusion,181,112
+2026-12-09T05:28:48.600973+00:00,50779353,29,Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025),97,19
+2026-12-09T05:28:48.600973+00:00,50810109,30,Plasma physics progress towards fusion energy,139,112
+2026-12-09T05:28:48.600973+00:00,50808399,31,Every infra tool eventually hosts a Minecraft server,70,12
+2026-12-09T05:28:48.600973+00:00,50816582,32,"Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",58,25
+2026-12-09T05:28:48.600973+00:00,50779728,33,Show HN: Agora – The Project Explorer (2.5D/3D Civ style),21,6
+2026-12-09T05:28:48.600973+00:00,50807506,34,Show HN: Gaussian Splat of a Blue Morpho Didius,169,30
+2026-12-09T05:28:48.600973+00:00,50815013,35,Flock Wrapped,31,2
+2026-12-09T05:28:48.600973+00:00,50777569,37,Show HN: FiiO Snowsky Disc player custom firmware,46,20
+2026-12-09T05:28:48.600973+00:00,50809016,38,Measuring the impact of ads on Netflix,56,88
+2026-12-09T05:28:48.600973+00:00,50760154,39,Repair vs. Replace,21,11
+2026-12-09T05:28:48.600973+00:00,50810265,40,The Singularity,135,278
+2026-12-09T05:28:48.600973+00:00,50805617,41,Tell HN: Ten years ago I asked HN for help,1451,244
+2026-12-09T05:28:48.600973+00:00,50807502,42,Show HN: Minimail – A Gmail client for multiple accounts and AI agents,38,17
+2026-12-09T05:28:48.600973+00:00,50803168,43,Finding a zero-day RCE in Zoom's custom video codec,319,57
+2026-12-09T05:28:48.600973+00:00,50802204,44,"Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",749,710
+2026-12-09T05:28:48.600973+00:00,50805459,45,Jeveration: A frozen vision-language model –> 512 px image as one decision,163,27
+2026-12-09T05:28:48.600973+00:00,50809372,46,Updates to R2 Pricing in 2027,201,103
+2026-12-09T05:28:48.600973+00:00,50812735,47,"A.I. may threaten vital tool for digital security, NSA fears",47,71
+2026-12-09T05:28:48.600973+00:00,50729254,48,"Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",47,29
+2026-12-09T05:28:48.600973+00:00,50818430,49,Jensen Huang's Testimony Needs to Usher in a New Era of Accountability,6,1
+2026-12-09T05:28:48.600973+00:00,50782864,50,Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite,89,28
