@@ -65072,3 +65072,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-09T05:28:48.600973+00:00,50729254,48,"Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",47,29
 2026-12-09T05:28:48.600973+00:00,50818430,49,Jensen Huang's Testimony Needs to Usher in a New Era of Accountability,6,1
 2026-12-09T05:28:48.600973+00:00,50782864,50,Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite,89,28
+2026-12-09T20:32:53.518725+00:00,50826306,1,The internet needs new locks. Don't let NSA pick them,273,73
+2026-12-09T20:32:53.518725+00:00,50823377,2,Theta – A foundation model trained on neural network weights directly,387,140
+2026-12-09T20:32:53.518725+00:00,50825254,3,HashiCorp has identified unauthorized access to HCP Terraform,198,51
+2026-12-09T20:32:53.518725+00:00,50826406,4,Proofs for Free,83,18
+2026-12-09T20:32:53.518725+00:00,50827884,5,LibreOffice downloads and donations surge as Europe grows wary of US tech,55,3
+2026-12-09T20:32:53.518725+00:00,50826852,6,France bill would jail Monero and crypto-mixer users for five years,120,84
+2026-12-09T20:32:53.518725+00:00,50822639,7,SwiftCrossUI,112,31
+2026-12-09T20:32:53.518725+00:00,50818064,8,Anneal – Formal verification for Rust programs in Lean 4,709,205
+2026-12-09T20:32:53.518725+00:00,50818663,9,Kodak Revives Microfilm for Long-Term Records Preservation,443,215
+2026-12-09T20:32:53.518725+00:00,50820868,10,Ask HN: What are the best resources/examples for writing well?,162,132
+2026-12-09T20:32:53.518725+00:00,50826435,11,Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges,84,28
+2026-12-09T20:32:53.518725+00:00,50774622,12,Understanding the VP ≠ VNP Proof,88,26
+2026-12-09T20:32:53.518725+00:00,50810966,13,Nano Banana 3,1275,583
+2026-12-09T20:32:53.518725+00:00,50825328,14,Anthropic tries to block Claude from being used to crack security systems,159,149
+2026-12-09T20:32:53.518725+00:00,50780575,15,The 10 Levels of Shader Math,316,69
+2026-12-09T20:32:53.518725+00:00,50827147,16,GPUI Has Its Own Repository,12,1
+2026-12-09T20:32:53.518725+00:00,50821821,17,Quantum attacks on ECC within the block times of most cryptocurrencies,99,95
+2026-12-09T20:32:53.518725+00:00,50810026,18,Solving the K8s-1M Problem,53,18
+2026-12-09T20:32:53.518725+00:00,50809071,19,On Donald Knuth’s lecture “Claude and The Art of Computer Programming”,1054,664
+2026-12-09T20:32:53.518725+00:00,50813672,20,Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad,476,190
+2026-12-09T20:32:53.518725+00:00,50783705,21,Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf],85,29
+2026-12-09T20:32:53.518725+00:00,50825765,22,"Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",400,275
+2026-12-09T20:32:53.518725+00:00,50771154,23,Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256,243,80
+2026-12-09T20:32:53.518725+00:00,50812260,24,I am curious about the anti-AI motivations,467,1178
+2026-12-09T20:32:53.518725+00:00,50820041,25,We Are All Playable Characters,85,71
+2026-12-09T20:32:53.518725+00:00,50826766,26,Anthropic CEO Approved Torrenting Pirated Books for AI Training,26,2
+2026-12-09T20:32:53.518725+00:00,50810899,27,"State of AI, 2026",594,193
+2026-12-09T20:32:53.518725+00:00,50814242,28,What are OnlyFans creators really selling?,121,286
+2026-12-09T20:32:53.518725+00:00,50818230,29,Building a networking switch ASIC chip,205,25
+2026-12-09T20:32:53.518725+00:00,50819142,30,The Intel 8087 chip: logarithm algorithms,157,35
+2026-12-09T20:32:53.518725+00:00,50813095,31,Vega,484,125
+2026-12-09T20:32:53.518725+00:00,50806994,32,Local LLM development is here?,489,416
+2026-12-09T20:32:53.518725+00:00,50788503,33,Ed448 – Goldilocks and Elliptic Curve Cryptography,137,69
+2026-12-09T20:32:53.518725+00:00,50808749,34,Ask HN: I'm burned out,1097,595
+2026-12-09T20:32:53.518725+00:00,50773150,35,Why did big pharmaceutical companies abandon antibiotics?,236,249
+2026-12-09T20:32:53.518725+00:00,50814250,36,Cloudflare CLI (cf) 1.0 is now generally available,260,81
+2026-12-09T20:32:53.518725+00:00,50818260,37,Daemonless.io: Over 160 native FreeBSD OCI containers,110,13
+2026-12-09T20:32:53.518725+00:00,50826155,38,Ask HN: Is there is any open source Hacker News alternative?,9,23
+2026-12-09T20:32:53.518725+00:00,50822944,39,Why are we taking AI executives seriously?,676,632
+2026-12-09T20:32:53.518725+00:00,50814216,40,"The Unruh effect, without the acceleration",40,13
+2026-12-09T20:32:53.518725+00:00,50804628,41,The New Autodidacts,227,94
+2026-12-09T20:32:53.518725+00:00,50823817,42,"Hargreaves Lansdown cyber attack leak: customers details, NI numbers",13,2
+2026-12-09T20:32:53.518725+00:00,50810573,43,Life has seven secrets but I can only remember one at a time,353,121
+2026-12-09T20:32:53.518725+00:00,50813949,44,On Czech Cubist architecture (2021),53,11
+2026-12-09T20:32:53.518725+00:00,50810109,45,Plasma physics progress towards fusion energy,192,151
+2026-12-09T20:32:53.518725+00:00,50827608,46,The AI Drag on the Stock Market Is Worse Than It Looks,7,0
+2026-12-09T20:32:53.518725+00:00,50800730,47,The War Thunder Forum Closure,183,283
+2026-12-09T20:32:53.518725+00:00,50827974,48,Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET,3,0
+2026-12-09T20:32:53.518725+00:00,50811208,49,Updates to our Usage Policy and cyber safeguards for cryptanalysis,226,220
+2026-12-09T20:32:53.518725+00:00,50784426,50,Confessions of a Good Samaritan Coder,38,26
