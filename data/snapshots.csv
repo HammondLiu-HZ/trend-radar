@@ -65122,3 +65122,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-09T20:32:53.518725+00:00,50827974,48,Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET,3,0
 2026-12-09T20:32:53.518725+00:00,50811208,49,Updates to our Usage Policy and cyber safeguards for cryptanalysis,226,220
 2026-12-09T20:32:53.518725+00:00,50784426,50,Confessions of a Good Samaritan Coder,38,26
+2026-12-10T09:21:52.522496+00:00,50833569,1,Run iOS 27 as an App on Android,223,83
+2026-12-10T09:21:52.522496+00:00,50826306,2,The internet needs new locks. Don't let NSA pick them,1055,417
+2026-12-10T09:21:52.522496+00:00,50817238,3,"Vevo Is Ending Operations, but the Music Videos Will Remain",57,32
+2026-12-10T09:21:52.522496+00:00,50807851,4,"Surviving the RAMpocalypse: swap, zram and zswap on Linux",141,37
+2026-12-10T09:21:52.522496+00:00,50832741,5,"Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",211,121
+2026-12-10T09:21:52.522496+00:00,50831882,6,Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6),165,36
+2026-12-10T09:21:52.522496+00:00,50804005,7,Toaster – Turns whatever’s playing into live Strudel code,83,15
+2026-12-10T09:21:52.522496+00:00,50829167,8,"Olo – A whole desktop for Linux, in the spirit of BeOS",417,201
+2026-12-10T09:21:52.522496+00:00,50833479,9,A bill to provide for federal oversight of frontier AI [pdf],324,214
+2026-12-10T09:21:52.522496+00:00,50831338,10,Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation,173,71
+2026-12-10T09:21:52.522496+00:00,50828804,11,.NET Framework flaw lets unauthenticated attackers run code,234,97
+2026-12-10T09:21:52.522496+00:00,50823377,12,Theta – A foundation model trained on neural network weights directly,547,177
+2026-12-10T09:21:52.522496+00:00,50828982,13,"After Oakland installed classroom air purifiers, kids missed less school",586,281
+2026-12-10T09:21:52.522496+00:00,50799357,14,A better description of LSM trees,11,1
+2026-12-10T09:21:52.522496+00:00,50784972,15,Ancient islanders ferried wallabies across the open sea,57,0
+2026-12-10T09:21:52.522496+00:00,50834275,16,Simplefold2: Efficient Biomolecular Co-Folding with Transformers,12,0
+2026-12-10T09:21:52.522496+00:00,50827147,17,GPUI Has Its Own Repository,235,68
+2026-12-10T09:21:52.522496+00:00,50808547,18,Early Humans May Have Kept Souvenirs to Help Remember Their Lives,59,27
+2026-12-10T09:21:52.522496+00:00,50831582,19,Oil Wells Hidden in Plain Sight in L.A,71,30
+2026-12-10T09:21:52.522496+00:00,50826766,20,"Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",945,520
+2026-12-10T09:21:52.522496+00:00,50834526,21,macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled,59,3
+2026-12-10T09:21:52.522496+00:00,50820868,22,Ask HN: What are the best resources/examples for writing well?,360,226
+2026-12-10T09:21:52.522496+00:00,50833907,23,Show HN: Ultra-wideband pt. 1 – how it works,24,12
+2026-12-10T09:21:52.522496+00:00,50803988,24,How the Heck Do Touchscreens Work? (An Interactive Exploration),45,4
+2026-12-10T09:21:52.522496+00:00,50793339,25,Learning differential equations from noisy time series on CPU in O(1) memory,3,0
+2026-12-10T09:21:52.522496+00:00,50822139,26,Looks like the intelligence explosion will happen in 2027 after all,195,283
+2026-12-10T09:21:52.522496+00:00,50827884,27,LibreOffice downloads and donations surge as Europe grows wary of US tech,561,215
+2026-12-10T09:21:52.522496+00:00,50826406,28,Proofs for Free,210,63
+2026-12-10T09:21:52.522496+00:00,50833330,29,Why haven't quantum computers factored 21 yet?,29,4
+2026-12-10T09:21:52.522496+00:00,50822639,30,SwiftCrossUI,214,81
+2026-12-10T09:21:52.522496+00:00,50828344,31,Plants That Live Off Fungi,108,5
+2026-12-10T09:21:52.522496+00:00,50825254,32,HashiCorp has identified unauthorized access to HCP Terraform,463,159
+2026-12-10T09:21:52.522496+00:00,50829443,33,"Anthropic announces Explore, a Claude artifacts app store",138,86
+2026-12-10T09:21:52.522496+00:00,50831834,34,Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease,153,78
+2026-12-10T09:21:52.522496+00:00,50828924,35,Backblaze customer found a tracking pixel that sent user file names to LinkedIn,281,65
+2026-12-10T09:21:52.522496+00:00,50826435,36,Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges,418,142
+2026-12-10T09:21:52.522496+00:00,50780575,37,The 10 Levels of Shader Math,387,81
+2026-12-10T09:21:52.522496+00:00,50834014,38,Chinese Fusion Reactor Just Kept Plasma Stable for 3 Hours,31,5
+2026-12-10T09:21:52.522496+00:00,50774622,39,Understanding the VP ≠ VNP Proof,137,35
+2026-12-10T09:21:52.522496+00:00,50821821,40,Quantum attacks on ECC within the block times of most cryptocurrencies,164,187
+2026-12-10T09:21:52.522496+00:00,50831621,41,Nvidia Just Issued a Slew of New Warnings About Problems with Its Business,125,50
+2026-12-10T09:21:52.522496+00:00,50828791,42,How much water and electricity does AI use?,239,258
+2026-12-10T09:21:52.522496+00:00,50818064,43,Anneal – Formal verification for Rust programs in Lean 4,761,212
+2026-12-10T09:21:52.522496+00:00,50810026,44,Solving the K8s-1M Problem,97,28
+2026-12-10T09:21:52.522496+00:00,50820041,45,We Are All Playable Characters,119,95
+2026-12-10T09:21:52.522496+00:00,50810966,46,Nano Banana 3,1297,588
+2026-12-10T09:21:52.522496+00:00,50829796,47,"Bluefin goes distroless, rebuilt on GNOME OS from source",31,20
+2026-12-10T09:21:52.522496+00:00,50828392,48,"Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",122,41
+2026-12-10T09:21:52.522496+00:00,50818230,49,Building a networking switch ASIC chip,243,31
+2026-12-10T09:21:52.522496+00:00,50833292,50,Neuralink Receives FDA Approval to Launch First Brain Implant Study,6,1
