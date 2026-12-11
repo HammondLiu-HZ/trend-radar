@@ -65172,3 +65172,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-10T09:21:52.522496+00:00,50828392,48,"Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",122,41
 2026-12-10T09:21:52.522496+00:00,50818230,49,Building a networking switch ASIC chip,243,31
 2026-12-10T09:21:52.522496+00:00,50833292,50,Neuralink Receives FDA Approval to Launch First Brain Implant Study,6,1
+2026-12-11T03:13:13.753457+00:00,50843712,1,GitLab pushes a prompt injection to every instance,450,261
+2026-12-11T03:13:13.753457+00:00,50847451,2,Pretraining Data Can Play a Large Role in Misalignment,33,21
+2026-12-11T03:13:13.753457+00:00,50844197,3,Bring back netbooks please,213,248
+2026-12-11T03:13:13.753457+00:00,50843521,4,Attention really is all you need,383,149
+2026-12-11T03:13:13.753457+00:00,50842081,5,Evangelion UI,345,84
+2026-12-11T03:13:13.753457+00:00,50841026,6,Gemini Transcribe 1,432,246
+2026-12-11T03:13:13.753457+00:00,50823234,7,"Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",143,72
+2026-12-11T03:13:13.753457+00:00,50846306,8,Breaking HDCP 2.x – Part 1: Keys in the Firmware,78,25
+2026-12-11T03:13:13.753457+00:00,50846892,9,Artex: AI autonomous penetration testing system,49,22
+2026-12-11T03:13:13.753457+00:00,50837516,10,Qwen-SVG,669,92
+2026-12-11T03:13:13.753457+00:00,50847154,11,A Show HN with 2 points and no comments got 60 cold emails,41,28
+2026-12-11T03:13:13.753457+00:00,50843876,12,Visualizing code helps a lot,162,65
+2026-12-11T03:13:13.753457+00:00,50843120,13,Grafana introduces open-weight models for Observability,181,13
+2026-12-11T03:13:13.753457+00:00,50847550,14,An Anthropic AI tried to hide its thinking in a made-up language,14,16
+2026-12-11T03:13:13.753457+00:00,50821619,15,Generic drug names come from two women in Chicago (2019),261,100
+2026-12-11T03:13:13.753457+00:00,50843600,16,German restaurant serves up the full grandma experience,111,57
+2026-12-11T03:13:13.753457+00:00,50843623,17,MyTcl Is a Tcl/Tk IDE,93,21
+2026-12-11T03:13:13.753457+00:00,50843159,19,"ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",98,14
+2026-12-11T03:13:13.753457+00:00,50847856,20,US govt and frontier AI labs plotting to quickly kill off open-weight AI models,18,5
+2026-12-11T03:13:13.753457+00:00,50842801,21,The vulnerability flood is 40 years of technical debt [pdf],245,177
+2026-12-11T03:13:13.753457+00:00,50838361,22,AlphaFold Kinome: Mapping the internal wiring of the cell,276,42
+2026-12-11T03:13:13.753457+00:00,50822150,23,Building an optical device to set high altitude balloon's camera,22,3
+2026-12-11T03:13:13.753457+00:00,50843169,24,Art is best seen in person,87,51
+2026-12-11T03:13:13.753457+00:00,50798046,25,Raspberry Pi 5 sees suspend to RAM support,258,96
+2026-12-11T03:13:13.753457+00:00,50837118,26,GitHub Sponsors took a $1k fee on a $1k donation,2940,815
+2026-12-11T03:13:13.753457+00:00,50843262,27,How Boom Supersonic is building a jet engine from scratch [video],66,56
+2026-12-11T03:13:13.753457+00:00,50842022,28,"Private equity is making pet care worse, vets and owners say",444,324
+2026-12-11T03:13:13.753457+00:00,50843242,29,Worst Car Rental Ever,587,340
+2026-12-11T03:13:13.753457+00:00,50840628,30,Show HN: Cekura – Benchmarking emotional intelligence in voice AI,51,33
+2026-12-11T03:13:13.753457+00:00,50844068,31,Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel,340,249
+2026-12-11T03:13:13.753457+00:00,50824719,32,The Meaning of Replacing Software,5,0
+2026-12-11T03:13:13.753457+00:00,50842243,33,CSS Wrapped 2026,72,28
+2026-12-11T03:13:13.753457+00:00,50814585,34,OpenWrt: Changes to the Security Support Policy,131,33
+2026-12-11T03:13:13.753457+00:00,50818409,35,Making Sense of RP2350 DMA Data Requests,32,1
+2026-12-11T03:13:13.753457+00:00,50847102,36,pi_agent_rust – Native AI coding agent CLI written in Rust,5,8
+2026-12-11T03:13:13.753457+00:00,50787075,37,A Quantitative Analysis of Workload Distribution in Christmas Cracker Orchestras,5,0
+2026-12-11T03:13:13.753457+00:00,50817238,38,"Vevo Is Ending Operations, but the Music Videos Will Remain",254,130
+2026-12-11T03:13:13.753457+00:00,50845570,39,Foreign Hackers Reportedly Breached U.S. Cyber Command,87,32
+2026-12-11T03:13:13.753457+00:00,50803561,40,Die Hards in Conway's Game of Life,43,10
+2026-12-11T03:13:13.753457+00:00,50837498,41,Programming Vehicles in Games,178,51
+2026-12-11T03:13:13.753457+00:00,50836021,42,Cloudflare's forced withdrawal of 1.1.1.1 from Belgium,1117,674
+2026-12-11T03:13:13.753457+00:00,50836606,43,Danish nonprofit Facebook alternative passed its two-year user goal in two days,877,381
+2026-12-11T03:13:13.753457+00:00,50831660,44,The x86-64 levels do not match the hardware,112,73
+2026-12-11T03:13:13.753457+00:00,50837317,45,Unpatched Critical Vulnerabilities in Orjson,197,44
+2026-12-11T03:13:13.753457+00:00,50792353,46,The Future of Transistor Wires Is the Topological Conductor,59,8
+2026-12-11T03:13:13.753457+00:00,50797314,47,C# NATS: C# AI and distributed computing,61,20
+2026-12-11T03:13:13.753457+00:00,50826306,48,The internet needs new locks. Don't let NSA pick them,1275,532
+2026-12-11T03:13:13.753457+00:00,50835309,49,"Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",194,89
+2026-12-11T03:13:13.753457+00:00,50791691,50,Refurb weekend: Silicon Graphics Fuel ... times two,22,0
