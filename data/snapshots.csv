@@ -65221,3 +65221,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-11T03:13:13.753457+00:00,50826306,48,The internet needs new locks. Don't let NSA pick them,1275,532
 2026-12-11T03:13:13.753457+00:00,50835309,49,"Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",194,89
 2026-12-11T03:13:13.753457+00:00,50791691,50,Refurb weekend: Silicon Graphics Fuel ... times two,22,0
+2026-12-11T20:41:00.603120+00:00,50857431,1,GPT-6.3 Astra,549,280
+2026-12-11T20:41:00.603120+00:00,50856029,2,Revealed: UK Police Are Using Phone-Extraction Technology Against Activists,335,211
+2026-12-11T20:41:00.603120+00:00,50856761,3,"MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",171,40
+2026-12-11T20:41:00.603120+00:00,50857365,4,Jank is being renamed to ClojureNative,126,16
+2026-12-11T20:41:00.603120+00:00,50855968,5,We May Not Need Backpropagation to Fine-Tune LLMs Anymore,100,20
+2026-12-11T20:41:00.603120+00:00,50850418,6,OpenFace – A permanent archive for open-source AI models,742,151
+2026-12-11T20:41:00.603120+00:00,50856699,7,Crush v1.0.0,84,63
+2026-12-11T20:41:00.603120+00:00,50857341,8,What insurance claims say about Waymo safety,104,62
+2026-12-11T20:41:00.603120+00:00,50856949,9,RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards,30,7
+2026-12-11T20:41:00.603120+00:00,50856392,10,"Lean is cool, but have you heard of Dafny?",55,14
+2026-12-11T20:41:00.603120+00:00,50848787,11,Is your son an open source AI hacker?,1037,179
+2026-12-11T20:41:00.603120+00:00,50856305,12,Secret Squares: Why Do Quadratic Forms Rule Physics?,43,31
+2026-12-11T20:41:00.603120+00:00,50852427,13,A Statement from Cryptography Researchers,238,60
+2026-12-11T20:41:00.603120+00:00,50852005,14,Dario Amodei wants to destroy open LLMs through the TRACE Act?,1556,755
+2026-12-11T20:41:00.603120+00:00,50836838,15,"DeepSeek weighs $250B IPO, filing by February",412,428
+2026-12-11T20:41:00.603120+00:00,50852616,16,"Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",46,2
+2026-12-11T20:41:00.603120+00:00,50850084,17,"Compromising Global Passport, Visa and Immigration Systems",407,151
+2026-12-11T20:41:00.603120+00:00,50856923,18,Dark Mode for HN (Request),191,101
+2026-12-11T20:41:00.603120+00:00,50823760,19,The Oscillating Pendulum Is Bamboozling,25,3
+2026-12-11T20:41:00.603120+00:00,50854826,20,UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material,41,2
+2026-12-11T20:41:00.603120+00:00,50854844,21,France24 Proves Iran Is Using Starlink to Target U.S. Troops,218,79
+2026-12-11T20:41:00.603120+00:00,50854703,22,Stop the STOP CSAM Act,664,210
+2026-12-11T20:41:00.603120+00:00,50858350,23,Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way,3,0
+2026-12-11T20:41:00.603120+00:00,50819034,24,Tensordyne is making AI more efficient using logarithms,75,11
+2026-12-11T20:41:00.603120+00:00,50858627,25,IBM banning communications about HashiCorp incident,10,0
+2026-12-11T20:41:00.603120+00:00,50852409,26,"Decoding FAT12 FAT entries by hand: 12-bit packing, odd and even clusters",6,2
+2026-12-11T20:41:00.603120+00:00,50852885,27,HashiCorp hasn't updated about the breach since 44 hours,306,115
+2026-12-11T20:41:00.603120+00:00,50853931,28,Radius,211,160
+2026-12-11T20:41:00.603120+00:00,50799027,29,I'm Back to Daily-Driving a BlackBerry Kind Of,112,59
+2026-12-11T20:41:00.603120+00:00,50853105,30,Postgres 19: JIT Defaults Are Flip-Flopping,38,15
+2026-12-11T20:41:00.603120+00:00,50854365,31,Drones that land on live power lines and recharge from the magnetic field,25,5
+2026-12-11T20:41:00.603120+00:00,50841857,32,IPLisp: A Lisp 1.5 written in IPL-V,37,8
+2026-12-11T20:41:00.603120+00:00,50854266,33,"Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",38,21
+2026-12-11T20:41:00.603120+00:00,50828233,34,Snail Box,80,7
+2026-12-11T20:41:00.603120+00:00,50854122,35,How to Make Comfortable Mug Handles,28,1
+2026-12-11T20:41:00.603120+00:00,50850750,36,Don McLean has died,245,152
+2026-12-11T20:41:00.603120+00:00,50854831,37,Ask HN: Technical Books for Learning AI?,72,66
+2026-12-11T20:41:00.603120+00:00,50855390,38,Claude suspected I was removing DRM from Kindle books (I own) & shut itself down,258,208
+2026-12-11T20:41:00.603120+00:00,50838492,39,The First Tandy Business Computer,42,13
+2026-12-11T20:41:00.603120+00:00,50820306,40,Turning gestures into words: Tanzanian youths bridge communication gaps,18,6
+2026-12-11T20:41:00.603120+00:00,50839235,41,Show HN: Danish public transport isochrones computed in the browser,45,7
+2026-12-11T20:41:00.603120+00:00,50821328,42,No Source Code? No Problem. Adding Features Through Reverse Engineering,105,44
+2026-12-11T20:41:00.603120+00:00,50858149,43,Google raises Gemini 4 prices by 25%,11,3
+2026-12-11T20:41:00.603120+00:00,50857275,44,"Americans Are Getting Poorer, Just in Time for Christmas",13,0
+2026-12-11T20:41:00.603120+00:00,50784322,45,QuePaxa: Escaping the Tyranny of Timeouts in Consensus,37,5
+2026-12-11T20:41:00.603120+00:00,50847856,46,US govt and frontier AI labs plotting to kill off open-weight AI models?,898,467
+2026-12-11T20:41:00.603120+00:00,50856081,47,L4 in Small Pieces,6,0
+2026-12-11T20:41:00.603120+00:00,50856024,49,The Shrimp Maximizer Problem,4,0
+2026-12-11T20:41:00.603120+00:00,50842713,50,Behind the Curtain: Unsafe AI Houses,32,37
