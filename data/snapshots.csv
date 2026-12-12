@@ -65270,3 +65270,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-11T20:41:00.603120+00:00,50856081,47,L4 in Small Pieces,6,0
 2026-12-11T20:41:00.603120+00:00,50856024,49,The Shrimp Maximizer Problem,4,0
 2026-12-11T20:41:00.603120+00:00,50842713,50,Behind the Curtain: Unsafe AI Houses,32,37
+2026-12-12T10:57:04.379348+00:00,50857431,1,GPT-6.3 Astra,1467,797
+2026-12-12T10:57:04.379348+00:00,50863065,2,Search smuggling: AI rigs its research to prove its point,137,36
+2026-12-12T10:57:04.379348+00:00,50862859,3,Notes on the TRACE Act,133,44
+2026-12-12T10:57:04.379348+00:00,50864368,4,LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage,6,1
+2026-12-12T10:57:04.379348+00:00,50860580,5,Cosmopolitan v5.0,303,70
+2026-12-12T10:57:04.379348+00:00,50861500,6,How Diplomats See the World,272,64
+2026-12-12T10:57:04.379348+00:00,50838363,7,Show HN: I built a retro game console for my kids,266,62
+2026-12-12T10:57:04.379348+00:00,50859578,8,Portable Markdown – A PDF Alternative,422,188
+2026-12-12T10:57:04.379348+00:00,50859662,9,Detecting unreported random number generation in scientific papers,338,72
+2026-12-12T10:57:04.379348+00:00,50829379,10,"Managing Ubuntu Desktops ""As Code""",38,15
+2026-12-12T10:57:04.379348+00:00,50825488,11,I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet,124,115
+2026-12-12T10:57:04.379348+00:00,50857365,12,Jank is being renamed to ClojureNative,382,71
+2026-12-12T10:57:04.379348+00:00,50860741,13,TensorFlow Enters Maintenance Mode,135,31
+2026-12-12T10:57:04.379348+00:00,50864361,14,One-shot fifteen minute game creation as an AI benchmark,9,0
+2026-12-12T10:57:04.379348+00:00,50828034,15,Continual Learning with Symbolic World Models,7,0
+2026-12-12T10:57:04.379348+00:00,50786618,16,"The Ardent Titan, part 1",11,0
+2026-12-12T10:57:04.379348+00:00,50788801,17,My bike was stolen. I tracked it down and got it back,220,243
+2026-12-12T10:57:04.379348+00:00,50852427,18,A Statement from Cryptography Researchers,451,133
+2026-12-12T10:57:04.379348+00:00,50854831,19,Ask HN: Technical books for learning AI?,229,108
+2026-12-12T10:57:04.379348+00:00,50859459,20,A kind thing more people should do,201,52
+2026-12-12T10:57:04.379348+00:00,50862399,21,Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU),15,2
+2026-12-12T10:57:04.379348+00:00,50856699,22,Crush v1.0,241,141
+2026-12-12T10:57:04.379348+00:00,50853931,23,Radius,295,203
+2026-12-12T10:57:04.379348+00:00,50859326,24,GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task,418,187
+2026-12-12T10:57:04.379348+00:00,50861666,25,Show HN: AI Era: an open timeline of artificial intelligence since 1700,65,22
+2026-12-12T10:57:04.379348+00:00,50850750,26,Don McLean has died,273,173
+2026-12-12T10:57:04.379348+00:00,50856392,27,"Lean is cool, but have you heard of Dafny?",218,61
+2026-12-12T10:57:04.379348+00:00,50863491,28,Humans Have Rights. Machines Do Not,148,115
+2026-12-12T10:57:04.379348+00:00,50855968,29,Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning,208,40
+2026-12-12T10:57:04.379348+00:00,50835846,30,Investigating an early 2000s video game licensing system,8,0
+2026-12-12T10:57:04.379348+00:00,50856761,31,"MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",588,353
+2026-12-12T10:57:04.379348+00:00,50852005,32,Dario Amodei wants to destroy open LLMs through the TRACE Act?,1992,961
+2026-12-12T10:57:04.379348+00:00,50854365,33,Drones that land on live power lines and recharge from the magnetic field,161,81
+2026-12-12T10:57:04.379348+00:00,50806671,34,France's first electronic instrument library to open in Saint-Denis,60,14
+2026-12-12T10:57:04.379348+00:00,50856949,35,RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards,102,30
+2026-12-12T10:57:04.379348+00:00,50850418,36,OpenFace – A permanent archive for open-source AI models,957,184
+2026-12-12T10:57:04.379348+00:00,50863119,37,Show HN: Turning an old iPad into an always-on wall dashboard,14,9
+2026-12-12T10:57:04.379348+00:00,50855390,38,Claude suspected I was removing DRM from Kindle books I own and shut itself down,455,315
+2026-12-12T10:57:04.379348+00:00,50860362,39,PostHog got attacked and what we're doing about it,166,95
+2026-12-12T10:57:04.379348+00:00,50856305,40,Secret Squares: Why Do Quadratic Forms Rule Physics?,106,52
+2026-12-12T10:57:04.379348+00:00,50863489,41,Is AI killing Advent of Code? It's half the size it used to be,21,36
+2026-12-12T10:57:04.379348+00:00,50862783,42,Interoperable Context,17,3
+2026-12-12T10:57:04.379348+00:00,50858627,43,IBM banning communications about HashiCorp incident,418,107
+2026-12-12T10:57:04.379348+00:00,50848787,44,Is your son an open source AI hacker?,1121,196
+2026-12-12T10:57:04.379348+00:00,50861843,45,Raymond Roussel's 1914 novel anticipated the age of digital resurrection,22,3
+2026-12-12T10:57:04.379348+00:00,50852616,46,"Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",95,12
+2026-12-12T10:57:04.379348+00:00,50818495,47,"CircuitPlan – paper schematics in, step-by-step breadboard guide out",89,23
+2026-12-12T10:57:04.379348+00:00,50864250,48,Punch the Monkey dies at Japan's Ichikawa zoo,4,0
+2026-12-12T10:57:04.379348+00:00,50858350,49,Designing fault-tolerant industrial networks: Lessons learned the hard way,77,5
+2026-12-12T10:57:04.379348+00:00,50819034,50,Tensordyne is making AI more efficient using logarithms,91,18
