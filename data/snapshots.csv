@@ -65320,3 +65320,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-12T10:57:04.379348+00:00,50864250,48,Punch the Monkey dies at Japan's Ichikawa zoo,4,0
 2026-12-12T10:57:04.379348+00:00,50858350,49,Designing fault-tolerant industrial networks: Lessons learned the hard way,77,5
 2026-12-12T10:57:04.379348+00:00,50819034,50,Tensordyne is making AI more efficient using logarithms,91,18
+2026-12-13T02:43:37.462906+00:00,50870018,1,I found re-used images in Alzheimer's papers,333,142
+2026-12-13T02:43:37.462906+00:00,50870672,2,OpenAI's proof of the Extended Riemann Hypothesis passes lean checks,177,102
+2026-12-13T02:43:37.462906+00:00,50867875,3,The abc conjecture [pdf],494,476
+2026-12-13T02:43:37.462906+00:00,50871407,4,Installing PWA just became way easier,63,10
+2026-12-13T02:43:37.462906+00:00,50871717,5,S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors,15,3
+2026-12-13T02:43:37.462906+00:00,50869674,6,Zinc: An OCaml Bytecode CPU on FPGA,96,5
+2026-12-13T02:43:37.462906+00:00,50867196,7,TableTop-Beamer: Atmospheric projection mapping for tabletop board games,281,58
+2026-12-13T02:43:37.462906+00:00,50869171,8,Cat Petting Simulator,132,56
+2026-12-13T02:43:37.462906+00:00,50867581,9,"MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",282,82
+2026-12-13T02:43:37.462906+00:00,50861722,10,Acorn Computers co-founder Chris Curry dies aged 80,163,38
+2026-12-13T02:43:37.462906+00:00,50870327,11,BMDS – Bare Metal Do Stuff,45,11
+2026-12-13T02:43:37.462906+00:00,50867211,12,Critical security update in Home Assistant 2026.12.2,177,136
+2026-12-13T02:43:37.462906+00:00,50796581,13,Building a 3″ 1S Toothpick FPV Drone,50,9
+2026-12-13T02:43:37.462906+00:00,50865757,14,Ask HN: What are your favorite niche books?,252,325
+2026-12-13T02:43:37.462906+00:00,50870425,15,Algebraic Independence of Odd Zeta Values [pdf],39,11
+2026-12-13T02:43:37.462906+00:00,50842627,16,A Brain Tumor Patient's Journey,76,13
+2026-12-13T02:43:37.462906+00:00,50869295,17,Debian Linux on 2020 iPad Pro with A12Z SoC,52,2
+2026-12-13T02:43:37.462906+00:00,50825662,18,Teaching distributed SQLite to agree on what time it is,4,0
+2026-12-13T02:43:37.462906+00:00,50868134,19,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus,73,21
+2026-12-13T02:43:37.462906+00:00,50861500,20,How Diplomats See the World,673,174
+2026-12-13T02:43:37.462906+00:00,50871734,21,"Seagate has sold out all of next years HDD supply, raising prices to test demand",42,22
+2026-12-13T02:43:37.462906+00:00,50839265,22,How I spent 20 months making an ultra-cheap SLAM camera,23,6
+2026-12-13T02:43:37.462906+00:00,50854703,23,Stop the STOP CSAM Act,924,286
+2026-12-13T02:43:37.462906+00:00,50797621,24,The Beauty of Curtis's Botanical Magazine,5,0
+2026-12-13T02:43:37.462906+00:00,50865101,25,Show HN: No Slop UI,117,92
+2026-12-13T02:43:37.462906+00:00,50869526,26,The Making of a Market Maker (2025),29,4
+2026-12-13T02:43:37.462906+00:00,50864434,27,"Show HN: Building a peer to peer ""internet""",219,123
+2026-12-13T02:43:37.462906+00:00,50866006,28,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon,103,32
+2026-12-13T02:43:37.462906+00:00,50866224,29,"Where we live, and where we don't",160,63
+2026-12-13T02:43:37.462906+00:00,50863119,30,Show HN: Turning an old iPad into an always-on wall dashboard,76,39
+2026-12-13T02:43:37.462906+00:00,50867684,31,QEMU is wasting your time,147,58
+2026-12-13T02:43:37.462906+00:00,50863065,32,Search smuggling: AI rigs its research to prove its point,707,200
+2026-12-13T02:43:37.462906+00:00,50838492,33,The First Tandy Business Computer,60,13
+2026-12-13T02:43:37.462906+00:00,50855927,34,Sony's Camera BootROM Backdoor,70,53
+2026-12-13T02:43:37.462906+00:00,50869544,35,OpenAI reportedly sees major revenue slowdown,140,116
+2026-12-13T02:43:37.462906+00:00,50869932,36,Ask HN: How unsafe are old devices?,45,42
+2026-12-13T02:43:37.462906+00:00,50869995,37,C and C++ with compile-time memory safety guarantees as strong as Rust,10,3
+2026-12-13T02:43:37.462906+00:00,50868221,38,A 1.1T-parameter Frontier model on a $499 laptop offline,28,6
+2026-12-13T02:43:37.462906+00:00,50857431,39,GPT-6.3 Astra,1717,968
+2026-12-13T02:43:37.462906+00:00,50806711,40,Interoperable Context,21,5
+2026-12-13T02:43:37.462906+00:00,50861338,41,Railway Websites: host static sites for free,60,16
+2026-12-13T02:43:37.462906+00:00,50864336,42,Apple Store subscription trial sign-ups,468,280
+2026-12-13T02:43:37.462906+00:00,50869237,43,Solid PODS – Open standard file system to solve Major Data Breaches,13,9
+2026-12-13T02:43:37.462906+00:00,50868864,44,Verifying All Swiss Federal and Cantonal Law with Lean,22,1
+2026-12-13T02:43:37.462906+00:00,50865159,45,Which UK city leaves you with the most money after rent?,78,90
+2026-12-13T02:43:37.462906+00:00,50805363,46,Show HN: I built a Simulink alternative that runs in the browser,33,13
+2026-12-13T02:43:37.462906+00:00,50852427,47,A Statement from Cryptography Researchers,547,164
+2026-12-13T02:43:37.462906+00:00,50865651,48,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",84,33
+2026-12-13T02:43:37.462906+00:00,50869116,49,A.I. Wealth Is Transforming Philanthropy,12,6
+2026-12-13T02:43:37.462906+00:00,50870982,50,Why JRR Tolkien never goes out of date,39,51
