@@ -65370,3 +65370,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-13T02:43:37.462906+00:00,50865651,48,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",84,33
 2026-12-13T02:43:37.462906+00:00,50869116,49,A.I. Wealth Is Transforming Philanthropy,12,6
 2026-12-13T02:43:37.462906+00:00,50870982,50,Why JRR Tolkien never goes out of date,39,51
+2026-12-13T17:21:47.730852+00:00,50875702,1,Apple's password reset is offline with error 503,220,109
+2026-12-13T17:21:47.730852+00:00,50876644,2,I turned my hometown into a 144 km² open world by talking to an old Echo Dot,135,63
+2026-12-13T17:21:47.730852+00:00,50876802,3,First Steps on a New Server,161,84
+2026-12-13T17:21:47.730852+00:00,50875205,4,Engineered fabric cools skin by up to 12°C in extreme heat,134,57
+2026-12-13T17:21:47.730852+00:00,50872798,5,Ask HN: What are you optimistic about?,432,831
+2026-12-13T17:21:47.730852+00:00,50876782,6,Deterministic BitTorrent Infohashes for Open-Weight Models,60,17
+2026-12-13T17:21:47.730852+00:00,50874752,7,Disappearing White Christmas,240,133
+2026-12-13T17:21:47.730852+00:00,50839509,8,Lap: A Lisp Assembly Program for x86-64,11,1
+2026-12-13T17:21:47.730852+00:00,50809004,9,Show HN: A mashup between array-oriented lang and Korean Hangul,58,15
+2026-12-13T17:21:47.730852+00:00,50870018,10,I found re-used images in Alzheimer's papers,641,291
+2026-12-13T17:21:47.730852+00:00,50870672,11,The extended Riemann hypothesis,441,251
+2026-12-13T17:21:47.730852+00:00,50845823,12,The history–and pleasures–of traveling and reading,13,0
+2026-12-13T17:21:47.730852+00:00,50873078,13,"Memory safe C and C++, checked at compile time",282,187
+2026-12-13T17:21:47.730852+00:00,50814615,14,A patching playbook built from 500 merged fixes,52,3
+2026-12-13T17:21:47.730852+00:00,50867875,15,The abc conjecture [pdf],597,560
+2026-12-13T17:21:47.730852+00:00,50805616,16,The CertiRocq Verified Compiler,55,3
+2026-12-13T17:21:47.730852+00:00,50869171,17,Cat Petting Simulator,422,134
+2026-12-13T17:21:47.730852+00:00,50872883,18,Extracting Smart Home Device Firmware with Electromagnetic Fault Injection,162,23
+2026-12-13T17:21:47.730852+00:00,50859485,19,Periodic Table of Endangered Elements,27,23
+2026-12-13T17:21:47.730852+00:00,50871407,20,Installing PWA just became way easier,265,140
+2026-12-13T17:21:47.730852+00:00,50867196,21,TableTop-Beamer: Atmospheric projection mapping for tabletop board games,378,77
+2026-12-13T17:21:47.730852+00:00,50874099,22,Tracing PostgreSQL Production Builds with eBPF and Dwarf,51,0
+2026-12-13T17:21:47.730852+00:00,50871717,23,S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors,125,20
+2026-12-13T17:21:47.730852+00:00,50876712,24,A list of 300+ Android phones running iOS 16.7 to iOS 27,27,11
+2026-12-13T17:21:47.730852+00:00,50861500,25,How Diplomats See the World,834,198
+2026-12-13T17:21:47.730852+00:00,50870982,26,Why JRR Tolkien never goes out of date,132,287
+2026-12-13T17:21:47.730852+00:00,50861722,27,Acorn Computers co-founder Chris Curry dies aged 80,268,65
+2026-12-13T17:21:47.730852+00:00,50867581,28,"MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",382,115
+2026-12-13T17:21:47.730852+00:00,50846639,29,The GradScaler implosion: how filtered-out NaN gradients became NaN weights,21,2
+2026-12-13T17:21:47.730852+00:00,50867211,30,Critical security update in Home Assistant 2026.12.2,265,170
+2026-12-13T17:21:47.730852+00:00,50869295,31,Debian Linux on 2020 iPad Pro with A12Z SoC,141,39
+2026-12-13T17:21:47.730852+00:00,50872944,32,Inside Nokia's 60 KB General MIDI Soundbank,58,9
+2026-12-13T17:21:47.730852+00:00,50825662,33,Teaching distributed SQLite to agree on what time it is,66,17
+2026-12-13T17:21:47.730852+00:00,50869674,34,Zinc: An OCaml Bytecode CPU on FPGA,141,5
+2026-12-13T17:21:47.730852+00:00,50870327,35,BMDS – Bare Metal Do Stuff,114,26
+2026-12-13T17:21:47.730852+00:00,50872936,36,RScode: A VSCode Clone in Rust,146,122
+2026-12-13T17:21:47.730852+00:00,50872481,37,SSH-only operating system for the Macintosh SE,58,13
+2026-12-13T17:21:47.730852+00:00,50796581,38,Building a 3″ 1S Toothpick FPV Drone,111,27
+2026-12-13T17:21:47.730852+00:00,50838371,39,Full-Spectrum/Infrared Photos,11,5
+2026-12-13T17:21:47.730852+00:00,50872677,40,Opus and Sonnet keep breaking written rules in skills,43,31
+2026-12-13T17:21:47.730852+00:00,50868134,41,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus,114,46
+2026-12-13T17:21:47.730852+00:00,50865101,42,Show HN: No Slop UI,191,129
+2026-12-13T17:21:47.730852+00:00,50842627,43,A Brain Tumor Patient's Journey,99,22
+2026-12-13T17:21:47.730852+00:00,50872758,44,"An Agreement with André, and What's Next",39,12
+2026-12-13T17:21:47.730852+00:00,50827153,45,Play accordion on your laptop keyboard,41,10
+2026-12-13T17:21:47.730852+00:00,50873021,46,OriDomi – fold the DOM like paper,56,6
+2026-12-13T17:21:47.730852+00:00,50873458,47,Oxford Handbooks,69,41
+2026-12-13T17:21:47.730852+00:00,50871734,48,"Seagate has sold out all of next years HDD supply, raising prices to test demand",243,192
+2026-12-13T17:21:47.730852+00:00,50876719,49,Has anyone written a complex software system with Claude?,26,39
+2026-12-13T17:21:47.730852+00:00,50865757,50,Ask HN: What are your favorite niche books?,445,490
