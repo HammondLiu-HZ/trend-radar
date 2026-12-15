@@ -65469,3 +65469,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-14T07:39:11.480724+00:00,50885610,48,Instagram Down,13,3
 2026-12-14T07:39:11.480724+00:00,50872883,49,Extracting Smart Home Device Firmware with Electromagnetic Fault Injection,195,25
 2026-12-14T07:39:11.480724+00:00,50884948,50,"Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",14,2
+2026-12-15T04:53:50.569121+00:00,50899404,1,GPT-6.3 Astra is a beast at video creation and 3D modeling,314,145
+2026-12-15T04:53:50.569121+00:00,50895017,2,Skydive,1215,1080
+2026-12-15T04:53:50.569121+00:00,50889013,3,DeepSeek-v4.1-Flash-1214,1983,854
+2026-12-15T04:53:50.569121+00:00,50854178,4,How to get P-384 certificates from Let's Encrypt,40,14
+2026-12-15T04:53:50.569121+00:00,50895419,5,Technical Review at Oxide,270,80
+2026-12-15T04:53:50.569121+00:00,50899849,6,"Haiku Activity and Contract Report, November 2026",47,12
+2026-12-15T04:53:50.569121+00:00,50896804,7,MacBooks can feel what you type: read keystrokes from the built-in motion sensor,237,75
+2026-12-15T04:53:50.569121+00:00,50897197,8,Unauthorized access to the information system of France's Ministry of Finance,164,40
+2026-12-15T04:53:50.569121+00:00,50893169,9,Gemini Agent,468,231
+2026-12-15T04:53:50.569121+00:00,50899866,10,Kill Your Darlings: Your Network Edge Needs to Go,44,10
+2026-12-15T04:53:50.569121+00:00,50894248,11,No home,373,131
+2026-12-15T04:53:50.569121+00:00,50899093,12,Verification of the Alpöge–Anonymous–Claude Lean Proofs,59,51
+2026-12-15T04:53:50.569121+00:00,50889233,13,HashiCorp HCP Terraform is still down after the weekend,594,366
+2026-12-15T04:53:50.569121+00:00,50895210,14,I got hacked and now treat local security with more care,225,79
+2026-12-15T04:53:50.569121+00:00,50893962,15,I cut GTA Online loading times by 70% (2021),304,122
+2026-12-15T04:53:50.569121+00:00,50867333,16,Go talks catalog: Explore Go conference talks,9,0
+2026-12-15T04:53:50.569121+00:00,50893491,17,US cybersecurity firm Kryptos Logic provided code which powered Predator spyware,234,26
+2026-12-15T04:53:50.569121+00:00,50891904,18,LLM Memory Calculator,76,11
+2026-12-15T04:53:50.569121+00:00,50891222,19,Service Degradation on Microsoft 365,272,116
+2026-12-15T04:53:50.569121+00:00,50894458,20,Permission received from Arm to keep running this site,748,87
+2026-12-15T04:53:50.569121+00:00,50894740,21,Simulating iOS and Android,177,28
+2026-12-15T04:53:50.569121+00:00,50894420,22,Wait till AI turns its attention to papers in the humanities and social sciences,124,135
+2026-12-15T04:53:50.569121+00:00,50892557,23,"NIH director says ""Havana syndrome"" research was manipulated, unethical",146,115
+2026-12-15T04:53:50.569121+00:00,50865370,24,A man who tastes 50 types of cheese a day,31,7
+2026-12-15T04:53:50.569121+00:00,50873073,25,HIL through HID with sub 1ms latency,14,2
+2026-12-15T04:53:50.569121+00:00,50893397,26,Show HN: Grad – open-source post-training stack for developers,176,16
+2026-12-15T04:53:50.569121+00:00,50899739,27,Brazil's Nubank will provide an MCP server for AI agents,13,1
+2026-12-15T04:53:50.569121+00:00,50897868,28,360-JEPA: Latent Prediction Is All You Need (2026),45,4
+2026-12-15T04:53:50.569121+00:00,50890140,29,GPUI Kit 1.0,209,53
+2026-12-15T04:53:50.569121+00:00,50891739,30,Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web,66,38
+2026-12-15T04:53:50.569121+00:00,50899414,31,Vaught's Conjecture Is False,22,12
+2026-12-15T04:53:50.569121+00:00,50891230,32,Algorithmic wage experiments destabilize nursing,189,197
+2026-12-15T04:53:50.569121+00:00,50896194,33,Ant Colony Simulation,135,33
+2026-12-15T04:53:50.569121+00:00,50886353,34,How AI is impacting Math 55 at Harvard,89,98
+2026-12-15T04:53:50.569121+00:00,50892628,35,Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets,113,86
+2026-12-15T04:53:50.569121+00:00,50884634,36,"Multiple Return Values, Without Boxing",24,19
+2026-12-15T04:53:50.569121+00:00,50892409,37,Tell Congress: No ID Checks for Open Models,461,94
+2026-12-15T04:53:50.569121+00:00,50899045,38,macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps,21,1
+2026-12-15T04:53:50.569121+00:00,50867840,39,An offline computer fed through a webcam data diode,52,18
+2026-12-15T04:53:50.569121+00:00,50855993,40,Generating Images Without Neural Networks: A Probabilistic Approach,61,6
+2026-12-15T04:53:50.569121+00:00,50888574,41,GitHub Sponsors is still not paying thousands of dollars to open source devs,1682,263
+2026-12-15T04:53:50.569121+00:00,50890881,42,Force People to Form Models,100,35
+2026-12-15T04:53:50.569121+00:00,50890044,43,DeepSeek v4.1 Flash 1214 after an hour of use,171,64
+2026-12-15T04:53:50.569121+00:00,50888073,44,Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log,520,215
+2026-12-15T04:53:50.569121+00:00,50893372,45,"3M open-weight models, and what's inside one",69,17
+2026-12-15T04:53:50.569121+00:00,50889591,46,The tech industry is discarding fifty years of software engineering wisdom,117,131
+2026-12-15T04:53:50.569121+00:00,50891531,47,Recalculating How We Use WebAssembly,109,48
+2026-12-15T04:53:50.569121+00:00,50899701,48,Young adults are poor despite every metric which suggests otherwise,29,11
+2026-12-15T04:53:50.569121+00:00,50897446,49,Cloudflare Announces $8.6B Agreement with Leading AI Company,18,9
+2026-12-15T04:53:50.569121+00:00,50851329,50,"German, Anyone? (2006)",31,30
