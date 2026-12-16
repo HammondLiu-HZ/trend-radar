@@ -65618,3 +65618,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-16T12:17:10.169974+00:00,50916765,48,BBC to be funded by £150 fee for all households,25,39
 2026-12-16T12:17:10.169974+00:00,50903585,49,Principles of Loop Engineering,564,382
 2026-12-16T12:17:10.169974+00:00,50889013,50,DeepSeek-v4.1-Flash-1214,2344,999
+2026-12-16T21:37:53.316557+00:00,50924202,1,The end of Anna's Archive,1326,298
+2026-12-16T21:37:53.316557+00:00,50925154,2,Own Your Phone Initiative,245,56
+2026-12-16T21:37:53.316557+00:00,50925298,3,Gemini Live 1 and Gemini Live Duplex 1,113,38
+2026-12-16T21:37:53.316557+00:00,50924548,4,Tapping Don't Allow did not stop an app from accessing camera in iOS,164,48
+2026-12-16T21:37:53.316557+00:00,50923985,5,Redis confirms breach: 8.4 MB of backups from 26 customer databases taken,132,35
+2026-12-16T21:37:53.316557+00:00,50924467,6,Further theorems beyond the 41 dropped by Alpöge–Anon–Claude,75,23
+2026-12-16T21:37:53.316557+00:00,50921804,7,AI undermines decades of research on effective problem solving,254,109
+2026-12-16T21:37:53.316557+00:00,50925118,8,Xorg-Server 26.1.0,50,6
+2026-12-16T21:37:53.316557+00:00,50920167,9,Micron and Apple expand partnership with American-made memory,361,151
+2026-12-16T21:37:53.316557+00:00,50925648,10,Muse Ember 1.1,29,13
+2026-12-16T21:37:53.316557+00:00,50920909,11,Opensky – Open-source alternative to OpenAI Skydive,334,95
+2026-12-16T21:37:53.316557+00:00,50921547,12,Gemini Titanium,569,266
+2026-12-16T21:37:53.316557+00:00,50921788,13,Allstate has been attacked almost continuously by AI tools,339,261
+2026-12-16T21:37:53.316557+00:00,50923155,14,SDR32 – A Modern RTL-SDR Alternative,74,22
+2026-12-16T21:37:53.316557+00:00,50897442,16,Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier,75,15
+2026-12-16T21:37:53.316557+00:00,50869337,17,How Redis Stays Fast with a Single-Threaded Event Loop,22,8
+2026-12-16T21:37:53.316557+00:00,50924795,18,ClickHouse: Add the `KDB` table engine and the `kdb` table function,10,0
+2026-12-16T21:37:53.316557+00:00,50919789,19,Decoupling the Unix Dynamic Linker from the C Library,194,68
+2026-12-16T21:37:53.316557+00:00,50921426,20,"Google to pay $1B, let schools opt out of AI mode in FTC settlement",483,200
+2026-12-16T21:37:53.316557+00:00,50922922,21,LoomNano: Three tiny transformers you can train from scratch,57,7
+2026-12-16T21:37:53.316557+00:00,50926329,22,They're Made Out of Meat,5,1
+2026-12-16T21:37:53.316557+00:00,50918356,23,Ubiquiti Introduces UniFi Remote and Hardware KVM,255,107
+2026-12-16T21:37:53.316557+00:00,50875801,24,Zap Maintaining stable context size through forgetting,7,0
+2026-12-16T21:37:53.316557+00:00,50917360,25,"Volumetric clouds in WebGL 2, rendered in real time in the browser",418,82
+2026-12-16T21:37:53.316557+00:00,50926021,26,OpenCode – Degraded Performance,8,4
+2026-12-16T21:37:53.316557+00:00,50924255,27,Show HN: A relief map you can pour water on,39,8
+2026-12-16T21:37:53.316557+00:00,50921576,28,Some final thoughts for the students in my grad programming languages class,53,23
+2026-12-16T21:37:53.316557+00:00,50921498,29,What's using all my System Data on iOS?,14,1
+2026-12-16T21:37:53.316557+00:00,50924605,30,Missouri governor declares state of emergency over escalating cyber threats,94,51
+2026-12-16T21:37:53.316557+00:00,50922254,31,New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark,188,75
+2026-12-16T21:37:53.316557+00:00,50890854,32,The visual culture of eating spaghetti,44,9
+2026-12-16T21:37:53.316557+00:00,50921838,33,$799-a-month water heater uses two RTX 4090s to heat your shower and run AI,177,166
+2026-12-16T21:37:53.316557+00:00,50890734,34,Wiki-numbers: Every number in English Wikipedia,75,11
+2026-12-16T21:37:53.316557+00:00,50919046,35,Dynamic Weird Machine Programming,98,53
+2026-12-16T21:37:53.316557+00:00,50922999,36,Ladybird 2026.51.0 (alpha) released with browser extension support,44,0
+2026-12-16T21:37:53.316557+00:00,50925606,37,You have to be disagreeable to use AI well,15,1
+2026-12-16T21:37:53.316557+00:00,50873515,38,Myths of Maths: The Golden Ratio,213,70
+2026-12-16T21:37:53.316557+00:00,50892248,39,Napier's bones: The logarithmic genius who revolutionised calculations,22,7
+2026-12-16T21:37:53.316557+00:00,50906571,40,Researcher releases iOS zero-day after no response from Apple,2468,1241
+2026-12-16T21:37:53.316557+00:00,50914594,41,Elliptic Curve Discrete Logarithms in L[1/2] Time,252,115
+2026-12-16T21:37:53.316557+00:00,50887950,42,WD TrackFlex switches between conventional and shingled capacity levels,39,19
+2026-12-16T21:37:53.316557+00:00,50912948,43,"Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",982,310
+2026-12-16T21:37:53.316557+00:00,50924121,44,Internet Friends,97,24
+2026-12-16T21:37:53.316557+00:00,50924956,45,Real-time dreamy Cloudscapes with Volumetric Raymarching,8,1
+2026-12-16T21:37:53.316557+00:00,50917420,46,Pwned Rewind: Your Data Breach History in Review,108,25
+2026-12-16T21:37:53.316557+00:00,50880194,47,New Number Theory Results,134,48
+2026-12-16T21:37:53.316557+00:00,50923391,48,Dirty Wrap: any user becomes root through kTLS,11,1
+2026-12-16T21:37:53.316557+00:00,50874877,49,Mapping my living room with a toy drone,91,15
+2026-12-16T21:37:53.316557+00:00,50909348,50,openpilot 1.0,1087,416
