@@ -65667,3 +65667,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-16T21:37:53.316557+00:00,50923391,48,Dirty Wrap: any user becomes root through kTLS,11,1
 2026-12-16T21:37:53.316557+00:00,50874877,49,Mapping my living room with a toy drone,91,15
 2026-12-16T21:37:53.316557+00:00,50909348,50,openpilot 1.0,1087,416
+2026-12-17T02:10:55.349555+00:00,50927980,1,"Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",284,115
+2026-12-17T02:10:55.349555+00:00,50924202,2,The end of Anna's Archive,2385,574
+2026-12-17T02:10:55.349555+00:00,50925154,3,Own Your Phone,702,230
+2026-12-17T02:10:55.349555+00:00,50928210,4,Linux privilege escalation on every kernel from v4.20,95,20
+2026-12-17T02:10:55.349555+00:00,50924548,5,Tapping Don't Allow did not stop an app from accessing camera in iOS,334,94
+2026-12-17T02:10:55.349555+00:00,50925298,6,Gemini Live 1 and Gemini Live Duplex 1,232,96
+2026-12-17T02:10:55.349555+00:00,50925121,7,Upcoming Critical PHP Security Release,118,74
+2026-12-17T02:10:55.349555+00:00,50927560,8,Show HN: I'm 80 and built a wisdom playground with AI,109,21
+2026-12-17T02:10:55.349555+00:00,50923985,9,Redis confirms breach: 8.4 MB of backups from 26 customer databases taken,268,74
+2026-12-17T02:10:55.349555+00:00,50928992,10,"PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",16,1
+2026-12-17T02:10:55.349555+00:00,50927987,11,CU scientists discover first new land mammal from the US in 8 decades,34,3
+2026-12-17T02:10:55.349555+00:00,50921804,12,AI undermines decades of research on effective problem solving,378,167
+2026-12-17T02:10:55.349555+00:00,50920167,13,Micron and Apple expand partnership with American-made memory,433,196
+2026-12-17T02:10:55.349555+00:00,50925648,14,Muse Ember 1.1,126,52
+2026-12-17T02:10:55.349555+00:00,50925118,15,Xorg-Server 26.1.0,142,51
+2026-12-17T02:10:55.349555+00:00,50920909,16,Opensky – Open-source alternative to OpenAI Skydive,434,114
+2026-12-17T02:10:55.349555+00:00,50885457,17,Rilke in Spain and the Spirit World,11,0
+2026-12-17T02:10:55.349555+00:00,50924467,18,Further theorems beyond the 41 dropped by Alpöge–Anon–Claude,132,90
+2026-12-17T02:10:55.349555+00:00,50927814,19,I don't want your goddamn Claude output,940,430
+2026-12-17T02:10:55.349555+00:00,50873899,20,What Is Entropy? A Measure of Just How Little We Know,44,11
+2026-12-17T02:10:55.349555+00:00,50921498,21,What's using all my System Data on iOS?,111,37
+2026-12-17T02:10:55.349555+00:00,50921547,22,Gemini Titanium,642,302
+2026-12-17T02:10:55.349555+00:00,50921788,23,Allstate has been attacked almost continuously by AI tools,424,327
+2026-12-17T02:10:55.349555+00:00,50923155,25,SDR32 – A Modern RTL-SDR Alternative,130,35
+2026-12-17T02:10:55.349555+00:00,50890523,26,A quant with their own book: a story of a trading team,14,1
+2026-12-17T02:10:55.349555+00:00,50897442,27,Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier,135,37
+2026-12-17T02:10:55.349555+00:00,50919927,28,Finding Shakespeare in a Haystack,30,1
+2026-12-17T02:10:55.349555+00:00,50924795,29,ClickHouse: Add the `KDB` table engine and the `kdb` table function,43,22
+2026-12-17T02:10:55.349555+00:00,50918356,30,Ubiquiti Introduces UniFi Remote and Hardware KVM,283,123
+2026-12-17T02:10:55.349555+00:00,50919789,31,Decoupling the Unix Dynamic Linker from the C Library,217,81
+2026-12-17T02:10:55.349555+00:00,50917360,32,"Volumetric clouds in WebGL 2, rendered in real time in the browser",444,86
+2026-12-17T02:10:55.349555+00:00,50926931,33,Windscribe Is Leaving Canada,50,5
+2026-12-17T02:10:55.349555+00:00,50921426,34,"Google to pay $1B, let schools opt out of AI mode in FTC settlement",559,224
+2026-12-17T02:10:55.349555+00:00,50925475,35,Evaluating AI agents on open-ended computer architecture design,15,1
+2026-12-17T02:10:55.349555+00:00,50869337,36,How Redis Stays Fast with a Single-Threaded Event Loop,44,22
+2026-12-17T02:10:55.349555+00:00,50922922,37,LoomNano: Three tiny transformers you can train from scratch,86,10
+2026-12-17T02:10:55.349555+00:00,50927911,38,Superconductivity in High-Pressure Hydrides confirmed near the ice point,8,3
+2026-12-17T02:10:55.349555+00:00,50872453,39,"PGPony: Real PGP encryption, in your pocket",33,10
+2026-12-17T02:10:55.349555+00:00,50926021,40,OpenCode – Degraded Performance,26,9
+2026-12-17T02:10:55.349555+00:00,50921576,41,Some final thoughts for the students in my grad programming languages class,86,44
+2026-12-17T02:10:55.349555+00:00,50924255,42,Show HN: A relief map you can pour water on,71,12
+2026-12-17T02:10:55.349555+00:00,50922999,43,Ladybird 2026.51.0 (alpha) released with browser extension support,103,11
+2026-12-17T02:10:55.349555+00:00,50875801,44,Zap Maintaining stable context size through forgetting,21,3
+2026-12-17T02:10:55.349555+00:00,50924121,45,Internet Friends,318,59
+2026-12-17T02:10:55.349555+00:00,50890854,46,The visual culture of eating spaghetti,56,11
+2026-12-17T02:10:55.349555+00:00,50906571,47,Researcher releases iOS zero-day after no response from Apple,2483,1255
+2026-12-17T02:10:55.349555+00:00,50922254,48,New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark,212,86
+2026-12-17T02:10:55.349555+00:00,50890734,49,Wiki-numbers: Every number in English Wikipedia,82,13
+2026-12-17T02:10:55.349555+00:00,50873515,50,Myths of Maths: The Golden Ratio,222,72
