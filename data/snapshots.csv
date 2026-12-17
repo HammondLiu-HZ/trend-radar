@@ -65716,3 +65716,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-17T02:10:55.349555+00:00,50922254,48,New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark,212,86
 2026-12-17T02:10:55.349555+00:00,50890734,49,Wiki-numbers: Every number in English Wikipedia,82,13
 2026-12-17T02:10:55.349555+00:00,50873515,50,Myths of Maths: The Golden Ratio,222,72
+2026-12-17T09:33:40.964638+00:00,50927980,1,"Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",1512,587
+2026-12-17T09:33:40.964638+00:00,50924202,2,The end of Anna's Archive,3154,747
+2026-12-17T09:33:40.964638+00:00,50932572,3,Our buildings have grown uglier,38,20
+2026-12-17T09:33:40.964638+00:00,50877720,4,2027 is prime year,70,10
+2026-12-17T09:33:40.964638+00:00,50925154,5,Own Your Phone,1208,317
+2026-12-17T09:33:40.964638+00:00,50928210,6,Linux privilege escalation on every kernel from v4.20,407,148
+2026-12-17T09:33:40.964638+00:00,50866380,7,Typography of Neon Genesis Evangelion (2019),64,4
+2026-12-17T09:33:40.964638+00:00,50926931,8,Windscribe Is Leaving Canada,430,66
+2026-12-17T09:33:40.964638+00:00,50900902,9,FreeBSD 15.2,91,27
+2026-12-17T09:33:40.964638+00:00,50928992,10,"PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",184,34
+2026-12-17T09:33:40.964638+00:00,50924548,11,Tapping Don't Allow did not stop an app from accessing camera in iOS,459,127
+2026-12-17T09:33:40.964638+00:00,50925121,12,Upcoming Critical PHP Security Release,272,154
+2026-12-17T09:33:40.964638+00:00,50901811,13,Bach and the Musical Möbius Strip,13,2
+2026-12-17T09:33:40.964638+00:00,50927560,14,Show HN: I'm 80 and built a wisdom playground with AI,288,67
+2026-12-17T09:33:40.964638+00:00,50923985,15,Redis confirms breach: 8.4 MB of backups from 26 customer databases taken,361,87
+2026-12-17T09:33:40.964638+00:00,50925298,16,Gemini Live 1 and Gemini Live Duplex 1,309,118
+2026-12-17T09:33:40.964638+00:00,50921804,17,AI undermines decades of research on effective problem solving,503,209
+2026-12-17T09:33:40.964638+00:00,50920167,18,Micron and Apple expand partnership with American-made memory,473,229
+2026-12-17T09:33:40.964638+00:00,50929378,19,A woman buried in France 23k years ago carried Siberian DNA,85,30
+2026-12-17T09:33:40.964638+00:00,50931374,20,Reflections on xkcd's “Internet Friends”,124,65
+2026-12-17T09:33:40.964638+00:00,50920909,21,Opensky – Open-source alternative to OpenAI Skydive,519,129
+2026-12-17T09:33:40.964638+00:00,50921788,22,Allstate has been attacked almost continuously by AI tools,499,366
+2026-12-17T09:33:40.964638+00:00,50925648,23,Muse Ember 1.1,184,81
+2026-12-17T09:33:40.964638+00:00,50925118,24,Xorg-Server 26.1.0,185,106
+2026-12-17T09:33:40.964638+00:00,50921498,25,What's using all my System Data on iOS?,210,71
+2026-12-17T09:33:40.964638+00:00,50867238,26,One of the largest crab aggregations ever recorded [video],84,21
+2026-12-17T09:33:40.964638+00:00,50921547,27,Gemini Titanium,704,321
+2026-12-17T09:33:40.964638+00:00,50873899,28,What Is Entropy? A Measure of Just How Little We Know,107,28
+2026-12-17T09:33:40.964638+00:00,50932503,29,Show HN: Math 3.0 – Math textbooks with Lean,3,0
+2026-12-17T09:33:40.964638+00:00,50890124,30,Pixel art for an incompetent artist,123,64
+2026-12-17T09:33:40.964638+00:00,50917360,31,"Volumetric clouds in WebGL 2, rendered in real time in the browser",469,90
+2026-12-17T09:33:40.964638+00:00,50924467,32,Further theorems beyond the 41 dropped by Alpöge–Anon–Claude,164,116
+2026-12-17T09:33:40.964638+00:00,50885457,33,Rilke in Spain and the Spirit World,37,1
+2026-12-17T09:33:40.964638+00:00,50923155,34,SDR32 – A Modern RTL-SDR Alternative,168,46
+2026-12-17T09:33:40.964638+00:00,50918356,35,Ubiquiti Introduces UniFi Remote and Hardware KVM,294,127
+2026-12-17T09:33:40.964638+00:00,50927814,36,I don't want your goddamn Claude output,1522,686
+2026-12-17T09:33:40.964638+00:00,50897442,37,Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier,170,46
+2026-12-17T09:33:40.964638+00:00,50919789,39,Decoupling the Unix Dynamic Linker from the C Library,231,89
+2026-12-17T09:33:40.964638+00:00,50927987,40,CU scientists discover first new land mammal from the US in 8 decades,73,7
+2026-12-17T09:33:40.964638+00:00,50932149,41,Where Do College Football Recruits Come From?,3,0
+2026-12-17T09:33:40.964638+00:00,50921426,42,"Google to pay $1B, let schools opt out of AI mode in FTC settlement",597,230
+2026-12-17T09:33:40.964638+00:00,50922922,43,LoomNano: Three tiny transformers you can train from scratch,95,11
+2026-12-17T09:33:40.964638+00:00,50924795,44,ClickHouse: Add the `KDB` table engine and the `kdb` table function,48,23
+2026-12-17T09:33:40.964638+00:00,50906571,45,Researcher releases iOS zero-day after no response from Apple,2495,1262
+2026-12-17T09:33:40.964638+00:00,50927911,46,Superconductivity in High-Pressure Hydrides confirmed near the ice point,23,6
+2026-12-17T09:33:40.964638+00:00,50869337,47,How Redis Stays Fast with a Single-Threaded Event Loop,53,25
+2026-12-17T09:33:40.964638+00:00,50923220,48,Hebrew Wikipedia's Erasure of Palestinians,336,84
+2026-12-17T09:33:40.964638+00:00,50919927,49,Finding Shakespeare in a Haystack,42,2
+2026-12-17T09:33:40.964638+00:00,50921576,50,Some final thoughts for the students in my grad programming languages class,100,55
