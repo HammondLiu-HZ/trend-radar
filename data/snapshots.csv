@@ -65814,3 +65814,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-17T16:25:22.757402+00:00,50937568,48,Detecting over 1000 novel tax loopholes in 202 countries using formal methods,6,0
 2026-12-17T16:25:22.757402+00:00,50918356,49,Ubiquiti Introduces UniFi Remote and Hardware KVM,300,131
 2026-12-17T16:25:22.757402+00:00,50923155,50,SDR32 – A Modern RTL-SDR Alternative,181,51
+2026-12-17T21:04:21.857235+00:00,50940325,1,Mistral 5 Nano and Flash,463,167
+2026-12-17T21:04:21.857235+00:00,50936183,2,Bill C-22's passage is a generational mistake,1018,277
+2026-12-17T21:04:21.857235+00:00,50936753,3,Goodbye Electron: Native desktop and web on Rune,678,378
+2026-12-17T21:04:21.857235+00:00,50928360,4,Google Search now forcing login after 30 results,89,68
+2026-12-17T21:04:21.857235+00:00,50938868,5,Claude Conjectures,340,187
+2026-12-17T21:04:21.857235+00:00,50930817,7,Unshredding the Epstein Files,155,42
+2026-12-17T21:04:21.857235+00:00,50939439,8,"1Password autofill leaked name, email and partial card numbers",164,83
+2026-12-17T21:04:21.857235+00:00,50927911,9,Superconductivity in high-pressure hydrides confirmed near the ice point,52,54
+2026-12-17T21:04:21.857235+00:00,50940786,10,Mojo v1.3.0,41,15
+2026-12-17T21:04:21.857235+00:00,50936177,11,Ask HN: Google disabled my company's billing mail out of the blue,529,205
+2026-12-17T21:04:21.857235+00:00,50938897,12,Go 1.28 Release Candidate is released,113,52
+2026-12-17T21:04:21.857235+00:00,50942394,13,9.6 CVE in RedHat's Keycloak actively being exploited,10,0
+2026-12-17T21:04:21.857235+00:00,50933214,14,Sergey Brin's remaking of Google,49,15
+2026-12-17T21:04:21.857235+00:00,50924121,15,Internet Friends,1082,229
+2026-12-17T21:04:21.857235+00:00,50926093,16,Evolving a Coding Font for Astigmatism,119,42
+2026-12-17T21:04:21.857235+00:00,50935913,17,BX3D Engine for NES,30,0
+2026-12-17T21:04:21.857235+00:00,50936130,18,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection,200,74
+2026-12-17T21:04:21.857235+00:00,50932152,19,Bumbition – An alternative route to success in life,73,48
+2026-12-17T21:04:21.857235+00:00,50934614,20,UK House of Lords to be replaced with elected Senate,105,95
+2026-12-17T21:04:21.857235+00:00,50937027,21,USB Lidar,150,45
+2026-12-17T21:04:21.857235+00:00,50926759,22,"Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",32,8
+2026-12-17T21:04:21.857235+00:00,50933107,23,"Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",642,300
+2026-12-17T21:04:21.857235+00:00,50938459,24,WebKit Features for Safari 27.3,73,50
+2026-12-17T21:04:21.857235+00:00,50936289,25,Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM,14,3
+2026-12-17T21:04:21.857235+00:00,50890124,26,Pixel art for an incompetent artist,169,103
+2026-12-17T21:04:21.857235+00:00,50936869,27,Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench,15,0
+2026-12-17T21:04:21.857235+00:00,50931374,28,Reflections on xkcd's “Internet Friends”,301,224
+2026-12-17T21:04:21.857235+00:00,50931295,29,Crickets: Messages over Sound,12,1
+2026-12-17T21:04:21.857235+00:00,50925154,30,Own Your Phone,1692,482
+2026-12-17T21:04:21.857235+00:00,50938821,31,The Shrinking Half-Life of an Inference Advantage,46,5
+2026-12-17T21:04:21.857235+00:00,50925327,32,Why is YouTube buffering on my 2 Gbps fiber?,61,23
+2026-12-17T21:04:21.857235+00:00,50938539,33,Google suspended our whole GCP project on a suspected Gemini terms violation,357,170
+2026-12-17T21:04:21.857235+00:00,50940265,34,Finished 32GB DDR5 RDIMM spot prices fall roughly 38%,99,15
+2026-12-17T21:04:21.857235+00:00,50939388,35,Technical analysis of the November 2026 security incident,149,130
+2026-12-17T21:04:21.857235+00:00,50924956,36,Real-time dreamy cloudscapes with volumetric raymarching (2023),17,2
+2026-12-17T21:04:21.857235+00:00,50942178,37,"Magnolia, a free post-quantum CA operated in Europe",12,2
+2026-12-17T21:04:21.857235+00:00,50941241,38,macOS Binaries for FFmpeg,11,7
+2026-12-17T21:04:21.857235+00:00,50877720,39,2027 is prime year,312,84
+2026-12-17T21:04:21.857235+00:00,50924202,40,The end of Anna's Archive,3827,1044
+2026-12-17T21:04:21.857235+00:00,50941287,41,Show HN: Whiteboard (YC W26) – code review for the 10k-line PR,5,2
+2026-12-17T21:04:21.857235+00:00,50935726,42,Christianity as an alignment technology,85,154
+2026-12-17T21:04:21.857235+00:00,50938087,43,Is it time to build a new Vulkan runtime?,32,0
+2026-12-17T21:04:21.857235+00:00,50935626,44,"If AI takes all the jobs, what will people do all day?",79,206
+2026-12-17T21:04:21.857235+00:00,50941186,45,"""Thirty Days, Not Years"": Shortening Workforce Training Pipelines",5,0
+2026-12-17T21:04:21.857235+00:00,50936068,46,"PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",117,35
+2026-12-17T21:04:21.857235+00:00,50935927,47,The campaign to push Northstar web browser into Linux distributions,68,52
+2026-12-17T21:04:21.857235+00:00,50866380,48,Typography of Neon Genesis Evangelion (2019),204,35
+2026-12-17T21:04:21.857235+00:00,50932572,49,Our buildings have grown uglier,107,132
+2026-12-17T21:04:21.857235+00:00,50900902,50,FreeBSD 15.2,246,68
