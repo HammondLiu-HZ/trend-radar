@@ -66059,3 +66059,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-18T19:38:53.423390+00:00,50945268,48,Π1: Expanding the Horizon of Physical Autonomy,151,63
 2026-12-18T19:38:53.423390+00:00,50935913,49,BX3D Engine for NES,221,41
 2026-12-18T19:38:53.423390+00:00,50928360,50,Google Search now forcing login after 30 results,552,310
+2026-12-18T23:30:42.114460+00:00,50955002,1,Anna's Archive Torrent Swarm Triage,781,242
+2026-12-18T23:30:42.114460+00:00,50957517,2,Muse Glimmer 1.5,178,54
+2026-12-18T23:30:42.114460+00:00,50957204,3,Redis confirms GitHub breach: Hijacked accounts hit signing key,122,35
+2026-12-18T23:30:42.114460+00:00,50957123,4,New versions of CockroachDB are going to be closed source,144,97
+2026-12-18T23:30:42.114460+00:00,50956530,5,Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B),160,58
+2026-12-18T23:30:42.114460+00:00,50954980,6,Swarmholler: Search Anna's Archive and other book and paper catalogs offline,175,10
+2026-12-18T23:30:42.114460+00:00,50957790,7,GTA VI Now Playable at 30 FPS on Linux,98,53
+2026-12-18T23:30:42.114460+00:00,50953208,8,GPT‑Live‑1.2 with full-duplex video,370,163
+2026-12-18T23:30:42.114460+00:00,50957554,9,Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO,144,173
+2026-12-18T23:30:42.114460+00:00,50953587,10,Gemini Helium,561,461
+2026-12-18T23:30:42.114460+00:00,50957839,11,Immich v4.0,74,22
+2026-12-18T23:30:42.114460+00:00,50952346,12,Run Gemma 4 faster on desktop with new LiteRT accelerators,154,37
+2026-12-18T23:30:42.114460+00:00,50953345,13,Anthropic's Rattle Language,521,336
+2026-12-18T23:30:42.114460+00:00,50956647,14,Bongo Cat,65,6
+2026-12-18T23:30:42.114460+00:00,50951802,15,The Future of Libjpeg-Turbo,235,109
+2026-12-18T23:30:42.114460+00:00,50955223,16,British tax agency was hacked and never told 8.5M people their data was stolen,307,60
+2026-12-18T23:30:42.114460+00:00,50948647,17,"Lies, Damned Lies, and AI Benchmarks",453,169
+2026-12-18T23:30:42.114460+00:00,50903730,18,I Love APL and Tacit Programming [video],31,7
+2026-12-18T23:30:42.114460+00:00,50953837,19,Academic Conferences Are Overloaded. Peer Review Is Broken,73,53
+2026-12-18T23:30:42.114460+00:00,50957129,20,PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver,18,1
+2026-12-18T23:30:42.114460+00:00,50931992,21,"Once a year, millions of marine worms rise from American Samoa's reefs",6,1
+2026-12-18T23:30:42.114460+00:00,50953555,22,Ask HN: Intentional Typos on HN?,48,93
+2026-12-18T23:30:42.114460+00:00,50951237,23,Long Live Anna's Archive,1090,294
+2026-12-18T23:30:42.114460+00:00,50954030,24,Ask HN: What is the point of LICENCE in the AI age?,122,184
+2026-12-18T23:30:42.114460+00:00,50955630,25,"M 7.1 – East of Hokkaido, Japan",142,28
+2026-12-18T23:30:42.114460+00:00,50950472,26,Ask HN: Should HN have its own /meet page?,305,132
+2026-12-18T23:30:42.114460+00:00,50951711,27,Contabo got pwned. How bad is it? They'd like to know too,305,78
+2026-12-18T23:30:42.114460+00:00,50942995,29,Trees Before Trees: A Natural History of Billions of Years of Plant Evolution,80,14
+2026-12-18T23:30:42.114460+00:00,50950000,30,IP address retention by ISPs approved in Germany,446,349
+2026-12-18T23:30:42.114460+00:00,50957659,31,The Issue with Nvidia No One Is Talking About,39,29
+2026-12-18T23:30:42.114460+00:00,50920672,32,Faster Monte Carlo with Rust's Algebraic Floats,17,4
+2026-12-18T23:30:42.114460+00:00,50951473,33,Using Apple's foundation models in Wolfram Language sessions,81,22
+2026-12-18T23:30:42.114460+00:00,50931799,34,"Gmail ""Send as"" for third-party accounts is staying",493,191
+2026-12-18T23:30:42.114460+00:00,50946561,35,My first hardware project in Shenzhen,317,130
+2026-12-18T23:30:42.114460+00:00,50947359,36,Open-source ~30 MB Go alternative to OpenAI Skydive,270,115
+2026-12-18T23:30:42.114460+00:00,50947153,37,The Hacker News community in your city,818,274
+2026-12-18T23:30:42.114460+00:00,50947421,38,"NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",655,176
+2026-12-18T23:30:42.114460+00:00,50957183,39,Apple convinces US judge to cut $110.7M patent verdict to $2,28,3
+2026-12-18T23:30:42.114460+00:00,50955160,40,Major US retailers pull AI chatbot toys after troubling consumer tests,99,56
+2026-12-18T23:30:42.114460+00:00,50942394,41,Keycloak authentication bypass/account takeover vulnerability,466,146
+2026-12-18T23:30:42.114460+00:00,50942178,42,"Magnolia, a free post-quantum CA operated in Europe",525,76
+2026-12-18T23:30:42.114460+00:00,50940325,43,Mistral 5 Nano and Flash,1642,387
+2026-12-18T23:30:42.114460+00:00,50925154,44,Own Your Phone,1951,541
+2026-12-18T23:30:42.114460+00:00,50936183,45,Bill C-22's passage is a generational mistake,1617,462
+2026-12-18T23:30:42.114460+00:00,50936608,46,Surprise find of pristine galaxy promises insights into first star formation,47,4
+2026-12-18T23:30:42.114460+00:00,50924121,47,Internet Friends,3226,671
+2026-12-18T23:30:42.114460+00:00,50957324,48,Muse Glimmer 1.5 30B,29,5
+2026-12-18T23:30:42.114460+00:00,50946331,49,Formally Verifying Signal's Security at the Machine-Code Level,191,59
+2026-12-18T23:30:42.114460+00:00,50944080,50,Pangram Bounty Claimed,311,248
