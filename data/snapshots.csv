@@ -65912,3 +65912,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-18T01:20:49.733808+00:00,50944031,48,Run Gemma 4 faster on desktop with new LiteRT accelerators,5,0
 2026-12-18T01:20:49.733808+00:00,50935726,49,Christianity as an alignment technology,104,191
 2026-12-18T01:20:49.733808+00:00,50939388,50,Technical analysis of the November 2026 security incident,161,141
+2026-12-18T07:59:13.483356+00:00,50947153,1,The Hacker News community in your city,235,56
+2026-12-18T07:59:13.483356+00:00,50947421,2,"NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",93,19
+2026-12-18T07:59:13.483356+00:00,50940325,3,Mistral 5 Nano and Flash,1269,329
+2026-12-18T07:59:13.483356+00:00,50936183,4,Bill C-22's passage is a generational mistake,1458,398
+2026-12-18T07:59:13.483356+00:00,50947359,5,Open-source ~30 MB Go alternative to OpenAI Skydive,56,25
+2026-12-18T07:59:13.483356+00:00,50931799,6,"Gmail ""Send as"" for third-party accounts is staying",260,106
+2026-12-18T07:59:13.483356+00:00,50924121,7,Internet Friends,2604,539
+2026-12-18T07:59:13.483356+00:00,50936753,8,Goodbye Electron: Native desktop and web on Rune,907,525
+2026-12-18T07:59:13.483356+00:00,50942394,9,Keycloak authentication bypass/account takeover vulnerability,351,102
+2026-12-18T07:59:13.483356+00:00,50946331,10,Formally Verifying Signal's Security at the Machine-Code Level,67,18
+2026-12-18T07:59:13.483356+00:00,50942178,11,"Magnolia, a free post-quantum CA operated in Europe",282,42
+2026-12-18T07:59:13.483356+00:00,50939439,12,"1Password autofill leaked name, email and partial card numbers",444,217
+2026-12-18T07:59:13.483356+00:00,50945279,13,Mathocalypse Tracker,134,96
+2026-12-18T07:59:13.483356+00:00,50930817,14,Unshredding the Epstein Files,614,227
+2026-12-18T07:59:13.483356+00:00,50938868,15,Claude Conjectures,566,336
+2026-12-18T07:59:13.483356+00:00,50946561,16,My first hardware project in Shenzhen,36,5
+2026-12-18T07:59:13.483356+00:00,50946994,17,Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999,28,14
+2026-12-18T07:59:13.483356+00:00,50934614,18,UK House of Lords to be scrapped in Burnham's 10-year plan,347,368
+2026-12-18T07:59:13.483356+00:00,50946046,19,"GCC, Clang and Rust string sorting is quadratically slow",40,16
+2026-12-18T07:59:13.483356+00:00,50925154,20,Own Your Phone,1802,514
+2026-12-18T07:59:13.483356+00:00,50935913,21,BX3D Engine for NES,177,27
+2026-12-18T07:59:13.483356+00:00,50945268,22,Π1: Expanding the Horizon of Physical Autonomy,95,28
+2026-12-18T07:59:13.483356+00:00,50936177,23,Ask HN: Google disabled my company's billing mail out of the blue,691,271
+2026-12-18T07:59:13.483356+00:00,50928360,24,Google Search now forcing login after 30 results,470,267
+2026-12-18T07:59:13.483356+00:00,50926093,25,Evolving a Coding Font for Astigmatism,224,58
+2026-12-18T07:59:13.483356+00:00,50940786,26,Mojo v1.3.0,139,48
+2026-12-18T07:59:13.483356+00:00,50927911,27,Superconductivity in high-pressure hydrides confirmed near the ice point,130,98
+2026-12-18T07:59:13.483356+00:00,50938897,29,Go 1.28 Release Candidate is released,200,79
+2026-12-18T07:59:13.483356+00:00,50936130,30,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection,240,104
+2026-12-18T07:59:13.483356+00:00,50944081,31,"Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",66,20
+2026-12-18T07:59:13.483356+00:00,50937027,32,USB Lidar,216,51
+2026-12-18T07:59:13.483356+00:00,50941287,33,Show HN: Whiteboard (YC W26) – code review for the 10k-line PR,49,19
+2026-12-18T07:59:13.483356+00:00,50943225,34,macOS securityd hands the System keychain master key to any process,60,12
+2026-12-18T07:59:13.483356+00:00,50924202,35,The end of Anna's Archive,3891,1084
+2026-12-18T07:59:13.483356+00:00,50946711,36,Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement,12,0
+2026-12-18T07:59:13.483356+00:00,50926759,37,"Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",119,37
+2026-12-18T07:59:13.483356+00:00,50943885,38,"Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",62,9
+2026-12-18T07:59:13.483356+00:00,50932152,39,Bumbition – An alternative route to success in life,138,77
+2026-12-18T07:59:13.483356+00:00,50938459,40,WebKit Features for Safari 27.3,91,63
+2026-12-18T07:59:13.483356+00:00,50931374,41,Reflections on xkcd's “Internet Friends”,518,353
+2026-12-18T07:59:13.483356+00:00,50935626,42,"If AI takes all the jobs, what will people do all day?",132,348
+2026-12-18T07:59:13.483356+00:00,50947345,43,Ask HN: What diagrams are good for TUI?,8,1
+2026-12-18T07:59:13.483356+00:00,50936289,44,Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM,54,17
+2026-12-18T07:59:13.483356+00:00,50944080,45,Pangram Bounty Claimed,192,141
+2026-12-18T07:59:13.483356+00:00,50944911,46,A native API for Linux configuration: varlink and systemd,13,0
+2026-12-18T07:59:13.483356+00:00,50890124,47,Pixel art for an incompetent artist,253,129
+2026-12-18T07:59:13.483356+00:00,50942882,48,Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration,53,47
+2026-12-18T07:59:13.483356+00:00,50939678,49,Ask HN: How should I securely shred documents now?,44,110
+2026-12-18T07:59:13.483356+00:00,50900902,50,FreeBSD 15.2,264,74
