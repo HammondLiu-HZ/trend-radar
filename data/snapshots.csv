@@ -65863,3 +65863,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-17T21:04:21.857235+00:00,50866380,48,Typography of Neon Genesis Evangelion (2019),204,35
 2026-12-17T21:04:21.857235+00:00,50932572,49,Our buildings have grown uglier,107,132
 2026-12-17T21:04:21.857235+00:00,50900902,50,FreeBSD 15.2,246,68
+2026-12-18T01:20:49.733808+00:00,50940325,1,Mistral 5 Nano and Flash,935,254
+2026-12-18T01:20:49.733808+00:00,50936183,2,Bill C-22's passage is a generational mistake,1250,351
+2026-12-18T01:20:49.733808+00:00,50942394,3,Keycloak authentication bypass/account takeover vulnerability,265,64
+2026-12-18T01:20:49.733808+00:00,50945279,4,Mathocalypse Tracker,29,9
+2026-12-18T01:20:49.733808+00:00,50936753,5,Goodbye Electron: Native desktop and web on Rune,800,466
+2026-12-18T01:20:49.733808+00:00,50939439,6,"1Password autofill leaked name, email and partial card numbers",316,153
+2026-12-18T01:20:49.733808+00:00,50942178,7,"Magnolia, a free post-quantum CA operated in Europe",158,16
+2026-12-18T01:20:49.733808+00:00,50924121,8,Internet Friends,1823,368
+2026-12-18T01:20:49.733808+00:00,50938868,9,Claude Conjectures,478,280
+2026-12-18T01:20:49.733808+00:00,50944081,10,"Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",37,9
+2026-12-18T01:20:49.733808+00:00,50930817,11,Unshredding the Epstein Files,410,140
+2026-12-18T01:20:49.733808+00:00,50928360,12,Google Search now forcing login after 30 results,362,210
+2026-12-18T01:20:49.733808+00:00,50934614,13,UK House of Lords to be replaced with elected Senate,267,274
+2026-12-18T01:20:49.733808+00:00,50935913,14,BX3D Engine for NES,101,15
+2026-12-18T01:20:49.733808+00:00,50936177,16,Ask HN: Google disabled my company's billing mail out of the blue,627,235
+2026-12-18T01:20:49.733808+00:00,50927911,17,Superconductivity in high-pressure hydrides confirmed near the ice point,98,88
+2026-12-18T01:20:49.733808+00:00,50940786,18,Mojo v1.3.0,100,34
+2026-12-18T01:20:49.733808+00:00,50938897,19,Go 1.28 Release Candidate is released,167,70
+2026-12-18T01:20:49.733808+00:00,50926093,20,Evolving a Coding Font for Astigmatism,172,50
+2026-12-18T01:20:49.733808+00:00,50944080,21,Pangram Bounty Claimed,156,106
+2026-12-18T01:20:49.733808+00:00,50926759,22,"Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",94,27
+2026-12-18T01:20:49.733808+00:00,50945268,23,Π1: Expanding the Horizon of Physical Autonomy,8,0
+2026-12-18T01:20:49.733808+00:00,50943885,24,"Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",28,2
+2026-12-18T01:20:49.733808+00:00,50936130,25,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection,224,89
+2026-12-18T01:20:49.733808+00:00,50942882,26,Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration,27,5
+2026-12-18T01:20:49.733808+00:00,50931374,27,Reflections on xkcd's “Internet Friends”,426,298
+2026-12-18T01:20:49.733808+00:00,50925154,28,Own Your Phone,1741,506
+2026-12-18T01:20:49.733808+00:00,50890124,29,Pixel art for an incompetent artist,216,117
+2026-12-18T01:20:49.733808+00:00,50937027,30,USB Lidar,188,50
+2026-12-18T01:20:49.733808+00:00,50936289,31,Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM,50,15
+2026-12-18T01:20:49.733808+00:00,50932152,32,Bumbition – An alternative route to success in life,121,73
+2026-12-18T01:20:49.733808+00:00,50945080,33,Astra 6.3 became a quindecillionaire on Vending-Bench 2,18,4
+2026-12-18T01:20:49.733808+00:00,50945211,34,"0prompt – Automated red-teaming, prompt injection, for LLM endpoints",4,1
+2026-12-18T01:20:49.733808+00:00,50943225,35,macOS securityd hands the System keychain master key to any process,16,4
+2026-12-18T01:20:49.733808+00:00,50938459,36,WebKit Features for Safari 27.3,87,60
+2026-12-18T01:20:49.733808+00:00,50941287,37,Show HN: Whiteboard (YC W26) – code review for the 10k-line PR,29,12
+2026-12-18T01:20:49.733808+00:00,50924202,38,The end of Anna's Archive,3857,1076
+2026-12-18T01:20:49.733808+00:00,50945047,39,MLIR Visualization Tool,4,1
+2026-12-18T01:20:49.733808+00:00,50877720,40,2027 is prime year,322,86
+2026-12-18T01:20:49.733808+00:00,50939678,41,Ask HN: How should I securely shred documents now?,32,89
+2026-12-18T01:20:49.733808+00:00,50944071,42,"Show HN: Dotplane, SQL editor with built-in data analysis",6,2
+2026-12-18T01:20:49.733808+00:00,50938821,43,The Shrinking Half-Life of an Inference Advantage,50,5
+2026-12-18T01:20:49.733808+00:00,50935626,44,"If AI takes all the jobs, what will people do all day?",109,291
+2026-12-18T01:20:49.733808+00:00,50925327,45,Why is YouTube buffering on my 2 Gbps fiber?,82,29
+2026-12-18T01:20:49.733808+00:00,50931295,46,Crickets: Messages over Sound,23,2
+2026-12-18T01:20:49.733808+00:00,50938539,47,Google suspended our whole GCP project on a suspected Gemini terms violation,393,184
+2026-12-18T01:20:49.733808+00:00,50944031,48,Run Gemma 4 faster on desktop with new LiteRT accelerators,5,0
+2026-12-18T01:20:49.733808+00:00,50935726,49,Christianity as an alignment technology,104,191
+2026-12-18T01:20:49.733808+00:00,50939388,50,Technical analysis of the November 2026 security incident,161,141
