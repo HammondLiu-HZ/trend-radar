@@ -66010,3 +66010,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-18T14:55:38.438684+00:00,50941287,48,Show HN: Whiteboard (YC W26) – code review for the 10k-line PR,56,22
 2026-12-18T14:55:38.438684+00:00,50944081,49,"Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",71,26
 2026-12-18T14:55:38.438684+00:00,50951370,50,Windscribe VPN to Leave Canada over Bill C-22 Surveillance Law,4,1
+2026-12-18T19:38:53.423390+00:00,50955002,1,Anna's Archive Torrent Swarm Triage,334,126
+2026-12-18T19:38:53.423390+00:00,50955630,2,"M 7.1 – East of Hokkaido, Japan",64,10
+2026-12-18T19:38:53.423390+00:00,50953208,3,GPT‑Live‑1.2 with full-duplex video,284,112
+2026-12-18T19:38:53.423390+00:00,50951711,4,Contabo got pwned. How bad is it? They'd like to know too,260,58
+2026-12-18T19:38:53.423390+00:00,50953587,5,Gemini Helium,380,328
+2026-12-18T19:38:53.423390+00:00,50956133,6,Personal data of 600k Belgians stolen in cyberattack on tax authority,12,0
+2026-12-18T19:38:53.423390+00:00,50953345,7,Anthropic's Rattle Language,352,256
+2026-12-18T19:38:53.423390+00:00,50952346,8,Run Gemma 4 faster on desktop with new LiteRT accelerators,90,25
+2026-12-18T19:38:53.423390+00:00,50954980,9,Swarmholler: Search Anna's Archive and other book and paper catalogs offline,21,0
+2026-12-18T19:38:53.423390+00:00,50951802,10,The Future of Libjpeg-Turbo,149,65
+2026-12-18T19:38:53.423390+00:00,50955223,11,British tax agency was hacked and never told 8.5M people their data was stolen,78,11
+2026-12-18T19:38:53.423390+00:00,50947153,12,The Hacker News community in your city,761,260
+2026-12-18T19:38:53.423390+00:00,50947421,13,"NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",592,156
+2026-12-18T19:38:53.423390+00:00,50948647,14,"Lies, Damned Lies, and AI Benchmarks",396,153
+2026-12-18T19:38:53.423390+00:00,50951237,15,Long Live Anna's Archive,968,260
+2026-12-18T19:38:53.423390+00:00,50950472,16,Ask HN: Should HN have its own /meet page?,242,121
+2026-12-18T19:38:53.423390+00:00,50951473,17,Using Apple's foundation models in Wolfram Language sessions,67,17
+2026-12-18T19:38:53.423390+00:00,50950000,18,IP address retention by ISPs approved in Germany,402,318
+2026-12-18T19:38:53.423390+00:00,50942995,19,Trees Before Trees: A Natural History of Billions of Years of Plant Evolution,60,13
+2026-12-18T19:38:53.423390+00:00,50955160,20,Major US retailers pull AI chatbot toys after troubling consumer tests,34,10
+2026-12-18T19:38:53.423390+00:00,50931799,22,"Gmail ""Send as"" for third-party accounts is staying",463,185
+2026-12-18T19:38:53.423390+00:00,50947359,23,Open-source ~30 MB Go alternative to OpenAI Skydive,245,113
+2026-12-18T19:38:53.423390+00:00,50955266,24,DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate,20,1
+2026-12-18T19:38:53.423390+00:00,50946561,25,My first hardware project in Shenzhen,274,117
+2026-12-18T19:38:53.423390+00:00,50954298,26,An attack with explosive drones in Colombia on Tuesday left more than 50 injured,73,91
+2026-12-18T19:38:53.423390+00:00,50936608,27,Surprise find of pristine galaxy promises insights into first star formation,40,4
+2026-12-18T19:38:53.423390+00:00,50942394,28,Keycloak authentication bypass/account takeover vulnerability,454,144
+2026-12-18T19:38:53.423390+00:00,50953462,29,Gemini Helium,69,11
+2026-12-18T19:38:53.423390+00:00,50954030,30,Ask HN: What is the point of LICENCE in AI age?,75,103
+2026-12-18T19:38:53.423390+00:00,50942178,31,"Magnolia, a free post-quantum CA operated in Europe",497,73
+2026-12-18T19:38:53.423390+00:00,50940325,32,Mistral 5 Nano and Flash,1620,379
+2026-12-18T19:38:53.423390+00:00,50939439,33,"1Password autofill leaked name, email and partial card numbers",557,272
+2026-12-18T19:38:53.423390+00:00,50953837,34,Academic Conferences Are Overloaded. Peer Review Is Broken,12,9
+2026-12-18T19:38:53.423390+00:00,50946331,35,Formally Verifying Signal's Security at the Machine-Code Level,186,54
+2026-12-18T19:38:53.423390+00:00,50925154,36,Own Your Phone,1935,544
+2026-12-18T19:38:53.423390+00:00,50936183,37,Bill C-22's passage is a generational mistake,1611,460
+2026-12-18T19:38:53.423390+00:00,50946994,38,Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999,131,53
+2026-12-18T19:38:53.423390+00:00,50924121,39,Internet Friends,3200,670
+2026-12-18T19:38:53.423390+00:00,50944080,40,Pangram Bounty Claimed,301,243
+2026-12-18T19:38:53.423390+00:00,50938868,41,Claude Conjectures,659,391
+2026-12-18T19:38:53.423390+00:00,50934614,42,UK House of Lords to be scrapped in Burnham's 10-year plan,446,520
+2026-12-18T19:38:53.423390+00:00,50954339,43,Formally Verified TypeScript,4,1
+2026-12-18T19:38:53.423390+00:00,50936177,44,Ask HN: Google disabled my company's billing mail out of the blue,753,314
+2026-12-18T19:38:53.423390+00:00,50926093,45,Evolving a Coding Font for Astigmatism,278,75
+2026-12-18T19:38:53.423390+00:00,50924202,46,The end of Anna's Archive,3964,1107
+2026-12-18T19:38:53.423390+00:00,50948678,47,Show HN: Fredrin.com – The Multiplayer Software Factory,40,34
+2026-12-18T19:38:53.423390+00:00,50945268,48,Π1: Expanding the Horizon of Physical Autonomy,151,63
+2026-12-18T19:38:53.423390+00:00,50935913,49,BX3D Engine for NES,221,41
+2026-12-18T19:38:53.423390+00:00,50928360,50,Google Search now forcing login after 30 results,552,310
