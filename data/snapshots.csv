@@ -66206,3 +66206,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-19T10:36:15.449824+00:00,50947153,48,The Hacker News community in your city,842,288
 2026-12-19T10:36:15.449824+00:00,50958793,49,LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels,27,3
 2026-12-19T10:36:15.449824+00:00,50942995,50,Trees Before Trees: A Natural History of Billions of Years of Plant Evolution,92,16
+2026-12-19T15:46:52.596627+00:00,50964784,1,The Wastefulness of Tech,199,109
+2026-12-19T15:46:52.596627+00:00,50928555,2,UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975,73,17
+2026-12-19T15:46:52.596627+00:00,50965083,3,Anthropic is becoming one of the greatest threats to scientific freedom,201,63
+2026-12-19T15:46:52.596627+00:00,50962809,4,"Wix refunded my com domain transfer, locked my account, and now claims ownership",649,199
+2026-12-19T15:46:52.596627+00:00,50952429,5,Lisperati 1000 DIY handheld computer,21,3
+2026-12-19T15:46:52.596627+00:00,50955002,6,Anna's Archive Torrent Swarm Triage,1340,350
+2026-12-19T15:46:52.596627+00:00,50920154,7,What Happened to 3dfx,110,68
+2026-12-19T15:46:52.596627+00:00,50964854,8,Former employees say OpenAI and Anthropic prioritized winning over safety,85,67
+2026-12-19T15:46:52.596627+00:00,50957517,9,Muse Glimmer 1.5,658,192
+2026-12-19T15:46:52.596627+00:00,50960211,10,Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook,343,213
+2026-12-19T15:46:52.596627+00:00,50919853,11,The Missing IBM Slides,148,13
+2026-12-19T15:46:52.596627+00:00,50961089,12,Gitlab.com now supports post-quantum SSH keys,207,35
+2026-12-19T15:46:52.596627+00:00,50923654,13,Is This a Pigeon? (×300),25,3
+2026-12-19T15:46:52.596627+00:00,50957790,14,GTA VI Now Playable at 30 FPS on Linux,603,536
+2026-12-19T15:46:52.596627+00:00,50953587,15,Gemini Helium,767,621
+2026-12-19T15:46:52.596627+00:00,50915267,16,PureDarwin 2026.12: A Fresh Start,78,12
+2026-12-19T15:46:52.596627+00:00,50957204,17,Redis confirms GitHub breach: Hijacked accounts hit signing key,326,126
+2026-12-19T15:46:52.596627+00:00,50953345,18,Anthropic's Rattle Language,740,410
+2026-12-19T15:46:52.596627+00:00,50956530,19,Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B),370,108
+2026-12-19T15:46:52.596627+00:00,50957123,20,New versions of CockroachDB are going to be closed source,413,246
+2026-12-19T15:46:52.596627+00:00,50931450,21,The Interactive Guide to Unicycling,26,6
+2026-12-19T15:46:52.596627+00:00,50960937,22,Ask HN: How can one help improve open models?,342,120
+2026-12-19T15:46:52.596627+00:00,50956647,23,Bongo Cat,356,68
+2026-12-19T15:46:52.596627+00:00,50954980,24,Swarmholler: Search Anna's Archive and other book and paper catalogs offline,328,27
+2026-12-19T15:46:52.596627+00:00,50965782,25,1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach,11,2
+2026-12-19T15:46:52.596627+00:00,50912203,26,Big Boy's eReader on an ESP32,17,17
+2026-12-19T15:46:52.596627+00:00,50958822,27,Three bugs in Anthropic's verified Rattle parser,526,137
+2026-12-19T15:46:52.596627+00:00,50960304,28,Expanding our safeguards on AI research,624,656
+2026-12-19T15:46:52.596627+00:00,50914222,29,1970s Houseplants,106,49
+2026-12-19T15:46:52.596627+00:00,50953208,30,GPT‑Live‑1.2 with full-duplex video,461,204
+2026-12-19T15:46:52.596627+00:00,50924597,31,Making Firecracker Deterministic,82,9
+2026-12-19T15:46:52.596627+00:00,50961743,32,“Reject all” didn’t stop tracking on popular websites where the click worked,338,172
+2026-12-19T15:46:52.596627+00:00,50924182,33,The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck,50,44
+2026-12-19T15:46:52.596627+00:00,50952346,34,Run Gemma 4 faster on desktop with new LiteRT accelerators,222,46
+2026-12-19T15:46:52.596627+00:00,50951802,35,The Future of Libjpeg-Turbo,325,138
+2026-12-19T15:46:52.596627+00:00,50915620,36,Ultrasonic Investigations in Shopping Centres (2024),101,25
+2026-12-19T15:46:52.596627+00:00,50964485,37,Pwning the Wii: Contentbomb,8,1
+2026-12-19T15:46:52.596627+00:00,50964415,38,"Claude Conjectures copies unpublished results, and presents them as its own",26,1
+2026-12-19T15:46:52.596627+00:00,50958326,39,Next-token prediction in 0.76 milliseconds on a single CPU core,100,10
+2026-12-19T15:46:52.596627+00:00,50964081,40,RFC1855,4,0
+2026-12-19T15:46:52.596627+00:00,50925154,41,Own Your Phone,1990,550
+2026-12-19T15:46:52.596627+00:00,50953837,42,Academic Conferences Are Overloaded. Peer Review Is Broken,150,109
+2026-12-19T15:46:52.596627+00:00,50964502,43,Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality,22,1
+2026-12-19T15:46:52.596627+00:00,50924121,44,Internet Friends,3300,688
+2026-12-19T15:46:52.596627+00:00,50910889,45,Computing an inverse modulo a power of two,64,18
+2026-12-19T15:46:52.596627+00:00,50955223,46,British tax agency was hacked and never told 8.5M people their data was stolen,490,94
+2026-12-19T15:46:52.596627+00:00,50962124,47,Discord: Enabling Project Phoenix,28,26
+2026-12-19T15:46:52.596627+00:00,50946561,48,My first hardware project in Shenzhen,355,146
+2026-12-19T15:46:52.596627+00:00,50940325,49,Mistral 5 Nano and Flash,1665,392
