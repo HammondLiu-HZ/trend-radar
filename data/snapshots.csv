@@ -66605,3 +66605,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-20T23:19:22.177667+00:00,50974465,48,Can Archives Remain Open in the Age of AI?,65,24
 2026-12-20T23:19:22.177667+00:00,50972864,49,"Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",148,49
 2026-12-20T23:19:22.177667+00:00,50945868,50,FLAME: Modified LAME MP3 encoder,245,113
+2026-12-21T05:10:31.245853+00:00,50983207,1,"Goodbye, Anthropic",754,344
+2026-12-21T05:10:31.245853+00:00,50983657,2,"Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",371,108
+2026-12-21T05:10:31.245853+00:00,50984235,3,EY study: 58% employees say checking the output of AI agents takes more effort,127,59
+2026-12-21T05:10:31.245853+00:00,50984976,4,Multiple Bangladeshi banks suspend digital services to address cyberattack risks,45,38
+2026-12-21T05:10:31.245853+00:00,50980867,5,I got a live feed of everyone's Gemini chat titles,586,172
+2026-12-21T05:10:31.245853+00:00,50983461,6,"Japan's smartphone act at one year: app fees fall, 4% switched browser or search",106,39
+2026-12-21T05:10:31.245853+00:00,50984048,7,Anthropic to block Claude from being used to pretrain new AI models,259,52
+2026-12-21T05:10:31.245853+00:00,50977627,8,Ask HN: What are your predictions for 2027?,446,1018
+2026-12-21T05:10:31.245853+00:00,50952276,9,Mistral 5 Architecture Notes,390,49
+2026-12-21T05:10:31.245853+00:00,50983734,10,Anthropic's developer backlash has officially broken a GitHub record,339,172
+2026-12-21T05:10:31.245853+00:00,50984568,11,MIT IAP 2027,18,3
+2026-12-21T05:10:31.245853+00:00,50951571,12,The rise and fall of hallucinated citations,25,0
+2026-12-21T05:10:31.245853+00:00,50982646,13,Mixture-of-Loops Transformer,70,2
+2026-12-21T05:10:31.245853+00:00,50950956,14,It took me 13 years to build a successor to Excel VBA,31,7
+2026-12-21T05:10:31.245853+00:00,50984921,15,Anthropic designed Rattle to prevent ML research,113,40
+2026-12-21T05:10:31.245853+00:00,50935846,16,The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer,167,65
+2026-12-21T05:10:31.245853+00:00,50979750,17,A 17 year old macOS bug,183,21
+2026-12-21T05:10:31.245853+00:00,50982994,18,Hacks went exponential in 2026 – CVEs hit a 32x pace,154,88
+2026-12-21T05:10:31.245853+00:00,50983558,19,Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll),70,19
+2026-12-21T05:10:31.245853+00:00,50981562,20,Iskierka – programming language for synthetic data generation,63,4
+2026-12-21T05:10:31.245853+00:00,50984133,21,OpenAI halts AI experiment after agents begin pursuing own goals,115,66
+2026-12-21T05:10:31.245853+00:00,50949073,22,Speculative Design in Unreasonable Times,5,1
+2026-12-21T05:10:31.245853+00:00,50945257,23,We Still Need to Memorise,322,117
+2026-12-21T05:10:31.245853+00:00,50976255,24,Block Anthropic traffic from your websites,1479,613
+2026-12-21T05:10:31.245853+00:00,50975293,25,40C3 – Schedule Calendar,235,44
+2026-12-21T05:10:31.245853+00:00,50979374,26,Lode Runner 2099 (now with online vs/coop play),85,32
+2026-12-21T05:10:31.245853+00:00,50979538,27,"Luxir: Open-source, Full-text, vector and faceted search with analytics engine",132,20
+2026-12-21T05:10:31.245853+00:00,50937697,28,Rome: Rise and Fall – A new C64 strategy game,199,68
+2026-12-21T05:10:31.245853+00:00,50979897,29,3FS: High Performance Distributed Filesystem,275,58
+2026-12-21T05:10:31.245853+00:00,50948672,30,Pattern Matching for C++29,26,14
+2026-12-21T05:10:31.245853+00:00,50939404,31,Show HN: Tiny Camera with Lidar and SLAM for drones and robots,218,68
+2026-12-21T05:10:31.245853+00:00,50951409,32,What Cosmic Ray Damage Does to Cameras in Space,47,17
+2026-12-21T05:10:31.245853+00:00,50965179,33,Flipping 450 pixels with 9 solenoids and precision timing [video],128,17
+2026-12-21T05:10:31.245853+00:00,50975131,34,Show HN: A web browser for going down rabbit holes,451,195
+2026-12-21T05:10:31.245853+00:00,50975635,35,Cloudflare blocks users who try to avoid being fingerprinted,706,354
+2026-12-21T05:10:31.245853+00:00,50911125,36,Leo I and Univac I: The Race to Build the First Business Computer,28,3
+2026-12-21T05:10:31.245853+00:00,50978800,37,Eating blueberries increases blood flow to brain regions linked to cognition,240,78
+2026-12-21T05:10:31.245853+00:00,50977830,38,The free-energy principle: a unified brain theory? (2010) [pdf],96,54
+2026-12-21T05:10:31.245853+00:00,50950128,39,Great Stalacpipe Organ,104,24
+2026-12-21T05:10:31.245853+00:00,50984249,40,"Yubikey-Agent, Now with Post-Quantum SSH Keys",6,0
+2026-12-21T05:10:31.245853+00:00,50985347,41,"EV sales surging in Canada, up ~50% through Q3",9,2
+2026-12-21T05:10:31.245853+00:00,50934922,42,Battle of Kadesh,81,113
+2026-12-21T05:10:31.245853+00:00,50974454,43,TypeScript's new Content Mapper API is a big deal,555,142
+2026-12-21T05:10:31.245853+00:00,50985313,44,The downfall of Anna's Archive is fishy [video],16,1
+2026-12-21T05:10:31.245853+00:00,50940676,45,What if the genie helped us experience beauty in code?,65,20
+2026-12-21T05:10:31.245853+00:00,50981693,46,An Unneccessary Number of Alphas,22,2
+2026-12-21T05:10:31.245853+00:00,50984227,47,Israel: Eisenkot 'won't surrender' after violent far-right protests,13,6
+2026-12-21T05:10:31.245853+00:00,50972208,48,The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q,379,287
+2026-12-21T05:10:31.245853+00:00,50952125,49,Show HN: Which way should your coffee lid hole point?,60,44
+2026-12-21T05:10:31.245853+00:00,50977135,50,Ask HN: Future of AI?,167,368
