@@ -66755,3 +66755,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-21T22:28:31.598221+00:00,50997884,48,"If I could enlist in a war against AI, I would, in a heartbeat",6,4
 2026-12-21T22:28:31.598221+00:00,50965336,49,Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery,57,21
 2026-12-21T22:28:31.598221+00:00,50998239,50,The Altruists Should Have Been Called the Maltruists,6,2
+2026-12-22T03:46:12.333367+00:00,50999227,1,Opus 5.6 can't write a tokenizer,1096,339
+2026-12-22T03:46:12.333367+00:00,51000756,2,Kimi K3.2 Flash,195,59
+2026-12-22T03:46:12.333367+00:00,51000839,3,DeepSeek prices may be causing Anthropic to influence government regulations,120,53
+2026-12-22T03:46:12.333367+00:00,50995718,4,Opus 5.6 and Sonnet 5.6,1042,1201
+2026-12-22T03:46:12.333367+00:00,50997088,5,"Don't cancel your subscriptions, open-source your traces",738,157
+2026-12-22T03:46:12.333367+00:00,50999634,6,"Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",160,36
+2026-12-22T03:46:12.333367+00:00,50996047,7,Upload your agent logs to accelerate open-source LLM research,524,67
+2026-12-22T03:46:12.333367+00:00,50999318,8,Apple Container (2025),145,23
+2026-12-22T03:46:12.333367+00:00,50993391,9,Pi Roam,733,211
+2026-12-22T03:46:12.333367+00:00,51000025,10,"Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",51,15
+2026-12-22T03:46:12.333367+00:00,50987780,11,Show HN: Free EU stock prices API thanks to EU reg. MiFID II,24,0
+2026-12-22T03:46:12.333367+00:00,50994007,12,Google Antigravity on Android and iOS,400,142
+2026-12-22T03:46:12.333367+00:00,50982424,13,"slean: A faster, drop-in Lean 4 toolchain that just works",14,3
+2026-12-22T03:46:12.333367+00:00,50960488,14,Vending-Bench 3,104,39
+2026-12-22T03:46:12.333367+00:00,50997263,15,macOS Golden Gate 27.3.1 Released,122,73
+2026-12-22T03:46:12.333367+00:00,50999499,16,Opus 5.6 blocks any research in number theory and algebraic geometry,208,56
+2026-12-22T03:46:12.333367+00:00,50990681,17,OpenAI Voyager,568,400
+2026-12-22T03:46:12.333367+00:00,50995231,18,Nvidia and SpaceXSI Join the Frontier Model Forum,136,83
+2026-12-22T03:46:12.333367+00:00,50992330,19,4k malicious agent skills on skills.sh deliver a Windows infostealer,284,87
+2026-12-22T03:46:12.333367+00:00,50919057,20,A cheating scandal at the world stone skimming championship,53,11
+2026-12-22T03:46:12.333367+00:00,50990663,21,GPT‑Ada helps physicists make progress on decades-old problems,346,163
+2026-12-22T03:46:12.333367+00:00,50994523,22,Git 2.98,140,45
+2026-12-22T03:46:12.333367+00:00,50998800,23,IACR Board Statement on AI and the Future of Open Cryptographic Research,53,11
+2026-12-22T03:46:12.333367+00:00,50997015,24,GNM – Google's new open-source 3D digital human head engine,80,13
+2026-12-22T03:46:12.333367+00:00,50989948,25,"Brain adapts to robotic 'Third Thumb' almost instantly, study finds",336,131
+2026-12-22T03:46:12.333367+00:00,50994499,26,Lost John le Carré novella featuring George Smiley discovered in Oxford,115,45
+2026-12-22T03:46:12.333367+00:00,51000903,27,Anthropic and Opus 5.6 safeguards block researching your own family tree,15,1
+2026-12-22T03:46:12.333367+00:00,50991037,28,Darktable 5.8,280,70
+2026-12-22T03:46:12.333367+00:00,50976743,29,How it works: time-based garbage collection triggering,14,0
+2026-12-22T03:46:12.333367+00:00,50998337,30,The unreasonable effectiveness of affine transformations,61,11
+2026-12-22T03:46:12.333367+00:00,50988234,31,Working on Servo and improving the web platform for everyone,425,136
+2026-12-22T03:46:12.333367+00:00,50991112,32,A protein-folding expert would like a word with mathematicians,218,141
+2026-12-22T03:46:12.333367+00:00,51000559,33,Bike Around NYC,14,7
+2026-12-22T03:46:12.333367+00:00,50981290,34,How the carrier snail carefully dresses itself,24,2
+2026-12-22T03:46:12.333367+00:00,50998128,35,Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known,187,68
+2026-12-22T03:46:12.333367+00:00,50997451,36,Starship Flight 16,236,100
+2026-12-22T03:46:12.333367+00:00,50979487,37,Reference and emulation material about Bull GAMMA 60 second generation computer,13,0
+2026-12-22T03:46:12.333367+00:00,50989626,38,I am not afraid for the future of mathematics,226,157
+2026-12-22T03:46:12.333367+00:00,51000342,39,"With models later than Claude 5.5, structured outputs might never match schema",16,4
+2026-12-22T03:46:12.333367+00:00,50993159,40,Japan favoured by AI models when tested on open-ended cultural questions,79,107
+2026-12-22T03:46:12.333367+00:00,50983680,41,Show HN: I built an HTML tool that decodes HN comment history,30,27
+2026-12-22T03:46:12.333367+00:00,50952351,42,Formal Methods Theater,368,159
+2026-12-22T03:46:12.333367+00:00,50969929,43,Old Intel Datasheets Are a Mess,30,0
+2026-12-22T03:46:12.333367+00:00,50959836,44,A shallow dive into formal verification,81,10
+2026-12-22T03:46:12.333367+00:00,50962091,45,The Secret Pipe Saving Europe's Most Fairytale Lake,66,11
+2026-12-22T03:46:12.333367+00:00,50997270,46,Portugal's largest bank shuts website and app after cyberattack,204,102
+2026-12-22T03:46:12.333367+00:00,50972899,47,Computing matmul with exponent 9/4,40,7
+2026-12-22T03:46:12.333367+00:00,50997945,48,"Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",57,6
+2026-12-22T03:46:12.333367+00:00,51000529,49,American workers' share of domestic income has fallen to 49.6%,22,28
+2026-12-22T03:46:12.333367+00:00,50999149,50,An Update from the GameMaker Team,51,44
