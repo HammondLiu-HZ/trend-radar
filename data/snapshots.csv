@@ -66855,3 +66855,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-22T11:17:41.151035+00:00,51003559,48,"Show HN: Hyvector – a modern SVG editor, released at the worst possible time",16,4
 2026-12-22T11:17:41.151035+00:00,50997451,49,Starship Flight 16,253,119
 2026-12-22T11:17:41.151035+00:00,50990681,50,OpenAI Voyager,625,412
+2026-12-22T19:05:39.798998+00:00,51008586,1,Mistral Discovery: Frontier AI in the hands of scientists,720,139
+2026-12-22T19:05:39.798998+00:00,51010508,2,"Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",145,57
+2026-12-22T19:05:39.798998+00:00,51010736,3,"Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",46,10
+2026-12-22T19:05:39.798998+00:00,51006911,4,Endometriosis: A cancer-like phenomenon,380,106
+2026-12-22T19:05:39.798998+00:00,51002442,5,Claude won't finish an XSS audit on my own website without “Defense Access”,1535,462
+2026-12-22T19:05:39.798998+00:00,51010756,6,Ask HN: Are you going to stop using Claude at work?,72,33
+2026-12-22T19:05:39.798998+00:00,51005157,7,Bosch launches official heat pump APIs for local and remote access,366,194
+2026-12-22T19:05:39.798998+00:00,51009951,8,Claude Opus 5.6 requires data retention by default,377,193
+2026-12-22T19:05:39.798998+00:00,51006486,9,Linux on Apple Silicon M1-M6,547,420
+2026-12-22T19:05:39.798998+00:00,50975459,10,Ruby 4.1 is the most memory efficient version of Ruby,137,70
+2026-12-22T19:05:39.798998+00:00,51009503,11,You probably want to train your own decision model,37,3
+2026-12-22T19:05:39.798998+00:00,51009012,12,W3C Security incident of 19–20 December 2026,52,9
+2026-12-22T19:05:39.798998+00:00,51006467,13,OpenWrt 25.12.7 fixes critical vulnerability,121,56
+2026-12-22T19:05:39.798998+00:00,51010129,14,Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown,19,2
+2026-12-22T19:05:39.798998+00:00,51008514,15,Show HN: Native macOS Immich App,54,20
+2026-12-22T19:05:39.798998+00:00,51002896,16,Ask HN: Where did you move to from Claude Code,1024,443
+2026-12-22T19:05:39.798998+00:00,50991524,17,Quantifier Elimination,56,9
+2026-12-22T19:05:39.798998+00:00,50978369,18,"Typeface choice affects how quickly, accurately drivers read in-car screens",18,13
+2026-12-22T19:05:39.798998+00:00,50988579,19,Simulated Violin,194,44
+2026-12-22T19:05:39.798998+00:00,50999227,20,“I can't give you that tokenizer”,2755,744
+2026-12-22T19:05:39.798998+00:00,51002321,21,A simple shot shows promise to reverse osteoarthritis within weeks,256,61
+2026-12-22T19:05:39.798998+00:00,51006898,22,Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control,46,25
+2026-12-22T19:05:39.798998+00:00,51000839,23,DeepSeek prices may be causing Anthropic to influence government regulations,1145,579
+2026-12-22T19:05:39.798998+00:00,51000903,24,Anthropic and Opus 5.6 safeguards block researching your own family tree,814,124
+2026-12-22T19:05:39.798998+00:00,51010356,25,Show HN: Walk through Apple's first office,4,0
+2026-12-22T19:05:39.798998+00:00,51004044,26,"Ask HN: Any way we could have an additional, non-AI frontpage?",1167,504
+2026-12-22T19:05:39.798998+00:00,51004507,27,A Little Gift: Inboxctl,110,50
+2026-12-22T19:05:39.798998+00:00,51001011,28,A map of almost 40k places in the US that have been renamed,90,109
+2026-12-22T19:05:39.798998+00:00,51005287,29,A Language Model Built by Hand,85,30
+2026-12-22T19:05:39.798998+00:00,50970088,30,The Sword Polisher Who Chooses Not to Finish,61,18
+2026-12-22T19:05:39.798998+00:00,50971442,31,Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager,13,0
+2026-12-22T19:05:39.798998+00:00,51002970,32,Zotero 11,179,19
+2026-12-22T19:05:39.798998+00:00,51000756,33,Kimi K3.2 Flash,871,167
+2026-12-22T19:05:39.798998+00:00,51010580,34,S&P downgrades Nvidia rating to 'AA-',18,1
+2026-12-22T19:05:39.798998+00:00,51010682,35,Germany Votes to Log Every Internet User's Connections for Three Months,18,3
+2026-12-22T19:05:39.798998+00:00,50989360,36,I'm in Love with the Logo,93,37
+2026-12-22T19:05:39.798998+00:00,51010557,37,"Anthropic is speedrunning the ""trust"" problem",8,1
+2026-12-22T19:05:39.798998+00:00,50982754,38,"26,435 numbers: how small a neural TTS can get",35,9
+2026-12-22T19:05:39.798998+00:00,51008815,39,ICE is building a surveillance system to track US drivers in real time,63,26
+2026-12-22T19:05:39.798998+00:00,50995718,40,Opus 5.6 and Sonnet 5.6,1273,1364
+2026-12-22T19:05:39.798998+00:00,51004292,41,Does Software Architecture Still Matter When AI Writes All the Code,56,71
+2026-12-22T19:05:39.798998+00:00,50999634,42,"Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",692,107
+2026-12-22T19:05:39.798998+00:00,51011383,43,Deloitte's 'Wizard of Oz' Playbook to Deploy AI in Tennessee Medicaid,4,0
+2026-12-22T19:05:39.798998+00:00,51000025,44,"Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",227,52
+2026-12-22T19:05:39.798998+00:00,51009980,45,Chinese espionage op. has compromised The Intercept's confidential tip platform,25,2
+2026-12-22T19:05:39.798998+00:00,51010546,46,"The NDAA Collapsed, and Took the Encryption-Damaging Stop CSAM Act with It",8,0
+2026-12-22T19:05:39.798998+00:00,50999318,47,Apple Container (2025),253,68
+2026-12-22T19:05:39.798998+00:00,51001491,48,"Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",129,23
+2026-12-22T19:05:39.798998+00:00,50996047,49,Upload your agent logs to accelerate open-source LLM research,918,262
+2026-12-22T19:05:39.798998+00:00,51004152,50,Astra refuses to write code,331,144
