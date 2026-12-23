@@ -67055,3 +67055,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-23T15:40:32.232796+00:00,50999095,48,Curling Particles – Procedural GPU Patterns,20,0
 2026-12-23T15:40:32.232796+00:00,51015197,49,VioletOS: Smartphone operating system built on the seL4 microkernel,161,86
 2026-12-23T15:40:32.232796+00:00,51014069,50,BOOX Picco,140,101
+2026-12-23T21:12:31.482846+00:00,51025885,1,Shellvetica,636,104
+2026-12-23T21:12:31.482846+00:00,51026332,2,Show HN: Tracking HN sentiment on AI labs and their models,214,99
+2026-12-23T21:12:31.482846+00:00,51028154,3,Reverse-engineering a tiny 1980s chip that plays Christmas tunes,44,8
+2026-12-23T21:12:31.482846+00:00,51025260,4,Beating optimized CUDA with ordinary Rust,225,92
+2026-12-23T21:12:31.482846+00:00,51028083,5,Firecracker vs. GVisor for AI Agent Sandboxes,39,12
+2026-12-23T21:12:31.482846+00:00,51022963,6,Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB,277,78
+2026-12-23T21:12:31.482846+00:00,51026488,7,What happened to SkyMall's IP addresses?,75,20
+2026-12-23T21:12:31.482846+00:00,51027707,8,"Tell HN: OpenAI is nerfing their models too, even with Daybreak",44,14
+2026-12-23T21:12:31.482846+00:00,51025904,9,Inference engineering for decision models,79,8
+2026-12-23T21:12:31.482846+00:00,51011192,10,"Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",39,10
+2026-12-23T21:12:31.482846+00:00,51027650,11,The Technobenedictine Way,18,3
+2026-12-23T21:12:31.482846+00:00,51019176,12,Moonshot Kimi 3.2 Flash,438,141
+2026-12-23T21:12:31.482846+00:00,51028620,13,Perplexity for Engineering,3,0
+2026-12-23T21:12:31.482846+00:00,51022690,14,Undocumented Hacker News Features,481,146
+2026-12-23T21:12:31.482846+00:00,51022194,15,The UK Web Archive: continuing our work behind the scenes,107,14
+2026-12-23T21:12:31.482846+00:00,51006769,16,Why Tonga Is Betting on Underwater Volcano Power,87,10
+2026-12-23T21:12:31.482846+00:00,51022222,17,Companies Race to Make Their Cochlear Implants Invisible,102,63
+2026-12-23T21:12:31.482846+00:00,51023153,18,Air Force shoots down probable drone suspected of violating Finnish airspace,241,221
+2026-12-23T21:12:31.482846+00:00,51003493,19,A vet who bought a field near Mantua and turned it into a haven for waterbirds,71,8
+2026-12-23T21:12:31.482846+00:00,51023871,20,Is technological stagnation behind construction's poor productivity?,59,98
+2026-12-23T21:12:31.482846+00:00,51019482,21,Baldur's Gate II,300,154
+2026-12-23T21:12:31.482846+00:00,51001215,22,C Appreciation: Curl,129,35
+2026-12-23T21:12:31.482846+00:00,50919927,23,Finding Shakespeare in a Haystack,64,3
+2026-12-23T21:12:31.482846+00:00,50992215,24,How New York City Was Mapped by Air in 1924,37,1
+2026-12-23T21:12:31.482846+00:00,51027798,25,Is the booming of 2nd hand GPU market a sign that AI demand is stalling?,52,66
+2026-12-23T21:12:31.482846+00:00,51002242,26,Rust Tokio Mutex vs. Std Mutex,89,16
+2026-12-23T21:12:31.482846+00:00,51002059,27,Learn You Galois Fields for Great Good,145,13
+2026-12-23T21:12:31.482846+00:00,51019777,28,Microsoft's 1.4B Buildings,199,34
+2026-12-23T21:12:31.482846+00:00,51023585,29,Calgary Compression Challenge,50,6
+2026-12-23T21:12:31.482846+00:00,51021542,30,Ask HN: What is your experience with DeepSeek harness?,179,113
+2026-12-23T21:12:31.482846+00:00,51028704,31,Ask HN: Books where one page holds what took you years to learn?,5,0
+2026-12-23T21:12:31.482846+00:00,51025439,32,OSS Scanner: Early results and updates,43,25
+2026-12-23T21:12:31.482846+00:00,51022771,33,Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js,42,25
+2026-12-23T21:12:31.482846+00:00,51009572,34,Show HN: Counting tree rotations without rotating the tree,42,2
+2026-12-23T21:12:31.482846+00:00,51028286,35,Starshield and Starlink in Ukraine,15,5
+2026-12-23T21:12:31.482846+00:00,51012156,36,Starship Caught,1660,974
+2026-12-23T21:12:31.482846+00:00,51019266,37,Independent Assessment of Anthropic’s Agent Control and Monitoring Systems,189,148
+2026-12-23T21:12:31.482846+00:00,51020661,38,The Langlands Lab,155,66
+2026-12-23T21:12:31.482846+00:00,51022452,39,Making sense of Anthropic's crypto dump,105,25
+2026-12-23T21:12:31.482846+00:00,51008888,40,Tell HN: Upvote interesting stories on /newest,1000,113
+2026-12-23T21:12:31.482846+00:00,51023360,41,Anthropic removed criticism of the company from Claude's pretraining data [pdf],35,3
+2026-12-23T21:12:31.482846+00:00,51008586,42,Mistral Discovery: Frontier AI in the hands of scientists,1558,326
+2026-12-23T21:12:31.482846+00:00,51019417,43,Using GitHub from IPv6-only hosts,164,85
+2026-12-23T21:12:31.482846+00:00,50990518,44,"Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",67,4
+2026-12-23T21:12:31.482846+00:00,51028795,45,"Anthropic's ""shadow company"" of AI agents",8,0
+2026-12-23T21:12:31.482846+00:00,51026753,46,No human or AI has collected our security bounty yet,57,34
+2026-12-23T21:12:31.482846+00:00,51019239,47,Targeted model compression leads to compute multipliers,119,26
+2026-12-23T21:12:31.482846+00:00,51027263,48,Gorilla Arm Syndrome (2022),3,0
+2026-12-23T21:12:31.482846+00:00,51022760,49,The great AI freakout is coming,151,262
+2026-12-23T21:12:31.482846+00:00,51016173,50,A woman who mapped the moon,169,12
