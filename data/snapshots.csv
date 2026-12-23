@@ -67005,3 +67005,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-23T07:01:10.672974+00:00,51018861,48,The Prompt Parent Paradox,5,0
 2026-12-23T07:01:10.672974+00:00,51009503,49,You probably want to train your own decision model,174,41
 2026-12-23T07:01:10.672974+00:00,51002402,50,"Melbourne, One Tram Stop at a Time",64,9
+2026-12-23T15:40:32.232796+00:00,51022690,1,Undocumented Hacker News Features,251,73
+2026-12-23T15:40:32.232796+00:00,51022963,2,Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB,90,14
+2026-12-23T15:40:32.232796+00:00,51019938,3,Tell HN: Claude Is Stopping My Everything,1065,418
+2026-12-23T15:40:32.232796+00:00,51023871,4,Is Technological Stagnation Behind Construction's Poor Productivity?,27,27
+2026-12-23T15:40:32.232796+00:00,51023701,5,GLM-5.4 Weights Released,96,16
+2026-12-23T15:40:32.232796+00:00,51022194,6,The UK Web Archive: continuing our work behind the scenes,49,2
+2026-12-23T15:40:32.232796+00:00,51019176,7,Moonshot Kimi 3.2 Flash,318,99
+2026-12-23T15:40:32.232796+00:00,51022222,8,Companies Race to Make Their Cochlear Implants Invisible,41,20
+2026-12-23T15:40:32.232796+00:00,51022703,9,Claude 5.6 kills guaranteed JSON outputs and bills you when it fails,152,54
+2026-12-23T15:40:32.232796+00:00,51020354,10,"Ask HN: Will ""AI Safety and Guardrails"" ultimately lead us to a dystopia?",326,230
+2026-12-23T15:40:32.232796+00:00,51023248,11,What Claude 3D Builds produces,18,12
+2026-12-23T15:40:32.232796+00:00,51022452,12,Making sense of Anthropic's crypto dump,53,13
+2026-12-23T15:40:32.232796+00:00,51018472,13,UTM 5 brings snapshots and disposable VMs to Apple Virtualization,293,31
+2026-12-23T15:40:32.232796+00:00,51023937,14,Digikey Dynamic Pricing,27,6
+2026-12-23T15:40:32.232796+00:00,51021542,15,Ask HN: What is your experience with DeepSeek harness?,96,76
+2026-12-23T15:40:32.232796+00:00,51019482,16,Baldur's Gate II,212,86
+2026-12-23T15:40:32.232796+00:00,51001215,17,C Appreciation: Curl,41,2
+2026-12-23T15:40:32.232796+00:00,51023585,18,Calgary Compression Challenge,10,0
+2026-12-23T15:40:32.232796+00:00,51019777,19,Microsoft's 1.4B Buildings,144,25
+2026-12-23T15:40:32.232796+00:00,51002059,20,Learn You Galois Fields for Great Good,73,1
+2026-12-23T15:40:32.232796+00:00,51022771,21,Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js,16,5
+2026-12-23T15:40:32.232796+00:00,51020661,22,The PhD System in Mathematics,110,51
+2026-12-23T15:40:32.232796+00:00,51021826,23,Show HN: Cubicles,34,18
+2026-12-23T15:40:32.232796+00:00,51016411,24,Cloudflare's Responsible AI page stops saying they don't train LLMs on your data,697,80
+2026-12-23T15:40:32.232796+00:00,51019417,25,Using GitHub from IPv6-only hosts,131,59
+2026-12-23T15:40:32.232796+00:00,50990518,26,"Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",52,3
+2026-12-23T15:40:32.232796+00:00,51021098,27,How the Clipboard Works (2022),54,9
+2026-12-23T15:40:32.232796+00:00,51012156,28,Starship Caught,1606,879
+2026-12-23T15:40:32.232796+00:00,51019239,29,Targeted model compression leads to compute multipliers,95,20
+2026-12-23T15:40:32.232796+00:00,51021960,30,Building a Flying Whale,20,7
+2026-12-23T15:40:32.232796+00:00,51023153,31,Air Force shoots down probable drone suspected of violating Finnish airspace,8,3
+2026-12-23T15:40:32.232796+00:00,51004801,32,WebAssembly components define a canonical ABI for cross-language values,87,15
+2026-12-23T15:40:32.232796+00:00,51008888,33,Tell HN: Upvote interesting stories on /newest,964,110
+2026-12-23T15:40:32.232796+00:00,51008513,34,Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth,65,16
+2026-12-23T15:40:32.232796+00:00,51008586,35,Mistral Discovery: Frontier AI in the hands of scientists,1538,315
+2026-12-23T15:40:32.232796+00:00,51007158,36,Show HN: A benchmark for Libc string/memory functions,40,3
+2026-12-23T15:40:32.232796+00:00,51013015,37,The Blood programming language,559,289
+2026-12-23T15:40:32.232796+00:00,51015581,38,Anatomy of a Shakespeare Discovery,4,0
+2026-12-23T15:40:32.232796+00:00,51016173,39,A woman who mapped the moon,156,11
+2026-12-23T15:40:32.232796+00:00,51021058,40,Nobody should pay for cybersecurity models from frontier labs,19,3
+2026-12-23T15:40:32.232796+00:00,51017091,41,Clint Eastwood has died,834,193
+2026-12-23T15:40:32.232796+00:00,51004233,42,Show HN: Recovering your data from an undocumented file format using only vizbin,23,3
+2026-12-23T15:40:32.232796+00:00,51017768,43,The bitter lesson is still upon us,265,157
+2026-12-23T15:40:32.232796+00:00,51019090,44,"Happy Birthday, London Underground",67,45
+2026-12-23T15:40:32.232796+00:00,51016887,45,Tiny Hat Linux – the new distro for old computers,113,54
+2026-12-23T15:40:32.232796+00:00,51022099,46,Show HN: Jade – A local-first Markdown workspace for humans and AI agents,10,0
+2026-12-23T15:40:32.232796+00:00,51016158,47,"I love you, William Morris",94,10
+2026-12-23T15:40:32.232796+00:00,50999095,48,Curling Particles – Procedural GPU Patterns,20,0
+2026-12-23T15:40:32.232796+00:00,51015197,49,VioletOS: Smartphone operating system built on the seL4 microkernel,161,86
+2026-12-23T15:40:32.232796+00:00,51014069,50,BOOX Picco,140,101
