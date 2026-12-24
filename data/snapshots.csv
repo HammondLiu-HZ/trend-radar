@@ -67155,3 +67155,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-24T02:21:45.460604+00:00,51012156,48,Starship Caught,1673,1005
 2026-12-24T02:21:45.460604+00:00,51008888,49,Tell HN: Upvote interesting stories on /newest,1009,118
 2026-12-24T02:21:45.460604+00:00,51028508,50,UK Judiciary Shares AI Prompts for Litigants in Person,22,3
+2026-12-24T10:03:10.729205+00:00,51033885,1,Neutrino-2: Frontier 26B Reasoning in 4.8 GB,305,115
+2026-12-24T10:03:10.729205+00:00,51025885,2,Shellvetica,1121,152
+2026-12-24T10:03:10.729205+00:00,51034855,3,I Won Fabraix's Playground Challenge. Then They Asked for My ID,60,9
+2026-12-24T10:03:10.729205+00:00,50999769,4,We are entering the software singularity,710,1011
+2026-12-24T10:03:10.729205+00:00,51010247,5,The PalmPilot was a software wonderland–no app store required,153,96
+2026-12-24T10:03:10.729205+00:00,51011477,6,New Inkling Interaction Model,70,9
+2026-12-24T10:03:10.729205+00:00,51030851,7,Neon vs. Opus: we measured what benchmarks can't tell you,343,118
+2026-12-24T10:03:10.729205+00:00,51034783,8,Samsung moves SmartThings API access behind paywall,17,7
+2026-12-24T10:03:10.729205+00:00,51014394,9,Ugly (But Fast) Dot Product,42,3
+2026-12-24T10:03:10.729205+00:00,51030873,10,Opus 5.6 passes Opus 5.5 as most condescending model,466,233
+2026-12-24T10:03:10.729205+00:00,51026332,11,Show HN: Tracking HN sentiment on AI labs and their models,438,198
+2026-12-24T10:03:10.729205+00:00,51016384,13,ChromaType: Syntax Highlighting Baked into the Font,60,7
+2026-12-24T10:03:10.729205+00:00,51034426,14,Derek Lowe: A Clinical Trial Nightmare,26,6
+2026-12-24T10:03:10.729205+00:00,51032133,15,A sonnet for another machine,376,377
+2026-12-24T10:03:10.729205+00:00,51029028,16,DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth,212,114
+2026-12-24T10:03:10.729205+00:00,51025260,17,Beating optimized CUDA with ordinary Rust,362,142
+2026-12-24T10:03:10.729205+00:00,51031812,18,"Warn HN: Vultr server down for 3 days, support unreachable",155,74
+2026-12-24T10:03:10.729205+00:00,51018338,19,Phantom of Heilbronn,14,2
+2026-12-24T10:03:10.729205+00:00,51028780,20,Paged Out Issue #10 [pdf],231,17
+2026-12-24T10:03:10.729205+00:00,51028871,21,"Exercise does not cause atrial fibrillation in men, new research suggests",127,44
+2026-12-24T10:03:10.729205+00:00,51007596,22,Coloring Call Stacks,40,2
+2026-12-24T10:03:10.729205+00:00,51028154,23,Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021),177,44
+2026-12-24T10:03:10.729205+00:00,51028083,24,Firecracker vs. GVisor for AI Agent Sandboxes,170,79
+2026-12-24T10:03:10.729205+00:00,51029680,25,The Tragedy of WebRTC,131,47
+2026-12-24T10:03:10.729205+00:00,51028661,26,Integer Factorization Reduces to Finding Nash Equilibrium,112,21
+2026-12-24T10:03:10.729205+00:00,51033607,27,Did OpenAI just ban Codex from composing music through code?,103,41
+2026-12-24T10:03:10.729205+00:00,51031398,28,Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes,41,7
+2026-12-24T10:03:10.729205+00:00,51019176,29,Moonshot Kimi 3.2 Flash,517,177
+2026-12-24T10:03:10.729205+00:00,51026488,30,What happened to SkyMall's IP addresses?,170,52
+2026-12-24T10:03:10.729205+00:00,51030392,31,Ono-Sendai Model 7,65,28
+2026-12-24T10:03:10.729205+00:00,51010937,32,Unflattening a singleton array to one with (2^63-1)^2 elements,29,0
+2026-12-24T10:03:10.729205+00:00,51028620,33,Perplexity for Engineering,81,37
+2026-12-24T10:03:10.729205+00:00,51019482,34,Baldur's Gate II,361,178
+2026-12-24T10:03:10.729205+00:00,51007683,35,Deterministic GPU training and inference with integers instead of floats,49,13
+2026-12-24T10:03:10.729205+00:00,51030446,36,I Stand with ASML,216,195
+2026-12-24T10:03:10.729205+00:00,51034514,37,Anthropic filed patent applications for 8 of Claude's 270 biological conjectures,19,5
+2026-12-24T10:03:10.729205+00:00,50919927,38,Finding Shakespeare in a Haystack,81,3
+2026-12-24T10:03:10.729205+00:00,51028704,39,Ask HN: Books where one page holds what took you years to learn?,306,311
+2026-12-24T10:03:10.729205+00:00,51035174,40,I'm a Junior Dev,12,8
+2026-12-24T10:03:10.729205+00:00,51030561,41,DOSember 2026: Super VGA and the Edge of Yesterday,35,3
+2026-12-24T10:03:10.729205+00:00,51027650,42,The Technobenedictine Way,100,41
+2026-12-24T10:03:10.729205+00:00,51022963,43,Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB,320,97
+2026-12-24T10:03:10.729205+00:00,51001215,44,C Appreciation: Curl,175,53
+2026-12-24T10:03:10.729205+00:00,51023871,45,Is technological stagnation behind construction's poor productivity?,109,153
+2026-12-24T10:03:10.729205+00:00,51022194,46,The UK Web Archive: continuing our work behind the scenes,131,18
+2026-12-24T10:03:10.729205+00:00,51029408,47,Ironies of Automation [pdf] (1983),77,6
+2026-12-24T10:03:10.729205+00:00,51006769,48,Why Tonga Is Betting on Underwater Volcano Power,111,18
+2026-12-24T10:03:10.729205+00:00,51023153,49,Air Force shoots down probable drone suspected of violating Finnish airspace,329,372
+2026-12-24T10:03:10.729205+00:00,51008888,50,Tell HN: Upvote interesting stories on /newest,1022,122
