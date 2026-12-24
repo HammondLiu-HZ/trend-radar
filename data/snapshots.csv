@@ -67105,3 +67105,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-23T21:12:31.482846+00:00,51027263,48,Gorilla Arm Syndrome (2022),3,0
 2026-12-23T21:12:31.482846+00:00,51022760,49,The great AI freakout is coming,151,262
 2026-12-23T21:12:31.482846+00:00,51016173,50,A woman who mapped the moon,169,12
+2026-12-24T02:21:45.460604+00:00,50999769,1,We are entering the software singularity,422,604
+2026-12-24T02:21:45.460604+00:00,51025885,2,Shellvetica,942,133
+2026-12-24T02:21:45.460604+00:00,51030873,3,Opus 5.6 passes Opus 5.5 as most condescending model,227,127
+2026-12-24T02:21:45.460604+00:00,51030446,4,I Stand with ASML,87,47
+2026-12-24T02:21:45.460604+00:00,51030851,5,Neon vs. Opus: we measured what benchmarks can't tell you,102,35
+2026-12-24T02:21:45.460604+00:00,51026332,6,Show HN: Tracking HN sentiment on AI labs and their models,352,169
+2026-12-24T02:21:45.460604+00:00,51029028,7,DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth,114,67
+2026-12-24T02:21:45.460604+00:00,51028154,8,Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021),136,34
+2026-12-24T02:21:45.460604+00:00,51028780,9,Paged Out Issue #10 [pdf],145,11
+2026-12-24T02:21:45.460604+00:00,51027707,10,"Tell HN: OpenAI is nerfing their models too, even with Daybreak",436,180
+2026-12-24T02:21:45.460604+00:00,51025260,11,Beating optimized CUDA with ordinary Rust,304,124
+2026-12-24T02:21:45.460604+00:00,51028871,12,"Exercise does not cause atrial fibrillation in men, new research suggests",72,28
+2026-12-24T02:21:45.460604+00:00,51028083,13,Firecracker vs. GVisor for AI Agent Sandboxes,115,61
+2026-12-24T02:21:45.460604+00:00,51032133,14,A Sonnet for Another Machine,5,0
+2026-12-24T02:21:45.460604+00:00,51028661,15,Integer Factorization Reduces to Finding Nash Equilibrium,69,11
+2026-12-24T02:21:45.460604+00:00,51031398,16,Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes,8,2
+2026-12-24T02:21:45.460604+00:00,51030392,17,Ono-Sendai Model 7,28,13
+2026-12-24T02:21:45.460604+00:00,51029680,18,The Tragedy of WebRTC,57,21
+2026-12-24T02:21:45.460604+00:00,51007683,19,Deterministic GPU training and inference with integers instead of floats,16,4
+2026-12-24T02:21:45.460604+00:00,51026488,20,What happened to SkyMall's IP addresses?,133,41
+2026-12-24T02:21:45.460604+00:00,51008110,21,"Where the joules go in verified code: Rattle's zlib, measured",4,0
+2026-12-24T02:21:45.460604+00:00,51028620,22,Perplexity for Engineering,50,26
+2026-12-24T02:21:45.460604+00:00,51029408,23,Ironies of Automation [pdf] (1983),47,6
+2026-12-24T02:21:45.460604+00:00,51027650,24,The Technobenedictine Way,73,25
+2026-12-24T02:21:45.460604+00:00,51019176,25,Moonshot Kimi 3.2 Flash,484,167
+2026-12-24T02:21:45.460604+00:00,51011192,26,"Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",73,24
+2026-12-24T02:21:45.460604+00:00,51022963,27,Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB,308,90
+2026-12-24T02:21:45.460604+00:00,51030561,28,DOSember 2026: Super VGA and the Edge of Yesterday,9,0
+2026-12-24T02:21:45.460604+00:00,51031812,29,"Warn HN: Vultr server down for 3 days, support unreachable",5,1
+2026-12-24T02:21:45.460604+00:00,51016656,30,OLED ink jet printing: introduction and market status (2025),15,1
+2026-12-24T02:21:45.460604+00:00,51019482,31,Baldur's Gate II,340,172
+2026-12-24T02:21:45.460604+00:00,51025904,32,Inference engineering for decision models,102,11
+2026-12-24T02:21:45.460604+00:00,51001215,33,C Appreciation: Curl,161,52
+2026-12-24T02:21:45.460604+00:00,51022194,34,The UK Web Archive: continuing our work behind the scenes,126,17
+2026-12-24T02:21:45.460604+00:00,51023871,35,Is technological stagnation behind construction's poor productivity?,96,137
+2026-12-24T02:21:45.460604+00:00,50919927,36,Finding Shakespeare in a Haystack,73,3
+2026-12-24T02:21:45.460604+00:00,51023153,37,Air Force shoots down probable drone suspected of violating Finnish airspace,310,340
+2026-12-24T02:21:45.460604+00:00,51006769,38,Why Tonga Is Betting on Underwater Volcano Power,108,17
+2026-12-24T02:21:45.460604+00:00,51022690,39,Undocumented Hacker News Features,545,161
+2026-12-24T02:21:45.460604+00:00,51028704,40,Ask HN: Books where one page holds what took you years to learn?,180,206
+2026-12-24T02:21:45.460604+00:00,51022222,41,Companies Race to Make Their Cochlear Implants Invisible,117,83
+2026-12-24T02:21:45.460604+00:00,51003493,42,A vet who bought a field near Mantua and turned it into a haven for waterbirds,84,13
+2026-12-24T02:21:45.460604+00:00,51019777,43,Microsoft's 1.4B Buildings,207,37
+2026-12-24T02:21:45.460604+00:00,51002059,44,Learn You Galois Fields for Great Good,164,18
+2026-12-24T02:21:45.460604+00:00,51031390,45,"Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",73,27
+2026-12-24T02:21:45.460604+00:00,51002242,46,Rust Tokio Mutex vs. Std Mutex,98,28
+2026-12-24T02:21:45.460604+00:00,51021542,47,Ask HN: What is your experience with DeepSeek harness?,201,120
+2026-12-24T02:21:45.460604+00:00,51012156,48,Starship Caught,1673,1005
+2026-12-24T02:21:45.460604+00:00,51008888,49,Tell HN: Upvote interesting stories on /newest,1009,118
+2026-12-24T02:21:45.460604+00:00,51028508,50,UK Judiciary Shares AI Prompts for Litigants in Person,22,3
