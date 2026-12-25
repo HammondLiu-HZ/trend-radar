@@ -67449,3 +67449,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-25T17:35:29.317747+00:00,51028540,48,Show HN: Say Sans – see how English sounds,260,137
 2026-12-25T17:35:29.317747+00:00,51035762,49,I built a live commentator for my kids' table hockey game,202,28
 2026-12-25T17:35:29.317747+00:00,51050711,50,After self-hosting my email for 23 years I have thrown in the towel (2022),11,0
+2026-12-25T22:42:31.781268+00:00,51052051,1,Freenet 1.0,499,165
+2026-12-25T22:42:31.781268+00:00,51053272,2,I Built a Ruby Compiler,61,43
+2026-12-25T22:42:31.781268+00:00,51050669,3,Inference Cooperative,243,92
+2026-12-25T22:42:31.781268+00:00,51053961,4,/visualize (open-source skill to visualize anything),51,9
+2026-12-25T22:42:31.781268+00:00,51053511,5,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",59,14
+2026-12-25T22:42:31.781268+00:00,51052363,6,Astronauts conduct Christmas Eve spacewalk to repair ISS,67,0
+2026-12-25T22:42:31.781268+00:00,51051998,7,World's largest telescope dome perform its first half-turn,34,2
+2026-12-25T22:42:31.781268+00:00,51052301,8,Challenging projects every programmer should try (2019),95,39
+2026-12-25T22:42:31.781268+00:00,51049767,9,Post-Millennium Problem 1,59,11
+2026-12-25T22:42:31.781268+00:00,51053147,10,Ask HN: What fiction books have you been reading in 2026?,35,74
+2026-12-25T22:42:31.781268+00:00,51048642,11,The Teletext Museum,30,10
+2026-12-25T22:42:31.781268+00:00,51051890,12,Show HN: Rogue – Edit open-weight language models without using a refusal vector,51,6
+2026-12-25T22:42:31.781268+00:00,51049398,13,The Grug Brained Developer (2022),538,180
+2026-12-25T22:42:31.781268+00:00,51050196,14,Found a backdoor on my NixOS laptop,470,365
+2026-12-25T22:42:31.781268+00:00,51053701,15,Recreation of the EIM-1 wedding alignment incident,16,14
+2026-12-25T22:42:31.781268+00:00,51046184,16,A proposal for a new KDE design system,55,32
+2026-12-25T22:42:31.781268+00:00,51053113,17,Hy4.1 Flash,80,9
+2026-12-25T22:42:31.781268+00:00,51052555,18,Why does England have green belts?,24,8
+2026-12-25T22:42:31.781268+00:00,51050528,19,Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?,224,157
+2026-12-25T22:42:31.781268+00:00,51051252,20,Show HN: Rejigged - New Designs from Technic sets you already own,55,14
+2026-12-25T22:42:31.781268+00:00,51051727,21,How Google builds a data center supply chain AI platform with ADK and MCP,30,1
+2026-12-25T22:42:31.781268+00:00,51047663,22,C-Portify: USB-B to USB-C conversion kit,85,15
+2026-12-25T22:42:31.781268+00:00,51052017,23,What makes a quantum programming language?,32,6
+2026-12-25T22:42:31.781268+00:00,51052794,24,Jev 1.16,112,59
+2026-12-25T22:42:31.781268+00:00,51051835,25,Leonard Bernstein – What is a Melody? [video],23,4
+2026-12-25T22:42:31.781268+00:00,51054032,26,Show HN: Zr – Ruby compiler written in Ruby,7,0
+2026-12-25T22:42:31.781268+00:00,51049698,27,"Ladybird 2026.52.0 (alpha); password manager improvements, among others",109,37
+2026-12-25T22:42:31.781268+00:00,51050983,28,Ask HN: Christmas HN Edition?,127,50
+2026-12-25T22:42:31.781268+00:00,51048204,29,"A V.92 software modem that connects to real modems, plus the BBS",26,9
+2026-12-25T22:42:31.781268+00:00,51049564,30,A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker,27,4
+2026-12-25T22:42:31.781268+00:00,51049880,31,Coinbase Hack – $80M+ Stolen,264,80
+2026-12-25T22:42:31.781268+00:00,51050386,32,Ask HN: Cyberattacks and data breaches – what do you do?,94,74
+2026-12-25T22:42:31.781268+00:00,51027595,33,Open-source AI backers are organizing for a Washington fight,1889,673
+2026-12-25T22:42:31.781268+00:00,51051388,35,Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP,45,12
+2026-12-25T22:42:31.781268+00:00,51048325,36,KFC Japan breach exposes up to 17.45M app accounts,231,152
+2026-12-25T22:42:31.781268+00:00,51045657,37,"Anacron was backdoored, what now",247,159
+2026-12-25T22:42:31.781268+00:00,51052117,38,LiveWhere: What is it like to live there?,18,11
+2026-12-25T22:42:31.781268+00:00,51048999,39,France suspends online fine payments after ANSSI confirms compromise,146,49
+2026-12-25T22:42:31.781268+00:00,51025885,40,Shellvetica,1443,168
+2026-12-25T22:42:31.781268+00:00,51053188,41,Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails,93,73
+2026-12-25T22:42:31.781268+00:00,51054172,42,The internet depends on unpaid work and it's a gift to hackers,6,1
+2026-12-25T22:42:31.781268+00:00,51050915,43,"Show HN: ""Full Weights"" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",23,5
+2026-12-25T22:42:31.781268+00:00,50991550,44,Getting Started with Open Models,1374,186
+2026-12-25T22:42:31.781268+00:00,51045551,45,Zerotier Data Security Incident,190,72
+2026-12-25T22:42:31.781268+00:00,51048937,46,Opus disagreed with my decisions changed my project and lied about it,791,359
+2026-12-25T22:42:31.781268+00:00,51048456,47,Show HN: Open-source Pixel Art games harness,73,49
+2026-12-25T22:42:31.781268+00:00,51052040,48,Chronos – Can you tell when a video was recorded from the hum in the room?,20,9
+2026-12-25T22:42:31.781268+00:00,51048870,49,"Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",83,32
+2026-12-25T22:42:31.781268+00:00,51053047,50,Dune: The Worm Turns (1981),24,6
