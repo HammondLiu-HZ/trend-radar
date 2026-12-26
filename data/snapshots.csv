@@ -67547,3 +67547,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-26T02:51:58.180635+00:00,51045551,48,Zerotier Data Security Incident,191,77
 2026-12-26T02:51:58.180635+00:00,51050915,49,"Show HN: ""Full Weights"" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",28,8
 2026-12-26T02:51:58.180635+00:00,51053961,50,/visualize (open-source skill to visualize anything),73,12
+2026-12-26T09:40:34.034084+00:00,51052051,1,Freenet 1.0,1088,365
+2026-12-26T09:40:34.034084+00:00,51053147,2,Ask HN: What fiction books have you been reading in 2026?,403,634
+2026-12-26T09:40:34.034084+00:00,51058181,3,Happy Eyeballs v3 in Firefox,25,12
+2026-12-26T09:40:34.034084+00:00,51058031,4,Abandonment of safe medical advice by LLMs under patient resistance,31,14
+2026-12-26T09:40:34.034084+00:00,51054158,5,End of an Era,405,336
+2026-12-26T09:40:34.034084+00:00,51055742,6,Thin NbP wires outperform copper in computer chips,79,52
+2026-12-26T09:40:34.034084+00:00,51058093,7,Bookworm is a 3D PDF reader,16,0
+2026-12-26T09:40:34.034084+00:00,51050669,8,Inference Cooperative,368,124
+2026-12-26T09:40:34.034084+00:00,51052363,9,Astronauts conduct Christmas Eve spacewalk to repair ISS,179,21
+2026-12-26T09:40:34.034084+00:00,51056331,10,In-browser STM32 bare metal Arduino-like IDE,52,3
+2026-12-26T09:40:34.034084+00:00,51046184,11,A proposal for a new KDE design system,197,102
+2026-12-26T09:40:34.034084+00:00,51049398,12,The Grug Brained Developer (2022),661,206
+2026-12-26T09:40:34.034084+00:00,51053272,13,I Built a Ruby Compiler,148,86
+2026-12-26T09:40:34.034084+00:00,51053511,14,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",176,94
+2026-12-26T09:40:34.034084+00:00,51054657,15,150 Years of the Telephone,96,29
+2026-12-26T09:40:34.034084+00:00,51051998,16,World's largest telescope dome perform its first half-turn,125,58
+2026-12-26T09:40:34.034084+00:00,51058253,17,"SonicBoom-v0.2.0, Vulkan and compacted SBoM",30,0
+2026-12-26T09:40:34.034084+00:00,51047663,18,C-Portify: USB-B to USB-C conversion kit,210,57
+2026-12-26T09:40:34.034084+00:00,51049767,19,Post-Millennium Problem 1,146,58
+2026-12-26T09:40:34.034084+00:00,51052301,20,Challenging projects every programmer should try (2019),193,91
+2026-12-26T09:40:34.034084+00:00,51051835,21,Leonard Bernstein – What is a Melody? [video],119,16
+2026-12-26T09:40:34.034084+00:00,51050528,22,Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?,308,210
+2026-12-26T09:40:34.034084+00:00,51048642,23,The Teletext Museum,69,16
+2026-12-26T09:40:34.034084+00:00,51054983,24,Evil Attractor States in LLMs,191,122
+2026-12-26T09:40:34.034084+00:00,51027595,25,Open-source AI backers are organizing for a Washington fight,1929,699
+2026-12-26T09:40:34.034084+00:00,51053188,26,Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails,369,237
+2026-12-26T09:40:34.034084+00:00,51050196,27,Found a backdoor on my NixOS laptop,599,469
+2026-12-26T09:40:34.034084+00:00,51025885,28,Shellvetica,1455,168
+2026-12-26T09:40:34.034084+00:00,51048204,29,"A V.92 software modem that connects to real modems, plus the BBS",78,16
+2026-12-26T09:40:34.034084+00:00,51051727,30,How Google builds a data center supply chain AI platform with ADK and MCP,70,6
+2026-12-26T09:40:34.034084+00:00,51058504,31,"860k Travellers' Data, Passport Details Exposed: South Korea's Customs System",10,0
+2026-12-26T09:40:34.034084+00:00,51049698,32,"Ladybird 2026.52.0 (alpha); password manager improvements, among others",187,58
+2026-12-26T09:40:34.034084+00:00,51053113,33,Hy4.1 Flash,173,48
+2026-12-26T09:40:34.034084+00:00,51045657,34,"Anacron was backdoored, what now",277,172
+2026-12-26T09:40:34.034084+00:00,51055724,35,Dolphin Progress Release 2612,113,20
+2026-12-26T09:40:34.034084+00:00,51051890,36,Show HN: Rogue – Edit open-weight language models without using a refusal vector,79,10
+2026-12-26T09:40:34.034084+00:00,51056536,37,"The Coming Technological Singularity, Vernor Vinge (1993)",37,10
+2026-12-26T09:40:34.034084+00:00,51055548,38,Hardening Neural Networks for Space,29,5
+2026-12-26T09:40:34.034084+00:00,51051252,39,Show HN: Rejigged - New Designs from Technic sets you already own,81,23
+2026-12-26T09:40:34.034084+00:00,51056627,40,FTLC is a _fast_ C and C++ compiler,55,34
+2026-12-26T09:40:34.034084+00:00,51052017,41,What makes a quantum programming language?,54,10
+2026-12-26T09:40:34.034084+00:00,51058897,42,Xiaomi's mimo v2.6 seems to call itself claude?,4,3
+2026-12-26T09:40:34.034084+00:00,51050983,43,Ask HN: Christmas HN Edition?,153,60
+2026-12-26T09:40:34.034084+00:00,51055600,44,Bash is the only tool a coding agent needs,99,95
+2026-12-26T09:40:34.034084+00:00,51048325,45,KFC Japan breach exposes up to 17.45M app accounts,248,173
+2026-12-26T09:40:34.034084+00:00,51057625,46,OpenPOL: An open project to build an AI that belongs to everyone,4,0
+2026-12-26T09:40:34.034084+00:00,51049564,47,A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker,49,5
+2026-12-26T09:40:34.034084+00:00,51057756,48,Are You a Verified Human?,42,3
+2026-12-26T09:40:34.034084+00:00,51045551,50,Zerotier Data Security Incident,199,78
