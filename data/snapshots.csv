@@ -67596,3 +67596,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-26T09:40:34.034084+00:00,51049564,47,A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker,49,5
 2026-12-26T09:40:34.034084+00:00,51057756,48,Are You a Verified Human?,42,3
 2026-12-26T09:40:34.034084+00:00,51045551,50,Zerotier Data Security Incident,199,78
+2026-12-26T16:11:40.054078+00:00,51062125,1,Superintelligence 1: 72.9M SOTA frontier reasoning language model,62,26
+2026-12-26T16:11:40.054078+00:00,51061402,2,We are investigating a security incident affecting the Gem platform,43,31
+2026-12-26T16:11:40.054078+00:00,51061881,3,Everyone is building something and no one is using anything,53,33
+2026-12-26T16:11:40.054078+00:00,51060641,4,"Simpler, Faster, Alternative to Nix",162,85
+2026-12-26T16:11:40.054078+00:00,51062008,5,Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna,80,38
+2026-12-26T16:11:40.054078+00:00,51059526,6,Show HN: Touch screens for Home Assistant – esphome / lvgl,169,45
+2026-12-26T16:11:40.054078+00:00,51062162,7,Using Opus 5.6? Check your projects/skills with another provider immediately,43,8
+2026-12-26T16:11:40.054078+00:00,51052051,8,Freenet 1.0,1307,469
+2026-12-26T16:11:40.054078+00:00,51061295,9,Media maker Maxell cheers 47% boom in CD and DVD sales,62,15
+2026-12-26T16:11:40.054078+00:00,51054158,10,End of an Era,767,643
+2026-12-26T16:11:40.054078+00:00,51053147,11,Ask HN: What fiction books have you been reading in 2026?,541,778
+2026-12-26T16:11:40.054078+00:00,51060623,12,Lost our home in Georgia to eminent domain for a data center,208,191
+2026-12-26T16:11:40.054078+00:00,51058181,13,Happy Eyeballs v3 in Firefox,130,78
+2026-12-26T16:11:40.054078+00:00,51061126,15,Ask HN: Why are phone networks not compromised yet?,48,58
+2026-12-26T16:11:40.054078+00:00,51060935,16,StarCraft 2 WannaCry Malware: Map Publishing Disabled,61,40
+2026-12-26T16:11:40.054078+00:00,51061657,17,The Bitter Lesson of Biology,28,15
+2026-12-26T16:11:40.054078+00:00,51058956,18,Glibc cbrt is not monotonic,49,15
+2026-12-26T16:11:40.054078+00:00,51055742,19,Thin NbP wires outperform copper in computer chips,119,71
+2026-12-26T16:11:40.054078+00:00,51050669,20,Inference Cooperative,406,139
+2026-12-26T16:11:40.054078+00:00,51046184,21,A proposal for a new KDE design system,316,156
+2026-12-26T16:11:40.054078+00:00,51058093,22,Bookworm is a 3D PDF reader,70,23
+2026-12-26T16:11:40.054078+00:00,51049398,23,The Grug Brained Developer (2022),715,220
+2026-12-26T16:11:40.054078+00:00,51052363,24,Astronauts conduct Christmas Eve spacewalk to repair ISS,199,31
+2026-12-26T16:11:40.054078+00:00,51060211,25,A Year of GrapheneOS,51,30
+2026-12-26T16:11:40.054078+00:00,51054657,26,150 Years of the Telephone,121,37
+2026-12-26T16:11:40.054078+00:00,51047663,27,C-Portify: USB-B to USB-C conversion kit,255,86
+2026-12-26T16:11:40.054078+00:00,51051998,28,World's largest telescope dome perform its first half-turn,145,75
+2026-12-26T16:11:40.054078+00:00,51052301,29,Challenging projects every programmer should try (2019),236,112
+2026-12-26T16:11:40.054078+00:00,51051835,30,Leonard Bernstein – What is a Melody? [video],158,17
+2026-12-26T16:11:40.054078+00:00,51025885,31,Shellvetica,1471,168
+2026-12-26T16:11:40.054078+00:00,51058031,32,Abandonment of safe medical advice by LLMs under patient resistance,128,148
+2026-12-26T16:11:40.054078+00:00,51027595,33,Open-source AI backers are organizing for a Washington fight,1985,713
+2026-12-26T16:11:40.054078+00:00,51062232,34,Project Skymetal: Google Is Incrementally Porting Bazel from Java to Rust,3,0
+2026-12-26T16:11:40.054078+00:00,51050528,35,Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?,336,227
+2026-12-26T16:11:40.054078+00:00,51048204,36,"A V.92 software modem that connects to real modems, plus the BBS",101,19
+2026-12-26T16:11:40.054078+00:00,51053272,37,I Built a Ruby Compiler,179,109
+2026-12-26T16:11:40.054078+00:00,51049767,38,Post-Millennium Problem 1,163,67
+2026-12-26T16:11:40.054078+00:00,51048642,39,The Teletext Museum,87,26
+2026-12-26T16:11:40.054078+00:00,51056331,40,In-browser STM32 bare metal Arduino-like IDE,62,8
+2026-12-26T16:11:40.054078+00:00,51058253,41,"SonicBoom-v0.2.0, Vulkan and compacted SBoM",39,0
+2026-12-26T16:11:40.054078+00:00,51045657,42,"Anacron was backdoored, what now",289,179
+2026-12-26T16:11:40.054078+00:00,51053188,43,Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails,436,276
+2026-12-26T16:11:40.054078+00:00,51049698,44,"Ladybird 2026.52.0 (alpha); password manager improvements, among others",202,69
+2026-12-26T16:11:40.054078+00:00,51051727,45,How Google builds a data center supply chain AI platform with ADK and MCP,78,8
+2026-12-26T16:11:40.054078+00:00,51061973,46,US warship spotted off Cuba as fears of military strike mount,52,58
+2026-12-26T16:11:40.054078+00:00,51050196,47,Found a backdoor on my NixOS laptop,618,495
+2026-12-26T16:11:40.054078+00:00,51053511,48,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",208,139
+2026-12-26T16:11:40.054078+00:00,51057625,49,OpenPOL: An open project to build an AI that belongs to everyone,12,3
+2026-12-26T16:11:40.054078+00:00,51056536,50,"The Coming Technological Singularity, Vernor Vinge (1993)",50,19
