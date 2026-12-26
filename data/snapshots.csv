@@ -67498,3 +67498,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-25T22:42:31.781268+00:00,51052040,48,Chronos – Can you tell when a video was recorded from the hum in the room?,20,9
 2026-12-25T22:42:31.781268+00:00,51048870,49,"Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",83,32
 2026-12-25T22:42:31.781268+00:00,51053047,50,Dune: The Worm Turns (1981),24,6
+2026-12-26T02:51:58.180635+00:00,51052051,1,Freenet 1.0,779,270
+2026-12-26T02:51:58.180635+00:00,51056347,2,Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index,23,22
+2026-12-26T02:51:58.180635+00:00,51055724,3,Dolphin Progress Release 2612,48,9
+2026-12-26T02:51:58.180635+00:00,51053147,4,Ask HN: What fiction books have you been reading in 2026?,186,367
+2026-12-26T02:51:58.180635+00:00,51054983,5,Evil Attractor States in LLMs,85,46
+2026-12-26T02:51:58.180635+00:00,51050669,6,Inference Cooperative,298,111
+2026-12-26T02:51:58.180635+00:00,51054657,7,150 Years of the Telephone,54,13
+2026-12-26T02:51:58.180635+00:00,51052363,8,Astronauts conduct Christmas Eve spacewalk to repair ISS,128,7
+2026-12-26T02:51:58.180635+00:00,51053272,9,I Built a Ruby Compiler,107,60
+2026-12-26T02:51:58.180635+00:00,51053511,10,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",125,64
+2026-12-26T02:51:58.180635+00:00,51055742,11,Thin NbP wires outperform copper in computer chips – ASM International,8,1
+2026-12-26T02:51:58.180635+00:00,51051998,12,World's largest telescope dome perform its first half-turn,86,30
+2026-12-26T02:51:58.180635+00:00,51049398,13,The Grug Brained Developer (2022),587,192
+2026-12-26T02:51:58.180635+00:00,51046184,14,A proposal for a new KDE design system,115,70
+2026-12-26T02:51:58.180635+00:00,51048642,15,The Teletext Museum,56,14
+2026-12-26T02:51:58.180635+00:00,51049767,16,Post-Millennium Problem 1,110,44
+2026-12-26T02:51:58.180635+00:00,51050196,17,Found a backdoor on my NixOS laptop,533,420
+2026-12-26T02:51:58.180635+00:00,51052301,18,Challenging projects every programmer should try (2019),135,72
+2026-12-26T02:51:58.180635+00:00,51047663,19,C-Portify: USB-B to USB-C conversion kit,148,31
+2026-12-26T02:51:58.180635+00:00,51051835,20,Leonard Bernstein – What is a Melody? [video],60,11
+2026-12-26T02:51:58.180635+00:00,51050528,21,Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?,260,174
+2026-12-26T02:51:58.180635+00:00,51053188,22,Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails,237,135
+2026-12-26T02:51:58.180635+00:00,51055600,23,Bash is the only tool a coding agent needs,69,56
+2026-12-26T02:51:58.180635+00:00,51055548,24,Hardening Neural Networks for Space,16,0
+2026-12-26T02:51:58.180635+00:00,51051727,25,How Google builds a data center supply chain AI platform with ADK and MCP,53,2
+2026-12-26T02:51:58.180635+00:00,51053113,26,Hy4.1 Flash,122,23
+2026-12-26T02:51:58.180635+00:00,51051890,27,Show HN: Rogue – Edit open-weight language models without using a refusal vector,69,9
+2026-12-26T02:51:58.180635+00:00,51048204,28,"A V.92 software modem that connects to real modems, plus the BBS",53,11
+2026-12-26T02:51:58.180635+00:00,51051252,29,Show HN: Rejigged - New Designs from Technic sets you already own,70,19
+2026-12-26T02:51:58.180635+00:00,51049698,30,"Ladybird 2026.52.0 (alpha); password manager improvements, among others",138,52
+2026-12-26T02:51:58.180635+00:00,51055207,31,Show HN: I built a browser from scratch in blood,10,2
+2026-12-26T02:51:58.180635+00:00,51052017,32,What makes a quantum programming language?,49,10
+2026-12-26T02:51:58.180635+00:00,51027595,33,Open-source AI backers are organizing for a Washington fight,1899,683
+2026-12-26T02:51:58.180635+00:00,51052794,34,Jev 1.16,153,83
+2026-12-26T02:51:58.180635+00:00,51045657,35,"Anacron was backdoored, what now",261,167
+2026-12-26T02:51:58.180635+00:00,51050983,36,Ask HN: Christmas HN Edition?,144,57
+2026-12-26T02:51:58.180635+00:00,51025885,37,Shellvetica,1447,168
+2026-12-26T02:51:58.180635+00:00,51049564,38,A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker,41,5
+2026-12-26T02:51:58.180635+00:00,51049880,39,Coinbase Hack – $80M+ Stolen,282,102
+2026-12-26T02:51:58.180635+00:00,51048325,40,KFC Japan breach exposes up to 17.45M app accounts,238,159
+2026-12-26T02:51:58.180635+00:00,51050386,41,Ask HN: Cyberattacks and data breaches – what do you do?,107,84
+2026-12-26T02:51:58.180635+00:00,51051509,42,"Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",54,47
+2026-12-26T02:51:58.180635+00:00,50991550,44,Getting Started with Open Models,1388,192
+2026-12-26T02:51:58.180635+00:00,51048999,45,France suspends online fine payments after ANSSI confirms compromise,154,53
+2026-12-26T02:51:58.180635+00:00,51052117,46,LiveWhere: What is it like to live there?,25,15
+2026-12-26T02:51:58.180635+00:00,51056117,47,SpaceX is training a 3.6T looped model on 220k GB300s,17,2
+2026-12-26T02:51:58.180635+00:00,51045551,48,Zerotier Data Security Incident,191,77
+2026-12-26T02:51:58.180635+00:00,51050915,49,"Show HN: ""Full Weights"" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",28,8
+2026-12-26T02:51:58.180635+00:00,51053961,50,/visualize (open-source skill to visualize anything),73,12
