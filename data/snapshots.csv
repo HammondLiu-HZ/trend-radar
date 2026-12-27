@@ -67743,3 +67743,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-27T00:31:31.322083+00:00,51058956,48,Glibc cbrt is not monotonic,83,23
 2026-12-27T00:31:31.322083+00:00,51061295,49,Media maker Maxell cheers 47% boom in CD and DVD sales,153,100
 2026-12-27T00:31:31.322083+00:00,51063812,50,Ask HN: How are you hoping to build a business in the AI era?,161,196
+2026-12-27T06:59:12.319383+00:00,51062875,1,Frontier AI arrives in laptop-sized open models approximately 11 months later,949,383
+2026-12-27T06:59:12.319383+00:00,51070257,2,"OSAI Defense: AI You Control, Not AI That Controls You",60,9
+2026-12-27T06:59:12.319383+00:00,51065904,3,Filling arbitrary shapes with non-overlapping procedural floral patterns,186,10
+2026-12-27T06:59:12.319383+00:00,51070142,4,Dither is a programming language for creative coding,49,4
+2026-12-27T06:59:12.319383+00:00,51033495,5,Revisiting Windows NT circa April 1991,24,1
+2026-12-27T06:59:12.319383+00:00,51070392,6,WorldFlow – Large-scale Text-to-Video Generation in Representation Space,30,2
+2026-12-27T06:59:12.319383+00:00,51061881,7,Tell HN: Everyone is building something and no one is using anything,1585,1116
+2026-12-27T06:59:12.319383+00:00,51070233,8,Parrot – Find tests that pass without testing anything,21,5
+2026-12-27T06:59:12.319383+00:00,51069573,9,Show HN: An ESP32 Car Gauge,49,19
+2026-12-27T06:59:12.319383+00:00,51066416,10,UK Pirate Radio – Archive of British pirate radio stations,171,50
+2026-12-27T06:59:12.319383+00:00,51055663,11,Pill designed to remove radioactive metals well tolerated in first human trial,302,73
+2026-12-27T06:59:12.319383+00:00,51069516,12,Offline 2026 IRS Schedule C bank CSV categorizer,50,9
+2026-12-27T06:59:12.319383+00:00,51066798,13,Is buffer overflow detection already clean in Qwen3-32B?,149,36
+2026-12-27T06:59:12.319383+00:00,51062572,14,How BART (Balanced Routing Tables) works,40,23
+2026-12-27T06:59:12.319383+00:00,51034145,15,Varifocal liquid lens slims and speeds photography optics,7,1
+2026-12-27T06:59:12.319383+00:00,51061657,16,The bitter lesson of biology: Compute doesn’t always win,356,371
+2026-12-27T06:59:12.319383+00:00,51057952,17,Pebble mosaic found at the school where Aristotle taught Alexander the Great,212,54
+2026-12-27T06:59:12.319383+00:00,51036435,18,Kioxia develops firmware-based SSD recovery for radiation errors in orbit,21,2
+2026-12-27T06:59:12.319383+00:00,51053815,19,Roughly Here: Finds where you are from network delay alone,271,118
+2026-12-27T06:59:12.319383+00:00,51070318,20,New Model Decay,35,30
+2026-12-27T06:59:12.319383+00:00,51068052,21,The Art of the Holzhausen,53,10
+2026-12-27T06:59:12.319383+00:00,51032454,22,We Built the Saturn V,158,52
+2026-12-27T06:59:12.319383+00:00,51063954,23,Proxmox VE flaw lets container console users run commands as root on the host,178,80
+2026-12-27T06:59:12.319383+00:00,51070087,24,"Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",44,48
+2026-12-27T06:59:12.319383+00:00,51052680,25,Project Skymetal: Incrementally Porting Bazel from Java to Rust,175,33
+2026-12-27T06:59:12.319383+00:00,51047491,26,Rethinking the Linux desktop as a terminal multiplexer,64,29
+2026-12-27T06:59:12.319383+00:00,51070619,27,Europe builds world-class EVs – but will Americans pay the price?,26,20
+2026-12-27T06:59:12.319383+00:00,51070459,28,Intel GPU D270: Software Ready for Evolving AI Models,6,0
+2026-12-27T06:59:12.319383+00:00,51069721,29,Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf],30,10
+2026-12-27T06:59:12.319383+00:00,51025944,30,Why milk comes in bags in parts of Canada (2020),61,115
+2026-12-27T06:59:12.319383+00:00,51052870,31,CosyAI: Cooperative Self-Hosting,143,40
+2026-12-27T06:59:12.319383+00:00,51059804,32,London's facial recognition cameras blur the lines between security and privacy,156,169
+2026-12-27T06:59:12.319383+00:00,51069669,33,Ask HN: How Would AI Smell?,57,62
+2026-12-27T06:59:12.319383+00:00,51032086,34,Chia Amisola: There Are No Gardens on the Internet,20,4
+2026-12-27T06:59:12.319383+00:00,51058779,35,Moonotype: A font that runs Lua,97,17
+2026-12-27T06:59:12.319383+00:00,51063338,36,My blog does not have DNSSEC any more,91,67
+2026-12-27T06:59:12.319383+00:00,51024835,37,Midnight in Hanoi,54,11
+2026-12-27T06:59:12.319383+00:00,51054650,38,HORNET: High-Speed Onion Routing at the Network Layer (2016),78,19
+2026-12-27T06:59:12.319383+00:00,51068653,39,Toyota says its all-solid-state EV batteries are coming in 2027 or 2028,96,67
+2026-12-27T06:59:12.319383+00:00,51059688,40,Logic Theorist,98,6
+2026-12-27T06:59:12.319383+00:00,51062162,41,"If using Opus 5.6, check your projects and skills with a different provider",572,296
+2026-12-27T06:59:12.319383+00:00,51070096,42,Show HN: LabStock – a marketplace for used and surplus lab equipment,5,0
+2026-12-27T06:59:12.319383+00:00,51067585,44,Ask HN: Is your 3D printer worth the time and money?,41,86
+2026-12-27T06:59:12.319383+00:00,51052051,45,Freenet 1.0,1388,559
+2026-12-27T06:59:12.319383+00:00,51069464,46,Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base,9,7
+2026-12-27T06:59:12.319383+00:00,51056205,47,"Static site hosting, only slightly overengineered",13,1
+2026-12-27T06:59:12.319383+00:00,51069381,48,Stumber – I built something like the old StumbleUpon,14,2
+2026-12-27T06:59:12.319383+00:00,51061402,49,We are investigating a security incident affecting the Gem platform,108,77
+2026-12-27T06:59:12.319383+00:00,51058181,50,Happy Eyeballs v3 in Firefox,169,101
