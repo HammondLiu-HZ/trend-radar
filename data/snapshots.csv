@@ -67891,3 +67891,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-27T19:34:10.098907+00:00,51066178,48,C/C++: Faster Than Light Compiler,205,166
 2026-12-27T19:34:10.098907+00:00,51032454,49,We Built the Saturn V,188,63
 2026-12-27T19:34:10.098907+00:00,51036435,50,Kioxia develops firmware-based SSD recovery for radiation errors in orbit,49,8
+2026-12-27T23:39:29.331723+00:00,51074546,1,"Pulling Up the Ladder, Locking Down the Future",817,387
+2026-12-27T23:39:29.331723+00:00,51075712,2,JSON Huang: an algorithm for parsing JSON on GPUs,413,82
+2026-12-27T23:39:29.331723+00:00,51045308,3,Everything I know about arithmetic tensor geometry,91,26
+2026-12-27T23:39:29.331723+00:00,51072633,4,New Collision Attacks on SHA-512,523,164
+2026-12-27T23:39:29.331723+00:00,51073598,5,"Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",331,260
+2026-12-27T23:39:29.331723+00:00,51073734,6,Tinyapps.org: catalog of <1.44MB software for Windows and Mac,296,56
+2026-12-27T23:39:29.331723+00:00,51074580,7,Model_Citizens: 40th Chaos Communication Congress,203,97
+2026-12-27T23:39:29.331723+00:00,51078365,8,US AI Compute to More Than Quintuple by 2028,42,37
+2026-12-27T23:39:29.331723+00:00,51078422,9,Everything Wrong With Anubis('s default configuration),28,4
+2026-12-27T23:39:29.331723+00:00,51072336,10,Asahi Linux Progress Linux 7.4,435,179
+2026-12-27T23:39:29.331723+00:00,51076855,11,New stool test detects 90% of colorectal cancer cases,207,78
+2026-12-27T23:39:29.331723+00:00,51050428,12,MASS: Music Assistant Shelf Selector,9,0
+2026-12-27T23:39:29.331723+00:00,51079241,13,Anthropic engineer argues Claude should have conditional lethal authority,43,18
+2026-12-27T23:39:29.331723+00:00,51076992,14,"Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",36,6
+2026-12-27T23:39:29.331723+00:00,51077249,15,AI debt insurance cost surges to record level,142,75
+2026-12-27T23:39:29.331723+00:00,51075346,16,Jucheware: The Everyday Software of North Korean IT Workers [video],68,9
+2026-12-27T23:39:29.331723+00:00,51035710,17,I spent 4 days trying to fake a human mouse,331,95
+2026-12-27T23:39:29.331723+00:00,51024725,18,Predictive store forwarding on Zen 3,47,11
+2026-12-27T23:39:29.331723+00:00,51042938,19,Frequency Modulation Synthesis,25,0
+2026-12-27T23:39:29.331723+00:00,51065904,20,Filling arbitrary shapes with non-overlapping procedural floral patterns,577,45
+2026-12-27T23:39:29.331723+00:00,51072509,21,"He was one of the world’s most wanted men, so he bought a west African country",279,139
+2026-12-27T23:39:29.331723+00:00,51036693,22,"Tailremote, a WebRTC desktop streaming that fits on a floppy",116,36
+2026-12-27T23:39:29.331723+00:00,51071146,23,Dav1d 1.6.0 Concorde,254,50
+2026-12-27T23:39:29.331723+00:00,51073273,24,"Ask HN: What is your favorite deep, elegant, or beautiful explanation?",343,360
+2026-12-27T23:39:29.331723+00:00,51077295,25,The anime girl blocking bots from websites,98,108
+2026-12-27T23:39:29.331723+00:00,51075782,26,Windows 3.1 source code leaked,134,27
+2026-12-27T23:39:29.331723+00:00,51018813,27,The Vindication of Ernst Mach?,24,5
+2026-12-27T23:39:29.331723+00:00,51023882,28,"""I Built a Camera Lens That Works Like the Human Eye"" [video]",133,13
+2026-12-27T23:39:29.331723+00:00,51070087,29,"Meta-review identifies what works and what doesn't, to reduce crime and violence",219,428
+2026-12-27T23:39:29.331723+00:00,51072023,30,"Japan's word of the year is 'gyurareru', a term for losing your job to AI",486,246
+2026-12-27T23:39:29.331723+00:00,51035138,31,You Can't Force People to Fix Things: An Interview with Colin Percival,167,81
+2026-12-27T23:39:29.331723+00:00,51070142,32,Dither is a programming language for creative coding,186,47
+2026-12-27T23:39:29.331723+00:00,51057916,33,Chinese Puzzle Ball,13,1
+2026-12-27T23:39:29.331723+00:00,51070459,34,Intel GPU D270: Software Ready for Evolving AI Models,139,68
+2026-12-27T23:39:29.331723+00:00,51036405,35,How Does the P-85 EPiano2 Bark?,26,5
+2026-12-27T23:39:29.331723+00:00,51074534,36,Dedicated Cryptanalysis Safeguards for Gemini,166,187
+2026-12-27T23:39:29.331723+00:00,51062875,37,Frontier AI arrives in laptop-sized open models approximately 11 months later,1166,463
+2026-12-27T23:39:29.331723+00:00,51072320,38,Full Birch and Swinnerton-Dyer Conjecture,103,27
+2026-12-27T23:39:29.331723+00:00,51066416,39,UK Pirate Radio – Archive of British pirate radio stations,242,95
+2026-12-27T23:39:29.331723+00:00,51034370,40,Unraveling the Iridescence of Bird Feathers,32,6
+2026-12-27T23:39:29.331723+00:00,51047217,41,"Verified optimization for Doppio, a Lean proof checker",40,4
+2026-12-27T23:39:29.331723+00:00,51033495,42,Revisiting Windows NT circa April 1991,106,45
+2026-12-27T23:39:29.331723+00:00,51078246,43,Serbia elected a professor with PhD in Chemistry for president,13,7
+2026-12-27T23:39:29.331723+00:00,51067212,44,State of Obsidian 2026,251,169
+2026-12-27T23:39:29.331723+00:00,51063422,45,"Neural nets, fluids and splats on a 1988 console [video]",32,5
+2026-12-27T23:39:29.331723+00:00,51066798,46,Is buffer overflow detection already clean in Qwen3-32B?,195,44
+2026-12-27T23:39:29.331723+00:00,51070392,47,WorldFlow – Large-scale Text-to-Video Generation in Representation Space,110,10
+2026-12-27T23:39:29.331723+00:00,51074359,48,Google DeepMind: From AGI to ASI,14,4
+2026-12-27T23:39:29.331723+00:00,51079135,49,Inigo Quilez – Coding a procedural brick tower (SDF),3,1
+2026-12-27T23:39:29.331723+00:00,51063954,50,Proxmox VE flaw lets container console users run commands as root on the host,215,100
