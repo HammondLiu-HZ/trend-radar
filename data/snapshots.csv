@@ -67792,3 +67792,52 @@ captured_at,story_id,rank,title,score,comments
 2026-12-27T06:59:12.319383+00:00,51069381,48,Stumber – I built something like the old StumbleUpon,14,2
 2026-12-27T06:59:12.319383+00:00,51061402,49,We are investigating a security incident affecting the Gem platform,108,77
 2026-12-27T06:59:12.319383+00:00,51058181,50,Happy Eyeballs v3 in Firefox,169,101
+2026-12-27T14:26:30.885601+00:00,51072633,1,New Collision Attacks on SHA-512 (37- and 38-step practical collisions),193,54
+2026-12-27T14:26:30.885601+00:00,51072336,2,Asahi Linux Progress Linux 7.4,172,72
+2026-12-27T14:26:30.885601+00:00,51071146,3,Dav1d 1.6.0 Concorde,189,39
+2026-12-27T14:26:30.885601+00:00,51065904,4,Filling arbitrary shapes with non-overlapping procedural floral patterns,428,31
+2026-12-27T14:26:30.885601+00:00,51035710,5,I spent 4 days trying to fake a human mouse,91,37
+2026-12-27T14:26:30.885601+00:00,51073273,6,"Ask HN: What is your favorite deep, elegant, or beautiful explanation?",26,26
+2026-12-27T14:26:30.885601+00:00,51072509,7,He was one of the World's most wanted men. So he bought a west African country,49,13
+2026-12-27T14:26:30.885601+00:00,51072023,8,"Japan's word of the year is 'gyurareru', a term for losing your job to AI",240,162
+2026-12-27T14:26:30.885601+00:00,51034370,9,Unraveling the Iridescence of Bird Feathers,12,1
+2026-12-27T14:26:30.885601+00:00,51070087,10,"Meta-review identifies what works and what doesn't, to reduce crime and violence",139,197
+2026-12-27T14:26:30.885601+00:00,51035138,11,You Can't Force People to Fix Things: An Interview with Colin Percival,102,36
+2026-12-27T14:26:30.885601+00:00,51036693,12,"Tailremote, a WebRTC desktop streaming that fits on a floppy",5,0
+2026-12-27T14:26:30.885601+00:00,51070142,13,Dither is a programming language for creative coding,129,28
+2026-12-27T14:26:30.885601+00:00,51023882,14,"""I Built a Camera Lens That Works Like the Human Eye"" [video]",53,4
+2026-12-27T14:26:30.885601+00:00,51072320,15,Full Birch and Swinnerton-Dyer Conjecture,30,4
+2026-12-27T14:26:30.885601+00:00,51063422,16,"Neural nets, fluids and splats on a 1988 console [video]",9,3
+2026-12-27T14:26:30.885601+00:00,51073219,17,Why you should still hire human engineers,36,25
+2026-12-27T14:26:30.885601+00:00,51047217,18,"Verified optimization for Doppio, a Lean proof checker",7,0
+2026-12-27T14:26:30.885601+00:00,51070459,19,Intel GPU D270: Software Ready for Evolving AI Models,82,44
+2026-12-27T14:26:30.885601+00:00,51070392,20,WorldFlow – Large-scale Text-to-Video Generation in Representation Space,94,10
+2026-12-27T14:26:30.885601+00:00,51055663,21,Pill designed to remove radioactive metals well tolerated in first human trial,337,79
+2026-12-27T14:26:30.885601+00:00,51066416,22,UK Pirate Radio – Archive of British pirate radio stations,211,67
+2026-12-27T14:26:30.885601+00:00,51062875,23,Frontier AI arrives in laptop-sized open models approximately 11 months later,1100,435
+2026-12-27T14:26:30.885601+00:00,51033495,24,Revisiting Windows NT circa April 1991,85,31
+2026-12-27T14:26:30.885601+00:00,51071138,25,Stryker – What is mutation testing?,70,40
+2026-12-27T14:26:30.885601+00:00,51061657,26,The bitter lesson of biology: Compute doesn’t always win,431,434
+2026-12-27T14:26:30.885601+00:00,51073170,27,"""Goodbye, World "" A funeral for coding",71,58
+2026-12-27T14:26:30.885601+00:00,51073954,28,Ask HN: What software is made by humans?,3,1
+2026-12-27T14:26:30.885601+00:00,51044613,29,ClassicTraffic – traffic camera timelapses from across the United States,13,0
+2026-12-27T14:26:30.885601+00:00,51057952,30,Pebble mosaic found at the school where Aristotle taught Alexander the Great,248,78
+2026-12-27T14:26:30.885601+00:00,51066798,31,Is buffer overflow detection already clean in Qwen3-32B?,182,42
+2026-12-27T14:26:30.885601+00:00,51067212,32,State of Obsidian 2026,201,117
+2026-12-27T14:26:30.885601+00:00,51071534,33,"OSMates, Parallels Alternative for macOS",21,1
+2026-12-27T14:26:30.885601+00:00,51053815,34,Roughly Here: Finds where you are from network delay alone,335,142
+2026-12-27T14:26:30.885601+00:00,51027089,35,Experimental Rust verifier for the SHRINCS signature scheme,21,1
+2026-12-27T14:26:30.885601+00:00,51036435,36,Kioxia develops firmware-based SSD recovery for radiation errors in orbit,45,7
+2026-12-27T14:26:30.885601+00:00,51063954,37,Proxmox VE flaw lets container console users run commands as root on the host,209,87
+2026-12-27T14:26:30.885601+00:00,51032454,38,We Built the Saturn V,184,63
+2026-12-27T14:26:30.885601+00:00,51069516,39,Offline 2026 IRS Schedule C bank CSV categorizer,72,15
+2026-12-27T14:26:30.885601+00:00,51066178,40,C/C++: Faster Than Light Compiler,184,162
+2026-12-27T14:26:30.885601+00:00,51062572,41,How BART (Balanced Routing Tables) works,54,27
+2026-12-27T14:26:30.885601+00:00,51061881,42,Tell HN: Everyone is building something and no one is using anything,1726,1244
+2026-12-27T14:26:30.885601+00:00,51070257,43,OSAI Defense,151,38
+2026-12-27T14:26:30.885601+00:00,51052680,44,Project Skymetal: Incrementally Porting Bazel from Java to Rust,191,47
+2026-12-27T14:26:30.885601+00:00,51068052,45,The Art of the Holzhausen,63,15
+2026-12-27T14:26:30.885601+00:00,51047491,47,Rethinking the Linux desktop as a terminal multiplexer,85,40
+2026-12-27T14:26:30.885601+00:00,51071910,48,Ask HN: Writing a Book,28,26
+2026-12-27T14:26:30.885601+00:00,51059804,49,London's facial recognition cameras blur the lines between security and privacy,173,193
+2026-12-27T14:26:30.885601+00:00,51034145,50,Varifocal liquid lens slims and speeds photography optics,21,3
