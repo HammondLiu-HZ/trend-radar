@@ -67941,3 +67941,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-27T23:39:29.331723+00:00,51074359,48,Google DeepMind: From AGI to ASI,14,4
 2026-12-27T23:39:29.331723+00:00,51079135,49,Inigo Quilez – Coding a procedural brick tower (SDF),3,1
 2026-12-27T23:39:29.331723+00:00,51063954,50,Proxmox VE flaw lets container console users run commands as root on the host,215,100
+2026-12-28T05:54:32.147528+00:00,51080048,1,M4 Max on Linux: up to 2.8× the battery life,331,174
+2026-12-28T05:54:32.147528+00:00,51081074,2,Writing Leads to Thinking,115,17
+2026-12-28T05:54:32.147528+00:00,51074546,3,"Pulling up the ladder, locking down the future",1292,574
+2026-12-28T05:54:32.147528+00:00,51080837,4,Anthropic engineer confirms putting a trojan in Claude Desktop,720,192
+2026-12-28T05:54:32.147528+00:00,51081476,5,University of Arizona Systems Down After Cybersecurity Incident,31,3
+2026-12-28T05:54:32.147528+00:00,51080177,6,Ask HN: What are you building in your Christmas holidays?,62,131
+2026-12-28T05:54:32.147528+00:00,51079983,7,"Ansible Galaxy down over 24 hours, no ETA for recovery",113,43
+2026-12-28T05:54:32.147528+00:00,51079804,8,AI in 2050: Three obsessions and a utopia,83,50
+2026-12-28T05:54:32.147528+00:00,51075712,9,JSON Huang: an algorithm for parsing JSON on GPUs,529,94
+2026-12-28T05:54:32.147528+00:00,51080492,10,Researchers use RH lean formalization to leap frog Qwens's math abilities,63,29
+2026-12-28T05:54:32.147528+00:00,51081936,11,FM Radio Cartridge for Game Boy,12,1
+2026-12-28T05:54:32.147528+00:00,51079811,12,Running neural nets in Super Mario Bros. via arbitrary code execution,63,15
+2026-12-28T05:54:32.147528+00:00,51072633,13,New Collision Attacks on SHA-512,581,176
+2026-12-28T05:54:32.147528+00:00,51080911,14,My Little Software Factory,30,13
+2026-12-28T05:54:32.147528+00:00,51080118,15,Why people don't use RSS readers,82,40
+2026-12-28T05:54:32.147528+00:00,51058395,16,The Fate of Classics,14,3
+2026-12-28T05:54:32.147528+00:00,51045308,17,Everything I know about arithmetic tensor geometry,149,40
+2026-12-28T05:54:32.147528+00:00,51073734,18,Tinyapps.org: catalog of <1.44MB software for Windows and Mac,361,76
+2026-12-28T05:54:32.147528+00:00,51073598,19,"Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",387,302
+2026-12-28T05:54:32.147528+00:00,51074580,20,Model_Citizens: 40th Chaos Communication Congress,244,112
+2026-12-28T05:54:32.147528+00:00,51081274,21,Show HN: Multiplayer ADE for Teams Alignment,9,1
+2026-12-28T05:54:32.147528+00:00,51061178,22,Ove-the-Air Computation Uses Interference to Crunch Data,17,0
+2026-12-28T05:54:32.147528+00:00,51036952,23,DotMatrix: A coding font struck dot by dot,5,1
+2026-12-28T05:54:32.147528+00:00,51072336,24,Asahi Linux Progress Linux 7.4,484,197
+2026-12-28T05:54:32.147528+00:00,51079241,25,"Anthropic engineer: ""Claude should be allowed to kill in some circumstances""",201,200
+2026-12-28T05:54:32.147528+00:00,51079145,26,Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10,47,1
+2026-12-28T05:54:32.147528+00:00,51080516,27,How to make atomically precise materials,10,1
+2026-12-28T05:54:32.147528+00:00,51076855,28,New stool test detects 90% of colorectal cancer cases,351,132
+2026-12-28T05:54:32.147528+00:00,51023882,29,I built a camera lens that works like the human eye [video],165,16
+2026-12-28T05:54:32.147528+00:00,51072509,30,"He was one of the world’s most wanted men, so he bought a west African country",335,179
+2026-12-28T05:54:32.147528+00:00,51082303,31,Ask HN: What does AI 2.0 look like?,4,1
+2026-12-28T05:54:32.147528+00:00,51035710,32,I spent 4 days trying to fake a human mouse,370,108
+2026-12-28T05:54:32.147528+00:00,51076992,33,"Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",75,18
+2026-12-28T05:54:32.147528+00:00,51075346,34,Jucheware: The Everyday Software of North Korean IT Workers [video],86,15
+2026-12-28T05:54:32.147528+00:00,51042938,35,Frequency Modulation Synthesis,55,2
+2026-12-28T05:54:32.147528+00:00,51036693,36,"Tailremote, a WebRTC desktop streaming that fits on a floppy",139,39
+2026-12-28T05:54:32.147528+00:00,51042946,37,The Art and Architecture of the Temporary Barricade (2016),10,0
+2026-12-28T05:54:32.147528+00:00,51071146,38,Dav1d 1.6.0 Concorde,263,54
+2026-12-28T05:54:32.147528+00:00,51053626,39,"Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay",61,5
+2026-12-28T05:54:32.147528+00:00,51024725,40,Predictive store forwarding on Zen 3,58,16
+2026-12-28T05:54:32.147528+00:00,51077249,41,AI debt insurance cost surges to record level,211,150
+2026-12-28T05:54:32.147528+00:00,51081153,42,Solaris gets closer to sunset as Oracle ends support for all but 1 version,23,5
+2026-12-28T05:54:32.147528+00:00,51080991,43,"Virtua Fighter: Unused Graphics and Models, and More",4,0
+2026-12-28T05:54:32.147528+00:00,51070087,44,"Meta-review identifies what works and what doesn't, to reduce crime and violence",235,468
+2026-12-28T05:54:32.147528+00:00,51073273,45,"Ask HN: What is your favorite deep, elegant, or beautiful explanation?",388,403
+2026-12-28T05:54:32.147528+00:00,51035138,46,You Can't Force People to Fix Things: An Interview with Colin Percival,183,86
+2026-12-28T05:54:32.147528+00:00,51070142,47,Dither is a programming language for creative coding,195,49
+2026-12-28T05:54:32.147528+00:00,51062875,48,Frontier AI arrives in laptop-sized open models approximately 11 months later,1177,466
+2026-12-28T05:54:32.147528+00:00,51072023,49,"Japan's word of the year is 'gyurareru', a term for losing your job to AI",540,266
+2026-12-28T05:54:32.147528+00:00,51080110,50,"My 2 year attempt at a ""perfect"" shell",5,0
