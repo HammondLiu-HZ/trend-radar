@@ -67991,3 +67991,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-28T05:54:32.147528+00:00,51062875,48,Frontier AI arrives in laptop-sized open models approximately 11 months later,1177,466
 2026-12-28T05:54:32.147528+00:00,51072023,49,"Japan's word of the year is 'gyurareru', a term for losing your job to AI",540,266
 2026-12-28T05:54:32.147528+00:00,51080110,50,"My 2 year attempt at a ""perfect"" shell",5,0
+2026-12-28T16:12:25.966272+00:00,51087429,1,OpenSSH 10.7 Released,238,42
+2026-12-28T16:12:25.966272+00:00,51086663,2,SomebodyGPT – Humans Replace AI,238,122
+2026-12-28T16:12:25.966272+00:00,51083345,3,I'm Exhausted,1731,697
+2026-12-28T16:12:25.966272+00:00,51086990,4,A SpaceX Odyssey: Hacking the Starlink User Terminal,100,11
+2026-12-28T16:12:25.966272+00:00,51086611,5,Anthropic is stealing researchers' work worldwide–and banning their accounts,589,165
+2026-12-28T16:12:25.966272+00:00,51036649,6,A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test,42,18
+2026-12-28T16:12:25.966272+00:00,51089265,7,QBasically,10,0
+2026-12-28T16:12:25.966272+00:00,51081074,8,Writing Leads to Thinking,646,149
+2026-12-28T16:12:25.966272+00:00,51086720,9,FastAPI now supports MCP (powered by FastMCP),79,21
+2026-12-28T16:12:25.966272+00:00,51080048,10,M4 Max on Linux: up to 2.8× the battery life,662,331
+2026-12-28T16:12:25.966272+00:00,51084462,11,NetHack 5.0.1,134,37
+2026-12-28T16:12:25.966272+00:00,51084032,12,Joining Thinking Machines,133,49
+2026-12-28T16:12:25.966272+00:00,51055323,13,Show HN: Outfit – Portable Ruby for Computers and Smartphones,5,0
+2026-12-28T16:12:25.966272+00:00,51054311,14,Fsend – Computer-to-computer file transfer,43,29
+2026-12-28T16:12:25.966272+00:00,51085572,15,"Scientists found the missing nutrients bees need, boosting colonies up to 15x",211,65
+2026-12-28T16:12:25.966272+00:00,51089303,16,Magic the Gathering and D&D staff have unionized,18,1
+2026-12-28T16:12:25.966272+00:00,51041372,17,Using Codex for echolocation on a Pixel 8,65,15
+2026-12-28T16:12:25.966272+00:00,51081476,18,University of Arizona Systems Down After Cybersecurity Incident,183,17
+2026-12-28T16:12:25.966272+00:00,51079885,19,Unbricking a Fiio Echo Mini,7,2
+2026-12-28T16:12:25.966272+00:00,51087392,20,Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account,15,1
+2026-12-28T16:12:25.966272+00:00,51080837,21,Anthropic engineer confirms putting a trojan in Claude Desktop,2130,598
+2026-12-28T16:12:25.966272+00:00,51085372,22,I Give Up on Games,345,319
+2026-12-28T16:12:25.966272+00:00,51085152,23,Exploring CPU Caches,40,7
+2026-12-28T16:12:25.966272+00:00,51080177,24,Ask HN: What are you building in your Christmas holidays?,192,512
+2026-12-28T16:12:25.966272+00:00,51079983,25,"Ansible Galaxy down over 24 hours, no ETA for recovery",201,84
+2026-12-28T16:12:25.966272+00:00,51075712,26,JSON Huang: an algorithm for parsing JSON on GPUs,626,106
+2026-12-28T16:12:25.966272+00:00,51085553,27,Insecure RSA Keys in China's Passport-Issuing Certificates,136,12
+2026-12-28T16:12:25.966272+00:00,51050612,28,Simulating audio effects with SPICE (2013),14,2
+2026-12-28T16:12:25.966272+00:00,51027024,29,A 3.7B-year-old continental core in Botswana is rewriting plate tectonics,69,6
+2026-12-28T16:12:25.966272+00:00,51074546,30,"Pulling up the ladder, locking down the future",1594,663
+2026-12-28T16:12:25.966272+00:00,51081936,31,FM Radio Cartridge for Game Boy,142,15
+2026-12-28T16:12:25.966272+00:00,51080492,32,Researchers use RH lean formalization to leap frog Qwens's math abilities,147,62
+2026-12-28T16:12:25.966272+00:00,51080911,33,My Little Software Factory,135,59
+2026-12-28T16:12:25.966272+00:00,51074580,34,Model_Citizens: 40th Chaos Communication Congress,287,132
+2026-12-28T16:12:25.966272+00:00,51079804,35,AI in 2050: Three obsessions and a utopia,171,125
+2026-12-28T16:12:25.966272+00:00,51073598,36,"Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",424,329
+2026-12-28T16:12:25.966272+00:00,51038736,37,My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle,53,14
+2026-12-28T16:12:25.966272+00:00,51045308,38,Everything I know about arithmetic tensor geometry,192,52
+2026-12-28T16:12:25.966272+00:00,51079811,39,Running neural nets in Super Mario Bros. via arbitrary code execution,103,30
+2026-12-28T16:12:25.966272+00:00,51079241,40,"Anthropic engineer: ""Claude should be allowed to kill in some circumstances""",530,371
+2026-12-28T16:12:25.966272+00:00,51058395,41,The Fate of Classics,56,17
+2026-12-28T16:12:25.966272+00:00,51083908,42,Playing Chess with Astra and Fable,120,61
+2026-12-28T16:12:25.966272+00:00,51088536,43,"Today, a tale of two cults, and the valuable technologies they almost destroyed",6,2
+2026-12-28T16:12:25.966272+00:00,51088828,44,Why AI labs want to slow down,5,1
+2026-12-28T16:12:25.966272+00:00,51036952,45,DotMatrix: A coding font struck dot by dot,30,4
+2026-12-28T16:12:25.966272+00:00,51072509,46,"He was one of the world’s most wanted men, so he bought a west African country",373,194
+2026-12-28T16:12:25.966272+00:00,51072633,47,New Collision Attacks on SHA-512,640,197
+2026-12-28T16:12:25.966272+00:00,51035710,48,I spent 4 days trying to fake a human mouse,390,119
+2026-12-28T16:12:25.966272+00:00,51080118,49,Why people don't use RSS readers,199,110
+2026-12-28T16:12:25.966272+00:00,51050531,50,Got a New Phone? Here's How to Melt Your Old One with Thermite,25,15
