@@ -68041,3 +68041,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-28T16:12:25.966272+00:00,51035710,48,I spent 4 days trying to fake a human mouse,390,119
 2026-12-28T16:12:25.966272+00:00,51080118,49,Why people don't use RSS readers,199,110
 2026-12-28T16:12:25.966272+00:00,51050531,50,Got a New Phone? Here's How to Melt Your Old One with Thermite,25,15
+2026-12-29T00:55:31.887844+00:00,51093837,1,Time to DeClaude,1063,230
+2026-12-29T00:55:31.887844+00:00,51093501,2,Linux man-pages are no longer maintained due to lack of funding,560,272
+2026-12-29T00:55:31.887844+00:00,51093851,3,Check if Claude's trojan ran on your device,611,190
+2026-12-29T00:55:31.887844+00:00,51095595,4,New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike,122,48
+2026-12-29T00:55:31.887844+00:00,51093899,5,Fraude – Anthropic Wall of Shame,346,72
+2026-12-29T00:55:31.887844+00:00,51090336,6,Claymation with Three.js,576,101
+2026-12-29T00:55:31.887844+00:00,51092981,7,What will enter the public domain in 2027?,264,76
+2026-12-29T00:55:31.887844+00:00,51090466,8,Major breach of Ansible's official registry,424,97
+2026-12-29T00:55:31.887844+00:00,51093131,9,The Mind of a DeepSeek Engineer,256,136
+2026-12-29T00:55:31.887844+00:00,51093891,10,Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders,101,30
+2026-12-29T00:55:31.887844+00:00,51095482,11,"The CIA's Covert Playbook in Cuba: An ""Amtrunk"" Precedent",49,39
+2026-12-29T00:55:31.887844+00:00,51087429,12,OpenSSH 10.7,503,136
+2026-12-29T00:55:31.887844+00:00,51092939,13,Mosquito biting preferences at a large music festival,109,60
+2026-12-29T00:55:31.887844+00:00,51095312,14,"The recovery of the Morris Worm's original source code, after 38 years",57,12
+2026-12-29T00:55:31.887844+00:00,51093092,15,Old cRPGs on a Cheap Plastic Handheld,80,26
+2026-12-29T00:55:31.887844+00:00,51069475,16,Lockfree Programming: A Mental Model,23,2
+2026-12-29T00:55:31.887844+00:00,51094636,17,"Show HN: Stem Fission, a new music source separation model",44,10
+2026-12-29T00:55:31.887844+00:00,51096845,18,Inference Cooperative,6,2
+2026-12-29T00:55:31.887844+00:00,51093845,19,Beyond the Git bottleneck: scaling Git on any server,44,9
+2026-12-29T00:55:31.887844+00:00,51036649,20,A new A.I. find in a 1968 photo from space: The flash of a nuclear test,244,89
+2026-12-29T00:55:31.887844+00:00,51089265,21,QBasically,210,87
+2026-12-29T00:55:31.887844+00:00,51086990,22,A SpaceX Odyssey: Hacking the Starlink User Terminal,278,64
+2026-12-29T00:55:31.887844+00:00,51093827,23,Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises,58,11
+2026-12-29T00:55:31.887844+00:00,51086611,24,Anthropic is stealing researchers' work and banning their accounts?,1791,523
+2026-12-29T00:55:31.887844+00:00,51096951,25,Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser,4,0
+2026-12-29T00:55:31.887844+00:00,51080837,26,Anthropic engineer confirms putting a trojan in Claude Desktop,2880,757
+2026-12-29T00:55:31.887844+00:00,51095170,27,Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video],19,0
+2026-12-29T00:55:31.887844+00:00,51093486,28,OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI,26,1
+2026-12-29T00:55:31.887844+00:00,51096046,29,Progress in the slow removal of high memory,8,0
+2026-12-29T00:55:31.887844+00:00,51083354,30,US launches airstrikes on Cuba,869,1973
+2026-12-29T00:55:31.887844+00:00,51065739,31,Biology won't fall to AI the way math did,122,201
+2026-12-29T00:55:31.887844+00:00,51086720,32,FastAPI now supports MCP (powered by FastMCP),196,44
+2026-12-29T00:55:31.887844+00:00,51093184,33,"Tell HN: Read more ""noob"" stories and comments",64,21
+2026-12-29T00:55:31.887844+00:00,51090522,34,File descriptors with strings attached,62,12
+2026-12-29T00:55:31.887844+00:00,51084462,35,NetHack 5.0.1,218,65
+2026-12-29T00:55:31.887844+00:00,51083908,36,Playing chess with Astra and Fable,180,90
+2026-12-29T00:55:31.887844+00:00,51055323,37,Show HN: Outfit – Portable Ruby for Computers and Smartphones,51,11
+2026-12-29T00:55:31.887844+00:00,51061716,38,Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf],17,1
+2026-12-29T00:55:31.887844+00:00,51096430,39,American companies must protect 'open-weight' AI from regulatory capture,12,2
+2026-12-29T00:55:31.887844+00:00,51090253,40,Geoffrey Hinton wants open weights banned,260,350
+2026-12-29T00:55:31.887844+00:00,51091536,41,"Mistral AI discloses breach, asks users to rotate credentials",143,24
+2026-12-29T00:55:31.887844+00:00,51084032,42,Joining Thinking Machines,190,71
+2026-12-29T00:55:31.887844+00:00,51081074,43,Writing Leads to Thinking,801,188
+2026-12-29T00:55:31.887844+00:00,51054311,44,Fsend – Computer-to-computer file transfer,90,50
+2026-12-29T00:55:31.887844+00:00,51085572,45,"Scientists found the missing nutrients bees need, boosting colonies up to 15x",383,122
+2026-12-29T00:55:31.887844+00:00,51066865,46,R12288 Coordinates to Die (From the Antikythera Journal),22,2
+2026-12-29T00:55:31.887844+00:00,51095831,47,Hit a Guardrail- File a Chargeback,8,5
+2026-12-29T00:55:31.887844+00:00,51075712,48,JSON Huang: an algorithm for parsing JSON on GPUs,652,111
+2026-12-29T00:55:31.887844+00:00,51091408,49,The Hidden Corruption of Society,20,5
+2026-12-29T00:55:31.887844+00:00,51093215,50,CVE-2026-126983 – Windows SMB 3.1.1 AES-128-GMAC signing nonce reuse PoC,10,1
