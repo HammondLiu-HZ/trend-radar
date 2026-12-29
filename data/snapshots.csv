@@ -68141,3 +68141,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-29T08:03:07.186913+00:00,51075712,48,JSON Huang: an algorithm for parsing JSON on GPUs,658,111
 2026-12-29T08:03:07.186913+00:00,51095170,49,Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video],29,0
 2026-12-29T08:03:07.186913+00:00,51098489,50,What We Do for a Living,9,1
+2026-12-29T17:04:42.525730+00:00,51104011,1,Google says attacker copied Gemini 4 Hydrogen and Carbon code,699,392
+2026-12-29T17:04:42.525730+00:00,51105330,2,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",106,29
+2026-12-29T17:04:42.525730+00:00,51102198,3,Sony updates PlayStation privacy policy with AI rules users can't opt out of,483,257
+2026-12-29T17:04:42.525730+00:00,51104266,4,"Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",101,47
+2026-12-29T17:04:42.525730+00:00,51102377,5,Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis,152,101
+2026-12-29T17:04:42.525730+00:00,51104148,6,I'm starting to feel like I need a lawyer present when talking to Claude,333,147
+2026-12-29T17:04:42.525730+00:00,51101836,7,Times the US military tried to shoot down the planet Venus,218,47
+2026-12-29T17:04:42.525730+00:00,51063549,8,Taming Reward Seeking in Inkling 2 Small and Mini,118,18
+2026-12-29T17:04:42.525730+00:00,51069843,9,PocketNT: Run Windows on ARM64 programs natively on Android,38,8
+2026-12-29T17:04:42.525730+00:00,51097277,10,The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages,15,1
+2026-12-29T17:04:42.525730+00:00,51097445,11,Removing a fraud prevention test from Claude,1005,700
+2026-12-29T17:04:42.525730+00:00,51106023,12,Building language models from scratch [video],9,0
+2026-12-29T17:04:42.525730+00:00,51064980,13,Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%,46,41
+2026-12-29T17:04:42.525730+00:00,51097527,14,OpenRouter for Uncensored Models,603,199
+2026-12-29T17:04:42.525730+00:00,51101985,15,Anthropic removes Claude feature that silently scanned your devices,408,152
+2026-12-29T17:04:42.525730+00:00,51104907,16,"What is ""Glistening Summit""? Evidence of more fingerprinting inside Claude",67,6
+2026-12-29T17:04:42.525730+00:00,51104927,17,"Be careful, you cannot trust vibe coded projects even if they are open source",102,78
+2026-12-29T17:04:42.525730+00:00,51104987,18,"In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",44,34
+2026-12-29T17:04:42.525730+00:00,51093131,19,The Mind of a DeepSeek Engineer,825,394
+2026-12-29T17:04:42.525730+00:00,51046697,20,ReBIOS: Get legacy BIOS back on UEFI-only systems,86,35
+2026-12-29T17:04:42.525730+00:00,51092981,21,What will enter the public domain in 2027?,566,217
+2026-12-29T17:04:42.525730+00:00,51104263,22,1700 rave tapes uploaded to the Internet Archive,60,16
+2026-12-29T17:04:42.525730+00:00,51104172,23,"Ask HN: With cheap cracked LLMs – will jailbreaking ""freemium"" services bloom?",36,36
+2026-12-29T17:04:42.525730+00:00,51098599,24,Gratitude in the Time of Private Equity,184,81
+2026-12-29T17:04:42.525730+00:00,51095312,25,"The recovery of the Morris Worm's original source code, after 38 years",338,66
+2026-12-29T17:04:42.525730+00:00,51097400,26,Humane,316,118
+2026-12-29T17:04:42.525730+00:00,51085018,27,"Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",95,43
+2026-12-29T17:04:42.525730+00:00,51093837,28,Time to DeClaude,1972,489
+2026-12-29T17:04:42.525730+00:00,51087520,29,ESPC386: An ESP32-Powered PC Emulator,76,18
+2026-12-29T17:04:42.525730+00:00,51093851,30,Check if Claude Desktop's hidden device check ran on your computer,1092,369
+2026-12-29T17:04:42.525730+00:00,51071582,31,NetBSD: The operating system that refuses to retire,156,86
+2026-12-29T17:04:42.525730+00:00,51099304,32,32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta,80,25
+2026-12-29T17:04:42.525730+00:00,51106088,33,AI Company Thinks It Should Run the World [video],9,1
+2026-12-29T17:04:42.525730+00:00,51086682,34,Sinclair's Mysterious Japanese Laptop,63,14
+2026-12-29T17:04:42.525730+00:00,51105758,35,Wyoming cyber attacks prompt state of emergency,8,1
+2026-12-29T17:04:42.525730+00:00,51101800,36,Anthropic has lost the plot,120,23
+2026-12-29T17:04:42.525730+00:00,51093501,37,Linux man-pages are no longer maintained due to lack of funding,964,427
+2026-12-29T17:04:42.525730+00:00,51105698,38,Anthropic ignores training opt-out if your account is flagged for safety review,16,1
+2026-12-29T17:04:42.525730+00:00,51084377,39,Milk and Cookies: An Abstract Algebra,67,5
+2026-12-29T17:04:42.525730+00:00,51069475,40,Lockfree Programming: A Mental Model,203,62
+2026-12-29T17:04:42.525730+00:00,51063393,41,Orbit verticality and size as predictors of vertical pupils in nocturnal mammals,9,2
+2026-12-29T17:04:42.525730+00:00,51090336,42,Claymation with Three.js,940,155
+2026-12-29T17:04:42.525730+00:00,51092939,43,Mosquito biting preferences at a large music festival,236,145
+2026-12-29T17:04:42.525730+00:00,51096845,44,Inference Cooperative,121,20
+2026-12-29T17:04:42.525730+00:00,51089265,45,QBasically,288,106
+2026-12-29T17:04:42.525730+00:00,51099356,46,rm -rf /usr (2011),138,71
+2026-12-29T17:04:42.525730+00:00,51098063,47,DeFormer: Latent-Based Music Source Separation Beyond Four Stems,74,24
+2026-12-29T17:04:42.525730+00:00,51090466,48,Major breach of Ansible's official registry,636,181
+2026-12-29T17:04:42.525730+00:00,51106155,49,Alphabet Inc. 8-K: Material Cybersecurity Incidents,3,0
+2026-12-29T17:04:42.525730+00:00,51079151,50,Show HN: gpucc – An experimental fully GPU-based C compiler,94,53
