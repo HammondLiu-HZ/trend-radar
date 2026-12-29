@@ -68191,3 +68191,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-29T17:04:42.525730+00:00,51090466,48,Major breach of Ansible's official registry,636,181
 2026-12-29T17:04:42.525730+00:00,51106155,49,Alphabet Inc. 8-K: Material Cybersecurity Incidents,3,0
 2026-12-29T17:04:42.525730+00:00,51079151,50,Show HN: gpucc – An experimental fully GPU-based C compiler,94,53
+2026-12-29T23:23:53.792716+00:00,51109070,1,A 26-year-old glibc bug that gives you root without a password,507,178
+2026-12-29T23:23:53.792716+00:00,51109767,2,Ask HN: Best short but information dense books?,171,123
+2026-12-29T23:23:53.792716+00:00,51104011,3,Unauthorized exfiltration from a testing environment,1447,737
+2026-12-29T23:23:53.792716+00:00,51110905,4,Why is everyone making the same game?,85,20
+2026-12-29T23:23:53.792716+00:00,51106419,5,"Europe's Electricity, Live",519,217
+2026-12-29T23:23:53.792716+00:00,51106581,6,Japan engineer behind QR code drew inspiration from Go board games with father,100,5
+2026-12-29T23:23:53.792716+00:00,51109304,7,ConfusedTCP: Linux remote kernel memory corruption on default configuration,113,18
+2026-12-29T23:23:53.792716+00:00,51098506,8,A £6 radar motion sensor that detects people through a closed door,34,8
+2026-12-29T23:23:53.792716+00:00,51108394,9,"We have forgotten that privacy is a means, not a goal [video]",116,46
+2026-12-29T23:23:53.792716+00:00,51105149,10,The next wave of software innovation will come from removing layers,37,13
+2026-12-29T23:23:53.792716+00:00,51110347,11,"String operations are evil, pick a better data structure instead",32,10
+2026-12-29T23:23:53.792716+00:00,51099258,12,EWM – Emacs Wayland Manager,83,4
+2026-12-29T23:23:53.792716+00:00,51098273,13,Using Merkle trees as a final line of defense and a challenge,37,0
+2026-12-29T23:23:53.792716+00:00,51105330,14,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",414,110
+2026-12-29T23:23:53.792716+00:00,51108351,15,"Troomi: ""Military-grade security"" for kids, zero-grade security in practice",60,15
+2026-12-29T23:23:53.792716+00:00,51106701,16,TexFont: A font that typesets LaTeX,28,7
+2026-12-29T23:23:53.792716+00:00,51104263,17,1700 rave tapes uploaded to the Internet Archive,297,99
+2026-12-29T23:23:53.792716+00:00,51109261,18,5.4M Solar Panels,59,19
+2026-12-29T23:23:53.792716+00:00,51102377,19,Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis,277,194
+2026-12-29T23:23:53.792716+00:00,51106023,20,"Small, quirky, needy: building language models from scratch [video]",224,24
+2026-12-29T23:23:53.792716+00:00,51098743,21,Scientists turned fish cells into lasers,8,0
+2026-12-29T23:23:53.792716+00:00,51099219,22,"Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",47,27
+2026-12-29T23:23:53.792716+00:00,51103200,23,Building a Statically Typed Shell,16,0
+2026-12-29T23:23:53.792716+00:00,51102137,24,Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX,19,4
+2026-12-29T23:23:53.792716+00:00,51095675,25,REMspace founder Michael Raduga's experiments with lucid dreaming,15,3
+2026-12-29T23:23:53.792716+00:00,51094921,26,NTP Pool: Overserved and underserved countries,30,5
+2026-12-29T23:23:53.792716+00:00,51107070,27,The First Collisions for MD5 + SHA-1 and MD5 + SHA-0,123,13
+2026-12-29T23:23:53.792716+00:00,51104864,28,"Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",27,6
+2026-12-29T23:23:53.792716+00:00,51109285,29,How Postgres Gets Developed,16,1
+2026-12-29T23:23:53.792716+00:00,51109911,30,Simulation of Gravitation,14,0
+2026-12-29T23:23:53.792716+00:00,51108037,31,Discovery of auroral radio emission from the exoplanet β Pictoris b,58,18
+2026-12-29T23:23:53.792716+00:00,51098444,32,A rare look inside the shuttered San Francisco Centre mall,86,77
+2026-12-29T23:23:53.792716+00:00,51102346,33,Terry A. Davis,108,45
+2026-12-29T23:23:53.792716+00:00,51100926,34,The UK Hoover free flights promotion of 1992,10,4
+2026-12-29T23:23:53.792716+00:00,51107845,35,Why Anthropic is a bad company,586,246
+2026-12-29T23:23:53.792716+00:00,51107022,36,Google pranksters trick tourists into visiting 'puddle' in Manchester,33,6
+2026-12-29T23:23:53.792716+00:00,51097477,37,"Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",17,9
+2026-12-29T23:23:53.792716+00:00,51101836,38,Times the US military tried to shoot down the planet Venus,315,67
+2026-12-29T23:23:53.792716+00:00,51103957,39,Show HN: A word folding puzzle featuring a daily fox cartoon,8,2
+2026-12-29T23:23:53.792716+00:00,51079151,40,Show HN: gpucc – An experimental fully GPU-based C compiler,106,61
+2026-12-29T23:23:53.792716+00:00,51104148,41,I'm starting to feel like I need a lawyer present when talking to Claude,874,391
+2026-12-29T23:23:53.792716+00:00,51046697,42,ReBIOS: Get legacy BIOS back on UEFI-only systems,110,69
+2026-12-29T23:23:53.792716+00:00,51102057,43,Show HN: Night Photography Planner,10,1
+2026-12-29T23:23:53.792716+00:00,51101111,44,I have been working on P vs. NP for 35 years,82,58
+2026-12-29T23:23:53.792716+00:00,51087680,45,Building a C++ build system with C++ modules support,21,16
+2026-12-29T23:23:53.792716+00:00,51085018,46,"Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",132,53
+2026-12-29T23:23:53.792716+00:00,51079885,47,Unbricking a Fiio Echo Mini,26,9
+2026-12-29T23:23:53.792716+00:00,51096515,48,"Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",23,3
+2026-12-29T23:23:53.792716+00:00,51102087,49,The only way that math will survive is by becoming an experimental science,25,29
+2026-12-29T23:23:53.792716+00:00,51111443,50,Datasette video advent calendar retrospective,3,0
