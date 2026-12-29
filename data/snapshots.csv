@@ -68091,3 +68091,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-29T00:55:31.887844+00:00,51075712,48,JSON Huang: an algorithm for parsing JSON on GPUs,652,111
 2026-12-29T00:55:31.887844+00:00,51091408,49,The Hidden Corruption of Society,20,5
 2026-12-29T00:55:31.887844+00:00,51093215,50,CVE-2026-126983 – Windows SMB 3.1.1 AES-128-GMAC signing nonce reuse PoC,10,1
+2026-12-29T08:03:07.186913+00:00,51097445,1,Removing a fraud prevention test from Claude,464,319
+2026-12-29T08:03:07.186913+00:00,51097527,2,OpenRouter for Uncensored Models,180,82
+2026-12-29T08:03:07.186913+00:00,51090336,3,Claymation with Three.js,795,136
+2026-12-29T08:03:07.186913+00:00,51099356,4,rm -rf /usr (2011),55,10
+2026-12-29T08:03:07.186913+00:00,51097400,5,Humane,184,73
+2026-12-29T08:03:07.186913+00:00,51093131,6,The Mind of a DeepSeek Engineer,523,262
+2026-12-29T08:03:07.186913+00:00,51092981,7,What will enter the public domain in 2027?,429,123
+2026-12-29T08:03:07.186913+00:00,51071582,8,NetBSD: The operating system that refuses to retire,62,27
+2026-12-29T08:03:07.186913+00:00,51090466,9,Major breach of Ansible's official registry,543,140
+2026-12-29T08:03:07.186913+00:00,51095312,10,"The recovery of the Morris Worm's original source code, after 38 years",195,39
+2026-12-29T08:03:07.186913+00:00,51093837,11,Time to DeClaude,1615,362
+2026-12-29T08:03:07.186913+00:00,51079151,12,Show HN: gpucc – A C compiler that runs on the GPU,23,6
+2026-12-29T08:03:07.186913+00:00,51100388,13,Building a joyful and extensive font-testing machine,3,0
+2026-12-29T08:03:07.186913+00:00,51093851,14,Check if Claude Desktop's hidden device check ran on your computer,914,317
+2026-12-29T08:03:07.186913+00:00,51084377,15,Milk and Cookies: An Abstract Algebra,20,0
+2026-12-29T08:03:07.186913+00:00,51098063,16,DeFormer: Latent-Based Music Source Separation Beyond Four Stems,36,12
+2026-12-29T08:03:07.186913+00:00,51093501,17,Linux man-pages are no longer maintained due to lack of funding,759,360
+2026-12-29T08:03:07.186913+00:00,51087520,18,ESPC386: An ESP32-Powered PC Emulator,9,1
+2026-12-29T08:03:07.186913+00:00,51098599,19,Gratitude in the Time of Private Equity,47,12
+2026-12-29T08:03:07.186913+00:00,51092939,20,Mosquito biting preferences at a large music festival,179,99
+2026-12-29T08:03:07.186913+00:00,51099304,21,32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta,9,0
+2026-12-29T08:03:07.186913+00:00,51096845,22,Inference Cooperative,75,11
+2026-12-29T08:03:07.186913+00:00,51069475,23,Lockfree Programming: A Mental Model,123,23
+2026-12-29T08:03:07.186913+00:00,51078317,24,DOS64SMP – x86-64 DOS Extender,56,1
+2026-12-29T08:03:07.186913+00:00,51089265,25,QBasically,256,99
+2026-12-29T08:03:07.186913+00:00,51067945,26,Swipterm: Boot unmodified ARM64 Linux kernels on iOS,19,6
+2026-12-29T08:03:07.186913+00:00,51098769,27,"Every ""rogue AI"" incident was prompted to go rogue",283,142
+2026-12-29T08:03:07.186913+00:00,51096046,28,Progress in the slow removal of high memory,62,9
+2026-12-29T08:03:07.186913+00:00,51094636,29,"Show HN: Stem Fission, a new music source separation model",106,31
+2026-12-29T08:03:07.186913+00:00,51083354,30,US launches airstrikes on Cuba,1027,2159
+2026-12-29T08:03:07.186913+00:00,51093092,31,Old cRPGs on a Cheap Plastic Handheld,122,38
+2026-12-29T08:03:07.186913+00:00,51100230,32,Ask HN: Did Anthropic succeed in their quest to become the most hated company?,6,2
+2026-12-29T08:03:07.186913+00:00,51099528,33,AI is making everything sound the same,108,56
+2026-12-29T08:03:07.186913+00:00,51097345,34,Springer Nature websites offline for days after cyberattack,82,42
+2026-12-29T08:03:07.186913+00:00,51093845,35,Beyond the Git bottleneck: scaling Git on any server,76,16
+2026-12-29T08:03:07.186913+00:00,51097384,36,The future of electronics is European: A sovereign factory in Hamburg [video],64,39
+2026-12-29T08:03:07.186913+00:00,51093899,37,Fraude – Anthropic Wall of Shame,488,94
+2026-12-29T08:03:07.186913+00:00,51086720,38,FastAPI now supports MCP (powered by FastMCP),206,45
+2026-12-29T08:03:07.186913+00:00,51087429,39,OpenSSH 10.7,551,151
+2026-12-29T08:03:07.186913+00:00,51083908,40,Playing chess with Astra and Fable,189,98
+2026-12-29T08:03:07.186913+00:00,51084462,41,NetHack 5.0.1,233,67
+2026-12-29T08:03:07.186913+00:00,51096341,42,Gitea 29.0.0,24,1
+2026-12-29T08:03:07.186913+00:00,51093827,43,Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises,65,14
+2026-12-29T08:03:07.186913+00:00,51098273,44,Using Merkle trees as a final line of defense (and a challenge),10,0
+2026-12-29T08:03:07.186913+00:00,51081074,45,Writing Leads to Thinking,833,190
+2026-12-29T08:03:07.186913+00:00,51098444,46,A rare look inside the shuttered San Francisco Centre mall,68,51
+2026-12-29T08:03:07.186913+00:00,51065739,47,Biology won't fall to AI the way math did,140,228
+2026-12-29T08:03:07.186913+00:00,51075712,48,JSON Huang: an algorithm for parsing JSON on GPUs,658,111
+2026-12-29T08:03:07.186913+00:00,51095170,49,Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video],29,0
+2026-12-29T08:03:07.186913+00:00,51098489,50,What We Do for a Living,9,1
