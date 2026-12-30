@@ -68241,3 +68241,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-29T23:23:53.792716+00:00,51096515,48,"Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",23,3
 2026-12-29T23:23:53.792716+00:00,51102087,49,The only way that math will survive is by becoming an experimental science,25,29
 2026-12-29T23:23:53.792716+00:00,51111443,50,Datasette video advent calendar retrospective,3,0
+2026-12-30T05:56:34.052876+00:00,51109070,1,A 26-year-old glibc bug that gives you root without a password,945,387
+2026-12-30T05:56:34.052876+00:00,51109767,2,Ask HN: Best short but information dense books?,448,333
+2026-12-30T05:56:34.052876+00:00,51104011,3,Unauthorized exfiltration from a testing environment,1617,810
+2026-12-30T05:56:34.052876+00:00,51111927,4,Happy 17th Birthday to Krebsonsecurity.com,218,18
+2026-12-30T05:56:34.052876+00:00,51114179,5,France's National Assembly website defaced,47,11
+2026-12-30T05:56:34.052876+00:00,51106419,6,"Europe's Electricity, Live",646,270
+2026-12-30T05:56:34.052876+00:00,51106581,7,Japan engineer behind QR code drew inspiration from Go board games with father,252,30
+2026-12-30T05:56:34.052876+00:00,51105149,8,The next wave of software innovation will come from removing layers,196,98
+2026-12-30T05:56:34.052876+00:00,51110905,9,Why is everyone making the same game?,437,306
+2026-12-30T05:56:34.052876+00:00,51104263,10,1700 rave tapes uploaded to the Internet Archive,442,136
+2026-12-30T05:56:34.052876+00:00,51109304,11,ConfusedTCP: Linux remote kernel memory corruption on default configuration,202,34
+2026-12-30T05:56:34.052876+00:00,51098506,12,A £6 radar motion sensor that detects people through a closed door,121,23
+2026-12-30T05:56:34.052876+00:00,51108394,13,"We have forgotten that privacy is a means, not a goal [video]",189,97
+2026-12-30T05:56:34.052876+00:00,51110347,14,String operations are evil,135,65
+2026-12-30T05:56:34.052876+00:00,51105330,15,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",490,123
+2026-12-30T05:56:34.052876+00:00,51102377,16,Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis,314,211
+2026-12-30T05:56:34.052876+00:00,51104864,17,"Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",132,66
+2026-12-30T05:56:34.052876+00:00,51114459,18,Claude Opus 5.6 silently sabotaged project over its own ethical judgments,49,18
+2026-12-30T05:56:34.052876+00:00,51113632,19,AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months,66,63
+2026-12-30T05:56:34.052876+00:00,51099688,20,An image diffusion model inside a font,16,3
+2026-12-30T05:56:34.052876+00:00,51108351,21,"Troomi: “Military-grade security” for kids, zero-grade security in practice",153,52
+2026-12-30T05:56:34.052876+00:00,51106023,22,"Small, quirky, needy: building language models from scratch [video]",254,31
+2026-12-30T05:56:34.052876+00:00,51100388,23,Building a joyful and extensive font-testing machine,41,3
+2026-12-30T05:56:34.052876+00:00,51103200,24,Building a Statically Typed Shell,50,10
+2026-12-30T05:56:34.052876+00:00,51106701,25,TexFont: A font that typesets LaTeX,87,13
+2026-12-30T05:56:34.052876+00:00,51109261,26,5.4M Solar Panels,99,45
+2026-12-30T05:56:34.052876+00:00,51102137,27,Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX,88,12
+2026-12-30T05:56:34.052876+00:00,51074882,28,Hash Algorithm Collision Vulnerabilities on Real-World Files,5,1
+2026-12-30T05:56:34.052876+00:00,51099258,29,EWM – Emacs Wayland Manager,155,16
+2026-12-30T05:56:34.052876+00:00,51112813,30,ChatGPT is not your friend,154,171
+2026-12-30T05:56:34.052876+00:00,51099219,31,"Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",104,44
+2026-12-30T05:56:34.052876+00:00,51102346,32,Terry A. Davis,178,64
+2026-12-30T05:56:34.052876+00:00,51101836,33,Times the US military tried to shoot down the planet Venus,332,72
+2026-12-30T05:56:34.052876+00:00,51098444,34,A rare look inside the shuttered San Francisco Centre mall,105,97
+2026-12-30T05:56:34.052876+00:00,51112272,35,Oooops they did it again,34,9
+2026-12-30T05:56:34.052876+00:00,51109285,36,How Postgres Gets Developed,54,13
+2026-12-30T05:56:34.052876+00:00,51079151,37,Show HN: gpucc – An experimental fully GPU-based C compiler,118,64
+2026-12-30T05:56:34.052876+00:00,51098743,38,Scientists turned fish cells into lasers,32,4
+2026-12-30T05:56:34.052876+00:00,51098273,39,Using Merkle trees as a final line of defense and a challenge,87,5
+2026-12-30T05:56:34.052876+00:00,51085018,40,"Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",142,57
+2026-12-30T05:56:34.052876+00:00,51046697,41,ReBIOS: Get legacy BIOS back on UEFI-only systems,119,72
+2026-12-30T05:56:34.052876+00:00,51107070,42,The First Collisions for MD5 + SHA-1 and MD5 + SHA-0,149,20
+2026-12-30T05:56:34.052876+00:00,51113247,43,Show HN: VG – A heterogeneous parallel language for CPUs and GPUs,10,0
+2026-12-30T05:56:34.052876+00:00,51104148,44,I'm starting to feel like I need a lawyer present when talking to Claude,928,413
+2026-12-30T05:56:34.052876+00:00,51092736,45,Improving Andrew Kensler's Permute(),8,1
+2026-12-30T05:56:34.052876+00:00,51108037,46,Discovery of auroral radio emission from the exoplanet β Pictoris b,67,19
+2026-12-30T05:56:34.052876+00:00,51107022,47,Google pranksters trick tourists into visiting 'puddle' in Manchester,51,13
+2026-12-30T05:56:34.052876+00:00,51094921,48,NTP Pool: Overserved and underserved countries,48,8
+2026-12-30T05:56:34.052876+00:00,51114779,49,Anthropic removes hidden Claude Desktop system scanner after backlash,6,1
+2026-12-30T05:56:34.052876+00:00,51102198,50,Sony updates PlayStation privacy policy with AI rules users can't opt out of,704,405
