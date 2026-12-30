@@ -68291,3 +68291,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-30T05:56:34.052876+00:00,51094921,48,NTP Pool: Overserved and underserved countries,48,8
 2026-12-30T05:56:34.052876+00:00,51114779,49,Anthropic removes hidden Claude Desktop system scanner after backlash,6,1
 2026-12-30T05:56:34.052876+00:00,51102198,50,Sony updates PlayStation privacy policy with AI rules users can't opt out of,704,405
+2026-12-30T14:00:56.156460+00:00,51090202,1,Ask HN: Is requiring Full Disk Access for a coding test normal now?,549,357
+2026-12-30T14:00:56.156460+00:00,51117176,2,Show HN: Websites that closed for the holidays for security reasons,123,76
+2026-12-30T14:00:56.156460+00:00,51109070,3,A 26-year-old glibc bug that gives you root without a password,1223,539
+2026-12-30T14:00:56.156460+00:00,51102019,4,Why is it so hard to buy things that work? (2022),74,49
+2026-12-30T14:00:56.156460+00:00,51115843,5,"A fast, formally verified, and trustworthy Wasm compiler",118,40
+2026-12-30T14:00:56.156460+00:00,51109767,6,Ask HN: Best short but information dense books?,664,447
+2026-12-30T14:00:56.156460+00:00,51115249,7,Beating Neural Nets with Code,172,65
+2026-12-30T14:00:56.156460+00:00,51114459,8,Claude Opus 5.6 silently sabotaged project over its own ethical judgments,812,318
+2026-12-30T14:00:56.156460+00:00,51106419,9,"Europe's Electricity, Live",812,373
+2026-12-30T14:00:56.156460+00:00,51111927,10,Happy 17th Birthday to Krebsonsecurity.com,318,28
+2026-12-30T14:00:56.156460+00:00,51076195,11,ARMing Java: digging into an obscure hardware JVM,55,10
+2026-12-30T14:00:56.156460+00:00,51106581,12,Japan engineer behind QR code drew inspiration from Go board games with father,346,55
+2026-12-30T14:00:56.156460+00:00,51105149,13,The next wave of software innovation will come from removing layers,333,206
+2026-12-30T14:00:56.156460+00:00,51118354,14,"The end of coding, and the beginning of doing",38,36
+2026-12-30T14:00:56.156460+00:00,51094394,15,1700 rave tapes from 1988-1995 uploaded to Internet Archive,230,186
+2026-12-30T14:00:56.156460+00:00,51077779,16,A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank,10,3
+2026-12-30T14:00:56.156460+00:00,51073518,17,Ttf.wtf – Lying with Ligatures,67,36
+2026-12-30T14:00:56.156460+00:00,51104011,18,Unauthorized exfiltration from a testing environment,1705,855
+2026-12-30T14:00:56.156460+00:00,51114644,19,Beating Super Mario Bros. In Under 1 Minute,79,40
+2026-12-30T14:00:56.156460+00:00,51105330,20,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",560,140
+2026-12-30T14:00:56.156460+00:00,51098506,21,A £6 radar motion sensor that detects people through a closed door,181,41
+2026-12-30T14:00:56.156460+00:00,51104864,22,"Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",221,101
+2026-12-30T14:00:56.156460+00:00,51109304,23,ConfusedTCP: Linux remote kernel memory corruption on default configuration,265,43
+2026-12-30T14:00:56.156460+00:00,51108394,24,"We have forgotten that privacy is a means, not a goal [video]",239,145
+2026-12-30T14:00:56.156460+00:00,51110347,25,String operations are evil,214,108
+2026-12-30T14:00:56.156460+00:00,51108351,26,"Troomi: “Military-grade security” for kids, zero-grade security in practice",235,80
+2026-12-30T14:00:56.156460+00:00,51091116,27,The Usefulness of Useless Knowledge (1939),67,13
+2026-12-30T14:00:56.156460+00:00,51102137,28,Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX,152,40
+2026-12-30T14:00:56.156460+00:00,51106023,29,"Small, quirky, needy: building language models from scratch [video]",284,38
+2026-12-30T14:00:56.156460+00:00,51092945,30,Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf],22,12
+2026-12-30T14:00:56.156460+00:00,51118309,31,1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives,8,1
+2026-12-30T14:00:56.156460+00:00,51109261,32,5.4M Solar Panels,135,66
+2026-12-30T14:00:56.156460+00:00,51099688,33,An image diffusion model inside a font,53,7
+2026-12-30T14:00:56.156460+00:00,51110905,34,Why is everyone making the same game?,626,435
+2026-12-30T14:00:56.156460+00:00,51101836,35,Times the US military tried to shoot down the planet Venus,343,76
+2026-12-30T14:00:56.156460+00:00,51102346,36,Terry A. Davis,209,90
+2026-12-30T14:00:56.156460+00:00,51103200,37,Building a Statically Typed Shell,79,23
+2026-12-30T14:00:56.156460+00:00,51106701,38,TexFont: A font that typesets LaTeX,123,15
+2026-12-30T14:00:56.156460+00:00,51085018,39,"Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",148,57
+2026-12-30T14:00:56.156460+00:00,51099219,40,"Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",130,60
+2026-12-30T14:00:56.156460+00:00,51098444,41,A rare look inside the shuttered San Francisco Centre mall,115,106
+2026-12-30T14:00:56.156460+00:00,51046697,42,ReBIOS: Get legacy BIOS back on UEFI-only systems,128,79
+2026-12-30T14:00:56.156460+00:00,51099258,43,EWM – Emacs Wayland Manager,181,19
+2026-12-30T14:00:56.156460+00:00,51079151,44,Show HN: gpucc – An experimental fully GPU-based C compiler,128,67
+2026-12-30T14:00:56.156460+00:00,51117896,45,Claude is refusing to do a ton of math now,9,3
+2026-12-30T14:00:56.156460+00:00,51115721,46,Show HN:Immortal Chess,10,1
+2026-12-30T14:00:56.156460+00:00,51112813,47,ChatGPT is not your friend,230,257
+2026-12-30T14:00:56.156460+00:00,51104148,48,I'm starting to feel like I need a lawyer present when talking to Claude,976,432
+2026-12-30T14:00:56.156460+00:00,51107070,49,The First Collisions for MD5 + SHA-1 and MD5 + SHA-0,160,22
+2026-12-30T14:00:56.156460+00:00,51093600,50,Wayeb',11,1
