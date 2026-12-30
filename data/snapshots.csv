@@ -68341,3 +68341,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-30T14:00:56.156460+00:00,51104148,48,I'm starting to feel like I need a lawyer present when talking to Claude,976,432
 2026-12-30T14:00:56.156460+00:00,51107070,49,The First Collisions for MD5 + SHA-1 and MD5 + SHA-0,160,22
 2026-12-30T14:00:56.156460+00:00,51093600,50,Wayeb',11,1
+2026-12-30T23:28:10.139898+00:00,51125724,1,NIST – Cryptographic Algorithm Transitions,89,14
+2026-12-30T23:28:10.139898+00:00,51120999,2,Ladybird is now available for Windows,815,408
+2026-12-30T23:28:10.139898+00:00,51125003,3,Cryptography's Main-Character-Syndrome Problem,81,14
+2026-12-30T23:28:10.139898+00:00,51120884,4,"How LLMs work, an intuitive and visual guide",626,132
+2026-12-30T23:28:10.139898+00:00,51125212,5,"BBB(3, 3) > 10 ↑↑↑ 3",48,8
+2026-12-30T23:28:10.139898+00:00,51125868,6,How to Install Anubis on SteamOS,16,5
+2026-12-30T23:28:10.139898+00:00,51123718,7,"RSS is the best social media network/platform/protocol, here's why",255,90
+2026-12-30T23:28:10.139898+00:00,51121362,8,Down the USB-C rabbit hole,271,165
+2026-12-30T23:28:10.139898+00:00,51125566,9,"SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",26,3
+2026-12-30T23:28:10.139898+00:00,51120843,10,Shrooms.md – recreational drugs for your agent,340,112
+2026-12-30T23:28:10.139898+00:00,51125217,11,USG Follow-Up Joint Statement on Post Quantum Cryptography,93,23
+2026-12-30T23:28:10.139898+00:00,51123381,12,Terminal Graphics Kit,72,38
+2026-12-30T23:28:10.139898+00:00,51095175,13,We liberated WiFi-based distance measurement on the ESP32-C3 [video],15,1
+2026-12-30T23:28:10.139898+00:00,51123175,14,"Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",72,49
+2026-12-30T23:28:10.139898+00:00,51122861,15,My Dinner with Rasputin (1924),45,15
+2026-12-30T23:28:10.139898+00:00,51122943,16,Past Imperfect: The art of telling the full story,33,5
+2026-12-30T23:28:10.139898+00:00,51117176,17,A list of websites that are closed for the holidays,362,213
+2026-12-30T23:28:10.139898+00:00,51076195,18,ARMing Java: digging into an obscure hardware JVM,155,54
+2026-12-30T23:28:10.139898+00:00,51119282,19,Debunking the cats vs. snakes response time myth,95,73
+2026-12-30T23:28:10.139898+00:00,51122864,20,Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale,47,24
+2026-12-30T23:28:10.139898+00:00,51125001,21,AI is taking away my vacation,7,0
+2026-12-30T23:28:10.139898+00:00,51102497,22,Why Copenhagen is the coolest place to knit,24,20
+2026-12-30T23:28:10.139898+00:00,51115743,23,Surging electricity investment is transforming life in the global south,97,145
+2026-12-30T23:28:10.139898+00:00,51090202,24,Ask HN: Is requiring Full Disk Access for a coding test normal now?,1071,718
+2026-12-30T23:28:10.139898+00:00,51097477,25,"Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",70,21
+2026-12-30T23:28:10.139898+00:00,51125759,26,A Forge for Fossil Repositories,4,0
+2026-12-30T23:28:10.139898+00:00,51118740,27,"Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",169,49
+2026-12-30T23:28:10.139898+00:00,51121469,28,Withings' reverses banning GrapheneOS after pressure,206,57
+2026-12-30T23:28:10.139898+00:00,51119124,29,"'I'd like to speak to a human.' In California, that will soon be a right",498,270
+2026-12-30T23:28:10.139898+00:00,51122670,30,Ask HN: Which Linux distros are your favs?,58,111
+2026-12-30T23:28:10.139898+00:00,51077779,31,A rare portrait of the newsroom on the night the Titanic sank,163,109
+2026-12-30T23:28:10.139898+00:00,51076460,32,Spooky False Sharing at a Distance,55,1
+2026-12-30T23:28:10.139898+00:00,51121955,33,SpaceX used Anthropic AI to train Grok,405,349
+2026-12-30T23:28:10.139898+00:00,51097614,34,Marjorie Rice’s Secret Pentagons (2017),28,2
+2026-12-30T23:28:10.139898+00:00,51104448,35,SectorC: A C Compiler that fits in the 512 byte boot sector,96,8
+2026-12-30T23:28:10.139898+00:00,51099302,36,An Iron Will: The Hidden Risks of Cast Iron Beams (2005),27,3
+2026-12-30T23:28:10.139898+00:00,51094394,37,1700 rave tapes from 1988-1995 uploaded to Internet Archive,389,247
+2026-12-30T23:28:10.139898+00:00,51115843,38,"A fast, formally verified, and trustworthy Wasm compiler",197,65
+2026-12-30T23:28:10.139898+00:00,51125579,39,"After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",15,0
+2026-12-30T23:28:10.139898+00:00,51121923,40,All Oru woodburning stove monitors recalled,35,16
+2026-12-30T23:28:10.139898+00:00,51125610,41,Running Windows NT on a PlayStation 2,11,3
+2026-12-30T23:28:10.139898+00:00,51122353,42,The Mac I Want is Linux,16,9
+2026-12-30T23:28:10.139898+00:00,51122729,43,ReactOS introduces hardware resource assignment through arbiters,10,0
+2026-12-30T23:28:10.139898+00:00,51109070,44,A 26-year-old glibc bug that gives you root without a password,1390,629
+2026-12-30T23:28:10.139898+00:00,51121758,45,IBM ends U.S. visa sponsorship for most positions in its consulting division,242,200
+2026-12-30T23:28:10.139898+00:00,51118354,46,"The end of coding, and the beginning of doing",62,95
+2026-12-30T23:28:10.139898+00:00,51091612,47,'I'd rather go to prison than let anyone buy my art' Theodore Major,72,13
+2026-12-30T23:28:10.139898+00:00,51119713,48,Who Gets the Moon's Radio Spectrum?,71,44
+2026-12-30T23:28:10.139898+00:00,51104011,49,Unauthorized exfiltration from a testing environment,1754,866
+2026-12-30T23:28:10.139898+00:00,51123829,50,AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video],31,14
