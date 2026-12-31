@@ -68491,3 +68491,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-31T10:29:53.937801+00:00,51097477,48,"Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",92,26
 2026-12-31T10:29:53.937801+00:00,51129192,49,Anthropic Claude Desktop Privacy Class Action,27,1
 2026-12-31T10:29:53.937801+00:00,51109070,50,A 26-year-old glibc bug that gives you root without a password,1416,641
+2026-12-31T18:34:06.913226+00:00,51133672,1,ChatGPT Desktop uploads local code with training and analytics off,852,323
+2026-12-31T18:34:06.913226+00:00,51135759,2,"Most frontier labs are tracking you, and you cannot stop them",202,92
+2026-12-31T18:34:06.913226+00:00,51130170,3,Claude Sift Beacon Evidence,1225,412
+2026-12-31T18:34:06.913226+00:00,51135159,4,Nimony 6.0.0 – The final evolution of Nim,71,12
+2026-12-31T18:34:06.913226+00:00,51133629,5,Niri 26.12 Released,113,59
+2026-12-31T18:34:06.913226+00:00,51131787,6,Performance Prompts,196,34
+2026-12-31T18:34:06.913226+00:00,51132881,7,"""Good Enough"" Local Inference on Mac",151,96
+2026-12-31T18:34:06.913226+00:00,51103500,8,Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record,68,47
+2026-12-31T18:34:06.913226+00:00,51130763,9,Tell HN: Happy New Year,514,185
+2026-12-31T18:34:06.913226+00:00,51132740,10,"9,502 programming languages in one self-reproducing loop",118,74
+2026-12-31T18:34:06.913226+00:00,51133483,11,"US enacts first law banning prediction market contracts tied to war, terrorism",204,146
+2026-12-31T18:34:06.913226+00:00,51129807,12,"Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",215,65
+2026-12-31T18:34:06.913226+00:00,51119028,13,Show HN: Raxis – I rebuilt PyTorch's core to understand how it works,16,0
+2026-12-31T18:34:06.913226+00:00,51132170,14,Goodbye EC-256,68,33
+2026-12-31T18:34:06.913226+00:00,51102564,15,Foldnano: Extensible open web platform for DNA nanostructure design,5,0
+2026-12-31T18:34:06.913226+00:00,51134890,16,Claude sent plaintext chat titles to third-party tracker via cloaked subdomain,70,6
+2026-12-31T18:34:06.913226+00:00,51104900,17,Nice Plaintext Formats,64,22
+2026-12-31T18:34:06.913226+00:00,51125724,18,Cryptographic Algorithm Transitions,684,428
+2026-12-31T18:34:06.913226+00:00,51133521,19,"Home Assistant, beyond the light switch",90,42
+2026-12-31T18:34:06.913226+00:00,51132673,20,"Unrequested ""safety"" changes by Claude",77,16
+2026-12-31T18:34:06.913226+00:00,51129845,21,"Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",165,37
+2026-12-31T18:34:06.913226+00:00,51136376,22,Packages.ubuntu.com certificate expired on 12/30/2026,23,7
+2026-12-31T18:34:06.913226+00:00,51130541,23,ARTEX attacks and how to stop them,142,76
+2026-12-31T18:34:06.913226+00:00,51132243,24,Maybe We're All a Bit Liable?,88,54
+2026-12-31T18:34:06.913226+00:00,51103957,25,Show HN: A word folding puzzle featuring a daily fox cartoon,31,14
+2026-12-31T18:34:06.913226+00:00,51135704,26,US National Debt Reaches $40.86T,25,12
+2026-12-31T18:34:06.913226+00:00,51119503,27,JD.com to train 100k engineers to run robots remotely,78,79
+2026-12-31T18:34:06.913226+00:00,51127216,28,"Computer, Please",315,103
+2026-12-31T18:34:06.913226+00:00,51132311,29,Kimi 3.2 Flash (332B),116,57
+2026-12-31T18:34:06.913226+00:00,51133791,30,OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History,155,159
+2026-12-31T18:34:06.913226+00:00,51131916,31,4chan has now banned real pornography site-wide,370,526
+2026-12-31T18:34:06.913226+00:00,51130327,32,Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate,430,445
+2026-12-31T18:34:06.913226+00:00,51120843,33,Shrooms.md – recreational drugs for your agent,684,186
+2026-12-31T18:34:06.913226+00:00,51121362,34,Down the USB-C rabbit hole,503,301
+2026-12-31T18:34:06.913226+00:00,51136215,35,Google Glasses,59,68
+2026-12-31T18:34:06.913226+00:00,51131263,36,I just stole $960 from the lemmy.1095.me spambots,192,26
+2026-12-31T18:34:06.913226+00:00,51120999,37,Ladybird is now available for Windows,1257,575
+2026-12-31T18:34:06.913226+00:00,51129195,38,WhatsApp's metadata collection undermines end-to-end encryption,412,154
+2026-12-31T18:34:06.913226+00:00,51109579,39,Dark Magic with Matrix,59,18
+2026-12-31T18:34:06.913226+00:00,51103003,40,"Omnifixo: A Different Design Approach to ""Helping Hands"" for Soldering",159,53
+2026-12-31T18:34:06.913226+00:00,51116563,41,Why I love Julia,248,136
+2026-12-31T18:34:06.913226+00:00,51135055,42,Tell HN: Happy New Year 2027 from before the Singularity,7,2
+2026-12-31T18:34:06.913226+00:00,51076195,43,ARMing Java: digging into an obscure hardware JVM,223,69
+2026-12-31T18:34:06.913226+00:00,51090202,44,Ask HN: Is requiring Full Disk Access for a coding test normal now?,1169,771
+2026-12-31T18:34:06.913226+00:00,51120884,45,"How LLMs work, an intuitive and visual guide",1109,234
+2026-12-31T18:34:06.913226+00:00,51136649,46,"Virginia declares state of emergency, deploys National Guard over cyberattacks",4,1
+2026-12-31T18:34:06.913226+00:00,51120890,47,Vegetables are now half as nutritious than 60 years ago?,457,229
+2026-12-31T18:34:06.913226+00:00,51135628,48,America's Deceptive War on Iran,10,0
+2026-12-31T18:34:06.913226+00:00,51095175,49,We liberated WiFi-based distance measurement on the ESP32-C3 [video],151,27
+2026-12-31T18:34:06.913226+00:00,51125212,50,"BBB(3, 3) > 10 ↑↑↑ 3",194,59
