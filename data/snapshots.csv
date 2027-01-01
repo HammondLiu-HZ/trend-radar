@@ -68690,3 +68690,52 @@ captured_at,story_id,rank,title,score,comments
 2027-01-01T17:15:10.503803+00:00,51146685,48,Agents Don't Hallucinate,10,0
 2027-01-01T17:15:10.503803+00:00,51133672,49,ChatGPT Desktop uploads local code with training and analytics off,1444,493
 2027-01-01T17:15:10.503803+00:00,51139180,50,Fil-C Forks,144,6
+2027-01-01T23:27:02.548433+00:00,51148915,1,TRELLIS.3,603,201
+2027-01-01T23:27:02.548433+00:00,51146566,2,Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer,117,87
+2027-01-01T23:27:02.548433+00:00,51147014,3,Ask HN: What tools are you using to avoid AI lock in?,73,99
+2027-01-01T23:27:02.548433+00:00,51151577,4,The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader,110,27
+2027-01-01T23:27:02.548433+00:00,51152038,5,Detecting speech without AI in just 18 KiB of C,82,19
+2027-01-01T23:27:02.548433+00:00,51153027,6,Is there anything left in the dream of cold fusion?,29,16
+2027-01-01T23:27:02.548433+00:00,51147917,7,"What if the bottleneck is software demand, not supply?",413,417
+2027-01-01T23:27:02.548433+00:00,51146184,8,localhost has automatic subdomains,830,191
+2027-01-01T23:27:02.548433+00:00,51092557,9,"Vim flaw allows Linux, macOS command execution when opening files",37,6
+2027-01-01T23:27:02.548433+00:00,51148809,10,The Kernel is Optional: Running wi-fi drivers in userspace [video],23,0
+2027-01-01T23:27:02.548433+00:00,51150413,11,Tell HN: Travis CI shutting down by July 2027,277,77
+2027-01-01T23:27:02.548433+00:00,51147904,13,Italian Radio 1983: A technical discussion,26,3
+2027-01-01T23:27:02.548433+00:00,51142435,14,We got a copy of a scammer's computer drive,26,6
+2027-01-01T23:27:02.548433+00:00,51144935,15,Ask HN: What hidden gems did you ship in 2026?,33,73
+2027-01-01T23:27:02.548433+00:00,51147905,16,The frustrations of Show HN in the AI age,255,164
+2027-01-01T23:27:02.548433+00:00,51152947,17,Weirdstuff Warehouse Reopens,21,5
+2027-01-01T23:27:02.548433+00:00,51148557,18,Newer Claude seems more willing to implement user tracking,233,81
+2027-01-01T23:27:02.548433+00:00,51148415,19,6K Monitors,31,31
+2027-01-01T23:27:02.548433+00:00,51150548,20,2026 Letter,34,3
+2027-01-01T23:27:02.548433+00:00,51147715,21,BigTime – Characterizing Large Time Service Providers,16,0
+2027-01-01T23:27:02.548433+00:00,51149801,22,Ask HN: Print magazines worth supporting?,55,80
+2027-01-01T23:27:02.548433+00:00,51125096,23,How to squeeze a ballet into 64KiB,26,1
+2027-01-01T23:27:02.548433+00:00,51151467,24,Fil-C's Legacy Capability Models,52,2
+2027-01-01T23:27:02.548433+00:00,51146328,25,Ask HN: What career will you switch to when AI replaces developers?,358,766
+2027-01-01T23:27:02.548433+00:00,51148106,26,Show HN: Big Dill – Pickleball in the browser,20,7
+2027-01-01T23:27:02.548433+00:00,51148479,27,Chongqing on Cyberpunk 35mm,188,48
+2027-01-01T23:27:02.548433+00:00,51111830,28,The Bell: A Muon Detecting Christmas Ornament,117,15
+2027-01-01T23:27:02.548433+00:00,51148101,29,They got hooked on farming in videogames. Now they're trying to do it for real,16,5
+2027-01-01T23:27:02.548433+00:00,51147592,30,Public Domain Day 2027 in Literature,165,31
+2027-01-01T23:27:02.548433+00:00,51146651,31,Happy Super Prime 2027 New Year to All,41,4
+2027-01-01T23:27:02.548433+00:00,51148930,32,"Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",11,3
+2027-01-01T23:27:02.548433+00:00,51142955,33,"I, Robot – part 10: The Avoidable Conflict (2012)",8,0
+2027-01-01T23:27:02.548433+00:00,51135410,34,Show HN: Big Wide – A social network built on RSS,115,32
+2027-01-01T23:27:02.548433+00:00,51136885,35,River-1-Base: 2.66T-parameter open-weight model,1072,263
+2027-01-01T23:27:02.548433+00:00,51141439,36,Show HN: Creating lean proofs for more minor theories with public agents,12,1
+2027-01-01T23:27:02.548433+00:00,51152027,37,Show HN: Math Skill Trees,18,0
+2027-01-01T23:27:02.548433+00:00,51148814,38,A deep dive into clock comparisons using telecommunication fibers [video],10,0
+2027-01-01T23:27:02.548433+00:00,51153254,39,"Gandi.net outage, looks to be a security incident",7,3
+2027-01-01T23:27:02.548433+00:00,51147606,40,"Show HN: I typeset 27,000 books to make a new literature archive",12,15
+2027-01-01T23:27:02.548433+00:00,51147450,41,Benford's Law,16,2
+2027-01-01T23:27:02.548433+00:00,51148099,42,"Functor, Applicative, Monad",93,50
+2027-01-01T23:27:02.548433+00:00,51148392,43,Crusader Kings III and AI Use,97,138
+2027-01-01T23:27:02.548433+00:00,51144190,44,A toy phone sold on Amazon had a hidden program in it to check in and send texts,329,111
+2027-01-01T23:27:02.548433+00:00,51148773,45,Show HN: mi1gba – Run Monkey Island 1 on a GBA,20,2
+2027-01-01T23:27:02.548433+00:00,51148597,46,Rambling about solar flux cycles,6,0
+2027-01-01T23:27:02.548433+00:00,51118726,47,"Ophanim; or, How many angels can dance on a circuit board? (2025)",11,1
+2027-01-01T23:27:02.548433+00:00,51151198,48,Show HN: Explore New York City in Lego,7,4
+2027-01-01T23:27:02.548433+00:00,51144680,49,"Welp, my thesis problem is probably solved now",194,174
+2027-01-01T23:27:02.548433+00:00,51153249,50,Porkbun's AI-generated blog post shilling for .web,4,2
