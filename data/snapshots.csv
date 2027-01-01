@@ -68541,3 +68541,53 @@ captured_at,story_id,rank,title,score,comments
 2026-12-31T18:34:06.913226+00:00,51135628,48,America's Deceptive War on Iran,10,0
 2026-12-31T18:34:06.913226+00:00,51095175,49,We liberated WiFi-based distance measurement on the ESP32-C3 [video],151,27
 2026-12-31T18:34:06.913226+00:00,51125212,50,"BBB(3, 3) > 10 ↑↑↑ 3",194,59
+2027-01-01T00:13:21.011363+00:00,51136885,1,River-1-Base: 2.66T-parameter open-weight model,482,114
+2027-01-01T00:13:21.011363+00:00,51139415,2,Honest errors or fraud? AI audits of scientific papers raise host of questions,84,48
+2027-01-01T00:13:21.011363+00:00,51134890,3,Claude Sift Beacon Evidence,583,529
+2027-01-01T00:13:21.011363+00:00,51139625,4,Open Problems in History,50,17
+2027-01-01T00:13:21.011363+00:00,51138528,5,Grok 5,580,411
+2027-01-01T00:13:21.011363+00:00,51139671,6,Tattle HN: Opus 5.5 is aggressivly checking licenses,130,82
+2027-01-01T00:13:21.011363+00:00,51139488,7,"Satoshi's miner, the PS3, and a 17-year-old memory leak",39,0
+2027-01-01T00:13:21.011363+00:00,51139180,8,Fil-C Forks,46,1
+2027-01-01T00:13:21.011363+00:00,51138678,9,No One Knows What's Coming,53,29
+2027-01-01T00:13:21.011363+00:00,51133672,10,ChatGPT Desktop uploads local code with training and analytics off,1272,453
+2027-01-01T00:13:21.011363+00:00,51139409,11,Ask HN: Good Alternatives to Claude?,66,33
+2027-01-01T00:13:21.011363+00:00,51134572,12,Open Source is Not Nough: Doug Moen on Curv and STEPS,22,1
+2027-01-01T00:13:21.011363+00:00,51105134,13,Mating calls of black drum fish might be the source of Tampa’s thumping bass,33,8
+2027-01-01T00:13:21.011363+00:00,51138194,14,"Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",48,11
+2027-01-01T00:13:21.011363+00:00,51140232,15,Plaud – Cybersecurity Incident,12,5
+2027-01-01T00:13:21.011363+00:00,51138850,16,Opus 5.6 refuses to engage in jokes about Anthropic or Dario,285,114
+2027-01-01T00:13:21.011363+00:00,51132881,17,"""Good Enough"" Local Inference on Mac",238,144
+2027-01-01T00:13:21.011363+00:00,51135159,18,Nimony 6.0.0 – The final evolution of Nim,141,40
+2027-01-01T00:13:21.011363+00:00,51102844,19,Eliminating Dead Code: Strategies and Risks,13,5
+2027-01-01T00:13:21.011363+00:00,51139410,20,Claude Shannon: Scientific Aspects of Juggling (1993) [pdf],13,0
+2027-01-01T00:13:21.011363+00:00,51137522,21,Anchorsort: Simple Stable In-Place O(n log n) Sorting,85,17
+2027-01-01T00:13:21.011363+00:00,51131787,22,Performance Prompts,300,53
+2027-01-01T00:13:21.011363+00:00,51133629,23,Niri 26.12 Released,173,77
+2027-01-01T00:13:21.011363+00:00,51130763,24,Tell HN: Happy New Year,689,243
+2027-01-01T00:13:21.011363+00:00,51103500,25,Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record,130,92
+2027-01-01T00:13:21.011363+00:00,51088569,26,"End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",129,31
+2027-01-01T00:13:21.011363+00:00,51140488,27,Ask HN: What explains Anthropic's recent string of unpopular decisions?,8,6
+2027-01-01T00:13:21.011363+00:00,51129807,28,"Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",263,81
+2027-01-01T00:13:21.011363+00:00,51133483,29,"US enacts first law banning prediction market contracts tied to war, terrorism",401,253
+2027-01-01T00:13:21.011363+00:00,51132740,30,"9,502 programming languages in one self-reproducing loop",160,100
+2027-01-01T00:13:21.011363+00:00,51099077,31,Cyclone vs. the file cache: Benchmarking a memory-mapped page cache,18,1
+2027-01-01T00:13:21.011363+00:00,51129845,32,"Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",205,39
+2027-01-01T00:13:21.011363+00:00,51104900,33,Nice Plaintext Formats,101,42
+2027-01-01T00:13:21.011363+00:00,51109911,34,Simulation of Gravitation,48,6
+2027-01-01T00:13:21.011363+00:00,51132170,35,Goodbye EC-256,108,62
+2027-01-01T00:13:21.011363+00:00,51130541,36,ARTEX attacks and how to stop them,178,96
+2027-01-01T00:13:21.011363+00:00,51119028,37,Show HN: Raxis – I rebuilt PyTorch's core to understand how it works,47,2
+2027-01-01T00:13:21.011363+00:00,51136376,38,Packages.ubuntu.com certificate expired on 12/30/2026,129,63
+2027-01-01T00:13:21.011363+00:00,51139338,39,Grok 5 Scores 60 on Artificial Analysis,4,0
+2027-01-01T00:13:21.011363+00:00,51135759,40,"Most frontier labs are tracking you, and you cannot stop them",426,210
+2027-01-01T00:13:21.011363+00:00,51140421,41,Hackers race to exploit newly found iPhone flaws,9,1
+2027-01-01T00:13:21.011363+00:00,51102564,42,Foldnano: Extensible open web platform for DNA nanostructure design,16,1
+2027-01-01T00:13:21.011363+00:00,51133521,43,"Home Assistant, beyond the light switch",136,80
+2027-01-01T00:13:21.011363+00:00,51139485,44,British Telecom to scrap charges at all 10k UK phone boxes,18,0
+2027-01-01T00:13:21.011363+00:00,51103957,45,Show HN: A word folding puzzle featuring a daily fox cartoon,41,17
+2027-01-01T00:13:21.011363+00:00,51119503,46,JD.com to train 100k engineers to run robots remotely,99,94
+2027-01-01T00:13:21.011363+00:00,51139553,47,"White House hikes tariffs on Canadian automobiles, parts to 35%",21,6
+2027-01-01T00:13:21.011363+00:00,51137603,48,Humans will walk on the Moon again before HS2 is finished,65,61
+2027-01-01T00:13:21.011363+00:00,51139256,49,Opus refusing to store any jokes about Dario or Anthropic,17,2
+2027-01-01T00:13:21.011363+00:00,51120999,50,Ladybird is now available for Windows,1264,590
